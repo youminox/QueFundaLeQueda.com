@@ -1,0 +1,204 @@
+{
+  "id": 127,
+  "slug": "ipad-pro-nanotexturizado-se-puede-poner-protector",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "protectores-y-lapices",
+  "title": "iPad Pro Nanotexturizado: ¿Admite Protector?",
+  "metaDescription": "Guía práctica sobre ipad pro nanotexturizado protector. Respuesta directa con medidas exactas en milímetros, códigos de modelo y consejos para evitar.",
+  "primaryKeyword": "ipad pro nanotexturizado protector",
+  "secondaryKeywords": [
+    "ipad pro nanotexturizado protector guia",
+    "ipad pro nanotexturizado protector medidas",
+    "compatibilidad ipad pro nanotexturizado protector",
+    "evitar errores protectores y lapices"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "iPad Pro 11\" y 13\" M4 / M5 (1 TB y 2 TB con vidrio nanotexturizado)",
+    "modelCodes": "A2836, A2837, A3006, A2925, A2926, A3007 / A3357, A3358, A3360, A3361",
+    "screenSize": "11\" / 13\"",
+    "dimensionsMm": "11\": 249.7 × 177.5 × 5.3 mm · 13\": 281.6 × 215.5 × 5.1 mm",
+    "keyAlert": "No pegues cristales templados ni láminas adhesivas sobre vidrio nanotexturizado: anulan el micrograbado antirreflejo y pueden dejar residuos irreversibles."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-05",
+  "publishedAt": "2027-02-05",
+  "updatedAt": "2027-02-05",
+  "readTime": "6 min de lectura",
+  "wordCount": 1167,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "No debes instalar ningún protector adhesivo —ni cristal templado ni lámina mate— sobre un iPad Pro con vidrio nanotexturizado (M4 y M5 de 1 TB o 2 TB). El adhesivo rellena el micrograbado nanométrico, elimina el efecto antirreflejo, resta nitidez al panel OLED y puede dañar el tratamiento al retirarlo. Protégelo con funda folio cerrada, sleeve acolchado y el paño de pulido oficial.",
+  "products": [
+    {
+      "name": "Paño Pulido Apple",
+      "badge": "Limpieza Oficial Segura",
+      "bestFor": "Limpiar pantallas nanotexturizadas sin rayar el micrograbado ni dejar pelusa",
+      "compatibility": "iPad Pro 11\" y 13\" M4 / M5 (A2836, A2925, A3357, A3360)",
+      "material": "Microfibra suave no abrasiva",
+      "weight": "160 × 160 mm (~15 g)",
+      "priceRange": "22–25 € / $19–$25",
+      "keySpecs": [
+        "Referencias MW693ZM/A y MM6F3AM/A",
+        "Apto en seco o con alcohol isopropílico al 70 %"
+      ],
+      "pros": [
+        "No suelta fibras en la nanotextura",
+        "Lavable a mano con jabón neutro (secado 24 h)"
+      ],
+      "cons": [
+        "Precio alto para un paño de 160 × 160 mm",
+        "Ya viene incluido en la caja"
+      ],
+      "analysis": "Tener un segundo paño oficial (MW693ZM/A) evita limpiar el panel con servilletas o ropa fuera de casa. Su tejido compacto elimina huellas sin erosionar los microvalles del cristal.",
+      "queryES": "pano pulido Apple MW693ZM limpiar pantalla",
+      "queryUS": "Apple Polishing Cloth MW693AM nano texture"
+    },
+    {
+      "name": "Tomtoc Sleeve 13",
+      "badge": "Transporte Acolchado 360°",
+      "bestFor": "Proteger el iPad Pro nanotexturizado en mochilas sin pegar láminas",
+      "compatibility": "iPad Pro 13\" M4/M5 (A2925, A3360) incluso con Magic Keyboard",
+      "material": "Poliéster reciclado con refuerzo CornerArmor y forro polar",
+      "weight": "Internas 284 × 230 × 17 mm (externas 310 × 250 × 35 mm)",
+      "priceRange": "28–36 € / $29–$36",
+      "keySpecs": [
+        "Bolsillo frontal de 220 × 200 mm para Apple Pencil y paño",
+        "Esquinas CornerArmor con cremallera YKK antiarañazos"
+      ],
+      "pros": [
+        "Sustituye al cristal templado al viajar",
+        "Admite el iPad de 281.6 × 215.5 mm con teclado acoplado"
+      ],
+      "cons": [
+        "Añade 35 mm de grosor en la mochila",
+        "Queda holgado para el modelo de 11\" (249.7 × 177.5 mm)"
+      ],
+      "analysis": "Sin protector adhesivo, el traslado diario es el mayor riesgo. Esta funda de 284 × 230 × 17 mm internos envuelve el iPad Pro de 13\" en forro polar y separa el paño o el lápiz en su bolsillo de 220 × 200 mm.",
+      "queryES": "tomtoc funda sleeve 13 pulgadas iPad Pro M4 Magic Keyboard",
+      "queryUS": "tomtoc 360 protective sleeve 13 inch iPad Pro M4"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-poner-protector-adhesivo-en-nanotextura",
+      "heading": "Por qué no debes pegar un protector sobre el vidrio nanotexturizado",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de una lámina mate convencional, el vidrio nanotexturizado de Apple está grabado directamente sobre el cristal a escala nanométrica. Esos microvalles dispersan la luz ambiental sin difuminar el contraste del panel OLED Ultra Retina XDR.",
+        "Al pegar encima un cristal templado o una lámina tipo papel, la silicona u adhesivo óptico rellena las hendiduras microscópicas. Pierdes nitidez, aparece neblina óptica, vuelven los reflejos sobre la nueva capa y corres riesgo de dejar residuos permanentes al despegarla."
+      ],
+      "bullets": [
+        "Anula el acabado antirreflejo por el que pagaste el salto de gama.",
+        "Produce halos granulosos al superponer dos capas texturizadas."
+      ]
+    },
+    {
+      "id": "codigos-modelo-medidas-y-compatibilidad-vidrio",
+      "heading": "Códigos de modelo, medidas en milímetros y compatibilidad real",
+      "level": 2,
+      "paragraphs": [
+        "Apple limita el vidrio nanotexturizado a las versiones de 1 TB y 2 TB del iPad Pro M4 y M5, tanto en 11 pulgadas (249.7 × 177.5 × 5.3 mm) como en 13 pulgadas (281.6 × 215.5 × 5.1 mm). Aunque el código de modelo coincide con el vidrio estándar, su mantenimiento cambia por completo.",
+        "Las configuraciones de 256 GB y 512 GB montan cristal liso clásico, totalmente compatible con cristales 9H de 0.33 mm o láminas textura papel de 0.125–0.15 mm. Comprueba tu capacidad en Ajustes > General > Información antes de adquirir cualquier protector."
+      ],
+      "table": {
+        "caption": "Compatibilidad según acabado de pantalla y medidas del iPad Pro M4 / M5",
+        "headers": [
+          "Modelo y códigos A",
+          "Medidas (mm)",
+          "Vidrio estándar (256/512 GB)",
+          "Nanotexturizado (1/2 TB)",
+          "Protección recomendada"
+        ],
+        "rows": [
+          [
+            "iPad Pro 11\" M4 (A2836, A2837, A3006)",
+            "249.7 × 177.5 × 5.3 mm",
+            "Admite templado y mate",
+            "No admite adhesivos",
+            "Funda folio + sleeve 11\""
+          ],
+          [
+            "iPad Pro 13\" M4 (A2925, A2926, A3007)",
+            "281.6 × 215.5 × 5.1 mm",
+            "Admite templado y mate",
+            "No admite adhesivos",
+            "Magic Keyboard / folio + sleeve 13\""
+          ],
+          [
+            "iPad Pro 11\" M5 (A3357, A3358, A3359)",
+            "249.7 × 177.5 × 5.3 mm",
+            "Admite templado y mate",
+            "No admite adhesivos",
+            "Funda folio + sleeve 11\""
+          ],
+          [
+            "iPad Pro 13\" M5 (A3360, A3361, A3362)",
+            "281.6 × 215.5 × 5.1 mm",
+            "Admite templado y mate",
+            "No admite adhesivos",
+            "Funda folio + Tomtoc Sleeve 13"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "protectores-magneticos-y-alternativas-sin-adhesivo",
+      "heading": "Qué pasa con los protectores magnéticos extraíbles y las fundas cerradas",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios valoran un protector magnético de quita y pon (0.15 a 0.22 mm) al no llevar pegamento en el centro. Sin embargo, el propio vidrio nanotexturizado ya aporta resistencia táctil natural para el Apple Pencil Pro (MX2D3) y el USB-C (MUWA3).",
+        "Peor aún: entre una lámina magnética suelta y el panel pueden colarse granos de polvo duro que rayen la superficie al apoyar la mano. Es mucho más seguro utilizar el cristal desnudo sobre mesa y cerrarlo con funda folio rígida al moverte."
+      ],
+      "callout": {
+        "label": "Ojo con el transporte en mochila",
+        "text": "Incluso con teclado o folio cerrado, el polvo atrapado entre teclas y pantalla puede marcar el vidrio bajo presión. Guarda el iPad en un sleeve independiente con forro suave."
+      }
+    },
+    {
+      "id": "mantenimiento-y-limpieza-segura-del-micrograbado",
+      "heading": "Limpieza correcta con el paño de pulido y cuidado del lápiz",
+      "level": 2,
+      "paragraphs": [
+        "Limpia el panel únicamente con el paño de pulido Apple (160 × 160 mm, MW693ZM/A o MM6F3AM/A) en seco para retirar huellas diarias. Descarta por completo toallitas de papel, servilletas o sprays limpiacristales con amoniaco.",
+        "Ante manchas de grasa persistentes, humedece ligeramente el paño con alcohol isopropílico (IPA) al 70 % y limpia sin apretar. Cuando el paño acumule suciedad, lávalo a mano con jabón suave y déjalo secar al aire 24 horas."
+      ],
+      "bullets": [
+        "Vigila la punta de 1.0 mm de tu Apple Pencil: el micrograbado desgasta el POM algo antes.",
+        "Cambia la punta (MX763ZM/A) cuando se aplane más de 0.5 mm para no arrastrar suciedad."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-que-arruinan-el-panel",
+      "heading": "Errores habituales que conviene evitar desde el primer día",
+      "level": 2,
+      "paragraphs": [
+        "El tropiezo más frecuente es comprar un cristal templado de 11 o 13 pulgadas «por precaución» antes de comprobar si el iPad es de 1 TB o 2 TB nanotexturizado. Aunque al inicio parezca acoplar bien, anularás el antirreflejo y arriesgarás el acabado al retirarlo.",
+        "El segundo fallo consiste en guardar el equipo —de apenas 5.1 o 5.3 mm de grosor— junto a llaves o cables dentro de bolsas sin acolchado, o frotarlo con la manga tras dibujar. Un solo microarañazo sobre vidrio grabado resulta permanente."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede poner un protector magnético tipo papel sobre el iPad Pro nanotexturizado?",
+      "answer": "Encaja en los bordes por tener iguales dimensiones (249.7 × 177.5 mm en 11\" y 281.6 × 215.5 mm en 13\"), pero no es recomendable. El vidrio nanotexturizado ya ofrece fricción para el Apple Pencil y una lámina extra resta contraste OLED y puede atrapar partículas abrasivas debajo."
+    },
+    {
+      "question": "¿El vidrio nanotexturizado se raya más fácil que el vidrio estándar sin protector?",
+      "answer": "Su dureza base es equivalente, pero cualquier arañazo destaca más porque rompe el patrón antirreflejo y no puede pulirse. Por eso conviene protegerlo con tapa frontal rígida, transportarlo en sleeve acolchado y usar siempre microfibra limpia."
+    },
+    {
+      "question": "¿Cómo saber si un iPad Pro M4 o M5 usado lleva vidrio nanotexturizado antes de comprar protector?",
+      "answer": "Revisa primero la capacidad en Ajustes > General > Información: solo existe en modelos de 1 TB o 2 TB. Después inclina la pantalla apagada bajo un foco; si el reflejo se difumina sin contornos nítidos y no hay escalón de lámina en los bordes, es nanotexturizado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-protectores-pantalla-textura-papel-ipad-tablets",
+    "mejores-lapices-digitales-ipad-y-tablets-amazon",
+    "logitech-crayon-usb-c-ipad-analisis",
+    "spigen-glastr-ez-fit-cristal-templado-analisis"
+  ]
+}

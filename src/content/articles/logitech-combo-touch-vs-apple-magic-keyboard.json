@@ -1,0 +1,286 @@
+{
+  "id": 200,
+  "slug": "logitech-combo-touch-vs-apple-magic-keyboard",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "teclados-y-soportes",
+  "title": "Logitech Combo Touch vs Apple Magic Keyboard",
+  "metaDescription": "Comparativa directa Logitech Combo Touch vs Apple Magic Keyboard. Analizamos ajuste, materiales, protección, peso y precio real para elegir la mejor en.",
+  "primaryKeyword": "logitech combo touch vs magic keyboard",
+  "secondaryKeywords": [
+    "logitech combo touch vs magic keyboard amazon",
+    "logitech combo touch vs magic keyboard opiniones",
+    "comparativa logitech combo touch vs magic keyboard",
+    "compatibilidad teclados y soportes"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "iPad Pro 11\" y 13\" (M4), iPad Air 11\" y 13\" (M2/M3) e iPad 10/11 (A16)",
+    "modelCodes": "A2836, A2925, A2902, A2898, A3266, A3268, A2696, A3354",
+    "screenSize": "10.9\" / 11\" / 13\"",
+    "dimensionsMm": "249.7 × 177.5 × 5.3 mm (Pro 11\" M4) · 247.6 × 178.5 × 6.1 mm (Air 11\") · 248.6 × 179.5 × 7.0 mm (iPad 10/11)",
+    "keyAlert": "Cada teclado exige su generación exacta: el Magic Keyboard M4 no sirve en iPad Air M2/M3 ni en iPad Pro M1/M2, y el Magic Keyboard Folio solo encaja en iPad 10/11."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-23",
+  "publishedAt": "2027-03-23",
+  "updatedAt": "2027-03-23",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En la batalla logitech combo touch vs magic keyboard, el Apple Magic Keyboard M4 ofrece mejor estabilidad sobre el regazo, bisagra flotante de aluminio, trackpad háptico de vidrio y puerto USB-C extra. El Logitech Combo Touch gana claramente en versatilidad y protección: envuelve los cuatro bordes del iPad, su teclado se desmonta al instante para dibujar o leer y cuesta entre 100 y 150 euros menos.",
+  "comparisonTable": {
+    "caption": "Comparativa directa entre Logitech Combo Touch, Apple Magic Keyboard y sus alternativas",
+    "headers": [
+      "Modelo",
+      "Compatibilidad",
+      "Material",
+      "Punto fuerte",
+      "Perfil ideal"
+    ],
+    "rows": [
+      [
+        "Logitech Combo Touch",
+        "iPad Pro M4, Air M2/M3 e iPad 10/11 (por versión)",
+        "Tejido técnico, TPU y base rígida",
+        "Teclado desmontable y protección integral de esquinas",
+        "Uso híbrido entre escritura, dibujo y lectura"
+      ],
+      [
+        "Apple Magic Keyboard M4",
+        "Exclusivo iPad Pro 11\" y 13\" M4 (A2836, A2925)",
+        "Aluminio mecanizado y poliuretano",
+        "Voladizo estable en regazo y trackpad háptico",
+        "Escritura intensiva tipo portátil"
+      ],
+      [
+        "ESR Rebound Keyboard",
+        "iPad Pro M4, Air 11\"/13\" e iPad 10/11",
+        "Cuero vegano, PC y carcasa desmontable",
+        "Soporte flotante magnético con carcasa interna",
+        "Presupuesto ajustado que quiere formato voladizo"
+      ],
+      [
+        "Apple Magic Keyboard Folio",
+        "Exclusivo iPad 10 y 11 A16 (A2696, A3354)",
+        "Poliuretano rígido en dos piezas",
+        "Pie trasero continuo y teclado separable oficial",
+        "Propietarios de iPad estándar sin Pro ni Air"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Logitech Combo Touch",
+      "badge": "Más Versátil y Protector",
+      "bestFor": "Estudiantes y profesionales que alternan redacción seria con lectura manual o Apple Pencil",
+      "compatibility": "Moldes dedicados para iPad Pro 11\"/13\" M4, iPad Air 11\"/13\" M2/M3 e iPad 10/11 (A16)",
+      "material": "Tejido técnico suave, marco perimetral envolvente y atril trasero continuo",
+      "weight": "474 g (Pro 11\" M4) / 660 g (Pro 13\" M4)",
+      "priceRange": "189–269 € / $219–$259",
+      "keySpecs": [
+        "Teclado retroiluminado desmontable conectado vía Smart Connector",
+        "Trackpad mecánico amplio con fila completa de atajos de iPadOS",
+        "Pie trasero articulado desde 10° hasta 60° para dibujar o ver contenido"
+      ],
+      "pros": [
+        "Protege las cuatro esquinas y los cantos de aluminio incluso sin teclado",
+        "Más ligero en 11 pulgadas que el Magic Keyboard y mucho más barato",
+        "Permite despegar el teclado en un segundo para usar la tablet en mano"
+      ],
+      "cons": [
+        "Necesita más fondo de mesa al desplegar la pata trasera",
+        "Menos estable que un voladizo rígido si tecleas sobre las rodillas"
+      ],
+      "analysis": "El Logitech Combo Touch es la funda con teclado más práctica para quien no quiere convertir su iPad en un portátil permanente. Su estructura envuelve por completo los cantos y esquinas en una carcasa ajustada con pie trasero continuo, de modo que puedes separar el teclado magnético en cualquier momento sin dejar el aluminio desnudo. Gracias al Smart Connector oficial, no requiere carga ni emparejamiento Bluetooth: encajas el teclado y empiezas a escribir al instante con teclas retroiluminadas, fila de funciones de iPadOS y un trackpad generoso. En modelos M4 reduce peso frente a generaciones previas, quedándose en 474 gramos en 11 pulgadas. A cambio, la pata trasera ocupa bastante profundidad en mesas pequeñas de tren o avión y flexa más que el voladizo de Apple al trabajar sobre el regazo.",
+      "queryES": "Logitech Combo Touch iPad español",
+      "queryUS": "Logitech Combo Touch iPad"
+    },
+    {
+      "name": "Apple Magic Keyboard M4",
+      "badge": "Mejor Experiencia Portátil",
+      "bestFor": "Quienes redactan horas cada día en escritorios estrechos, cafeterías o sobre las rodillas",
+      "compatibility": "Exclusivo para iPad Pro 11\" M4 (A2836, A2837) e iPad Pro 13\" M4 (A2925, A2926)",
+      "material": "Reposamuñecas de aluminio mecanizado, bisagra metálica y cubierta de poliuretano",
+      "weight": "~580 g (11\") / ~662 g (13\")",
+      "priceRange": "329–399 € / $299–$349",
+      "keySpecs": [
+        "Diseño en voladizo flotante que eleva la pantalla a una altura más cómoda",
+        "Trackpad de vidrio con respuesta háptica uniforme y fila de 14 teclas de función",
+        "Puerto USB-C lateral en la bisagra para cargar sin ocupar el puerto del iPad"
+      ],
+      "pros": [
+        "Firmeza total sobre las piernas o bandejas pequeñas de avión",
+        "Tacto de teclado y precisión del trackpad prácticamente idénticos a un MacBook",
+        "Deja libre el puerto Thunderbolt principal para discos externos o monitores"
+      ],
+      "cons": [
+        "Precio muy elevado y cero protección en los cuatro bordes metálicos",
+        "Obliga a sacar el iPad de la funda si quieres dibujar cómodo con Apple Pencil"
+      ],
+      "analysis": "El Apple Magic Keyboard M4 marca el techo técnico en estabilidad y acabados cuando se busca reemplazar un portátil ligero. Su nueva construcción incorpora reposamuñecas de aluminio y una fila superior de 14 teclas de función con Escape físico, mientras el trackpad de vidrio con motor háptico responde con clic uniforme en toda la superficie. La bisagra en voladizo mantiene el centro de gravedad equilibrado incluso sobre las rodillas y exige muy poco fondo de mesa, además de incluir un puerto USB-C en el lateral para carga directa. Su punto débil aparece en cuanto bajas el ritmo de escritura: al carecer de marco protector, las cuatro aristas de aluminio quedan expuestas a golpes dentro de la mochila y la inclinación máxima impide dibujar de forma natural sin despegar la tablet.",
+      "queryES": "Apple Magic Keyboard iPad Pro M4 español",
+      "queryUS": "Apple Magic Keyboard iPad Pro M4"
+    },
+    {
+      "name": "ESR Rebound Keyboard",
+      "badge": "Alternativa Flotante Económica",
+      "bestFor": "Quienes desean formato flotante tipo Magic Keyboard con carcasa interior y menor gasto",
+      "compatibility": "Versiones específicas para iPad Pro M4, iPad Air 11\"/13\" (M2/M3) e iPad 10/11",
+      "material": "Cuero vegano exterior, carcasa rígida desmontable y bisagra magnética",
+      "weight": "~750–830 g (11\") / ~1,050 g (13\")",
+      "priceRange": "110–145 € / $115–$139",
+      "keySpecs": [
+        "Carcasa trasera fina magnética que protege bordes al separar la tablet",
+        "Conexión Bluetooth con batería recargable por USB-C de larga duración",
+        "Versiones 360 compatibles con orientación vertical y horizontal"
+      ],
+      "pros": [
+        "Cuesta menos de la mitad que el Apple Magic Keyboard oficial",
+        "Añade protección perimetral al despegar el iPad del brazo magnético",
+        "Permite elevar la pantalla y usarla también en modo lectura rápida"
+      ],
+      "cons": [
+        "Mucho más pesado y grueso que Logitech y Apple en la mochila",
+        "Requiere recargar su batería interna y depende de conexión Bluetooth"
+      ],
+      "analysis": "El ESR Rebound Keyboard (incluida su variante Rebound 360) ofrece la estética flotante del Magic Keyboard a un precio mucho más accesible, resolviendo de paso uno de los mayores miedos del accesorio oficial: incluye una carcasa protectora fina donde encaja el iPad antes de imantarse al brazo abatible. De ese modo, si despegas la tableta para leer o usar el Apple Pencil, sus esquinas siguen cubiertas frente a roces. También incorpora cierre magnético para sujetar el lápiz durante el transporte y teclado retroiluminado con trackpad multitáctil correcto. Sin embargo, el ahorro económico se paga en báscula y conectividad: supera con holgura los 750 gramos en 11 pulgadas, engrosa notablemente el conjunto cerrado y usa Bluetooth con batería propia en lugar del Smart Connector instantáneo.",
+      "queryES": "ESR Rebound Keyboard iPad",
+      "queryUS": "ESR Rebound Magnetic Keyboard Case iPad"
+    },
+    {
+      "name": "Apple Magic Keyboard Folio",
+      "badge": "Solo Para iPad Base",
+      "bestFor": "Usuarios del iPad de 10ª u 11ª generación que quieren diseño oficial desmontable",
+      "compatibility": "Exclusivo para iPad 10ª generación (A2696, A2757) e iPad 11 A16 (A3354); no sirve en Air ni Pro",
+      "material": "Poliuretano exterior rígido, panel trasero imantado y teclado separable",
+      "weight": "~575–600 g en conjunto",
+      "priceRange": "249–299 € / $249",
+      "keySpecs": [
+        "Sistema en dos piezas independientes conectadas por Smart Connector lateral",
+        "Fila superior de 14 teclas de función y trackpad mecánico preciso",
+        "Soporte trasero abatible continuo similar al concepto de Logitech"
+      ],
+      "pros": [
+        "Teclado completo separable en un gesto para usar solo el atril trasero",
+        "Sin batería interna gracias al Smart Connector en el borde largo",
+        "Muy buen tacto de teclas y acabado limpio en color blanco"
+      ],
+      "cons": [
+        "Deja los cantos laterales expuestos y carece de retroiluminación",
+        "Solo compatible con los iPad base de 10ª y 11ª generación"
+      ],
+      "analysis": "El Apple Magic Keyboard Folio suele generar confusión en búsquedas porque comparte apellido con el modelo Pro, pero responde a una filosofía distinta muy cercana al Logitech Combo Touch. Diseñado exclusivamente para el iPad de 10ª y 11ª generación (A16), divide la funda en un panel trasero magnético con pie regulable y un teclado separable con trackpad amplio y 14 teclas de función conectado al Smart Connector lateral. Al igual que Logitech, permite quitar el teclado o plegarlo hacia atrás para leer y ver vídeo ocupando poco sitio, aunque deja las esquinas del chasis al aire, no incluye retroiluminación en las teclas y el acabado blanco exige limpieza frecuente. Si tienes un iPad Air o Pro, directamente no encaja por dimensiones ni reconoce los pines.",
+      "queryES": "Apple Magic Keyboard Folio iPad 10 español",
+      "queryUS": "Apple Magic Keyboard Folio iPad 10th gen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ergonomia-voladizo-frente-a-atril",
+      "heading": "Ergonomía real: brazo en voladizo frente a pata trasera",
+      "level": 2,
+      "paragraphs": [
+        "La gran diferencia de uso diario entre Logitech Combo Touch vs Magic Keyboard está en cómo sostienen la pantalla. El Apple Magic Keyboard utiliza una bisagra rígida en voladizo que eleva ligeramente el iPad y concentra todo el peso en una base compacta. Eso te permite apoyar el equipo sobre las rodillas en el sofá o trabajar en la bandeja estrecha de un tren sin que nada resbale.",
+        "El Logitech Combo Touch recurre a una pata trasera desplegable, igual que una tablet híbrida clásica. Sobre un escritorio amplio ofrece más libertad de ángulos e incluso permite bajar la inclinación casi al ras de la mesa para tomar notas o bocetar con Apple Pencil, algo imposible en el Magic Keyboard. En cambio, en mesas diminutas o sobre las piernas resulta incómodo porque la pata trasera necesita espacio extra detrás."
+      ],
+      "callout": {
+        "label": "Prueba del regazo",
+        "text": "Si sueles escribir en el sofá, en clase sin pupitre amplio o viajando en avión, la base única del Magic Keyboard gana por goleada en estabilidad."
+      }
+    },
+    {
+      "id": "proteccion-materiales-y-peso-real",
+      "heading": "Protección perimetral, materiales y peso en la mochila",
+      "level": 2,
+      "paragraphs": [
+        "En protección física, Logitech juega en otra liga. Su carcasa envolvente cubre las cuatro esquinas, protege el bisel alrededor del módulo de cámara y evita rozaduras si guardas el iPad junto a llaves o cargadores. Cuando desmontas el teclado magnético para leer en la cama, el chasis del iPad sigue protegido con su atril trasero.",
+        "El Apple Magic Keyboard M4 apuesta por materiales más lujosos por dentro, con reposamuñecas de aluminio mecanizado y trackpad de vidrio háptico, pero deja totalmente desnudos los cuatro cantos de aluminio del iPad. En báscula la sorpresa favorece a Logitech en 11 pulgadas para Pro M4: 474 g frente a unos 580 g del Magic Keyboard M4, mientras en 13 pulgadas rondan cifras similares alrededor de los 660 g."
+      ]
+    },
+    {
+      "id": "conectividad-trackpad-y-compatibilidad-exacta",
+      "heading": "Smart Connector, trackpad y compatibilidad exacta por modelo",
+      "level": 2,
+      "paragraphs": [
+        "Tanto Logitech Combo Touch como los dos teclados oficiales de Apple aprovechan el Smart Connector magnético: se alimentan de la batería del iPad con un consumo mínimo, transmiten pulsaciones al instante y se olvidan de cables o emparejamientos Bluetooth. Solo el ESR Rebound Keyboard depende de batería recargable interna y conexión inalámbrica, aunque compensa con menor precio.",
+        "En trackpad, el Magic Keyboard M4 lleva ventaja gracias a su superficie de vidrio con respuesta háptica uniforme en todo el panel, mientras Logitech y el Folio montan clic mecánico tradicional. Antes de comprar, verifica siempre el código A trasero: aunque iPad Air 11\" M2/M3 e iPad Pro 11\" M4 comparten tamaño aproximado de pantalla, cambian grosor (6.1 frente a 5.3 mm), cámara y pines traseros."
+      ],
+      "table": {
+        "caption": "Compatibilidad exacta de cada teclado según el modelo de iPad",
+        "headers": [
+          "iPad compatible",
+          "Códigos A",
+          "Teclados Apple compatibles",
+          "Logitech / ESR disponibles"
+        ],
+        "rows": [
+          [
+            "iPad Pro 11\" y 13\" (M4)",
+            "A2836, A2925",
+            "Apple Magic Keyboard M4",
+            "Combo Touch M4 / ESR Rebound M4"
+          ],
+          [
+            "iPad Air 11\" y 13\" (M2 / M3)",
+            "A2902, A3266, A3268",
+            "Magic Keyboard (versión Air)",
+            "Combo Touch Air / ESR Rebound Air"
+          ],
+          [
+            "iPad 10ª y 11ª gen (A16)",
+            "A2696, A3354",
+            "Apple Magic Keyboard Folio",
+            "Combo Touch / ESR Rebound iPad 10/11"
+          ],
+          [
+            "iPad Pro 11\" (1ª-4ª) / 12.9\" (3ª-6ª)",
+            "A2759, A2436",
+            "Magic Keyboard anterior (sin fila Fn)",
+            "Combo Touch anterior / ESR Rebound"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "precio-real-y-veredicto-final",
+      "heading": "Precio real en Amazon y veredicto final",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia de precio pesa mucho en esta comparativa. Mientras el Apple Magic Keyboard M4 oscila entre 329 y 399 euros en tiendas españolas (y rara vez baja con fuerza), el Logitech Combo Touch suele encontrarse en oferta en Amazon entre 189 y 239 euros según versión y tamaño, y el ESR Rebound Keyboard baja hasta la franja de 110 a 145 euros.",
+        "Nuestro veredicto es claro: elige el Apple Magic Keyboard M4 si escribes textos largos cada día en cafeterías, aviones o sobre el regazo y quieres el mejor trackpad del mercado. Quédate con el Logitech Combo Touch si priorizas proteger el iPad por los cuatro lados, usas el Apple Pencil a diario y buscas ahorrar más de 100 euros sin renunciar al Smart Connector."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir sin equivocarte",
+    "paragraphs": [
+      "El primer criterio decisivo es distinguir si quieres un miniportátil fijo o una tablet flexible con teclado ocasional. Si el 80 % de tu jornada consiste en redactar documentos, responder correos o gestionar hojas de cálculo desde el sofá o mesas pequeñas, el diseño en voladizo del Apple Magic Keyboard te dará una comodidad que ninguna funda con pata trasera iguala. Además, el puerto USB-C lateral en la bisagra te permite cargar el equipo dejando libre el puerto principal.",
+      "Si en cambio alternas escritura con lectura en mano, anotaciones en PDF o dibujo con el Apple Pencil, el Apple Magic Keyboard termina estorbando porque obliga a desnudar el iPad cada vez que quieres apoyarlo inclinado. En ese escenario, el Logitech Combo Touch brilla: quitas el teclado en un segundo, reclinas el atril trasero hasta un ángulo bajo y sigues conservando protección antigolpes en esquinas y laterales.",
+      "Por último, revisa dos detalles técnicos antes de pagar en Amazon: la distribución del teclado (elige siempre español QWERTY con tecla Ñ si compras versiones europeas) y el código A exacto del reverso de tu tablet. También ten presente que Logitech desaconseja su Combo Touch M4 para las versiones de iPad Pro con vidrio nanotexturizado por el ajuste de las gomas frontales, y que si buscas estilo voladizo por menos de 150 euros deberás asumir el peso extra y la carga Bluetooth del ESR Rebound Keyboard."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Logitech Combo Touch sirve para trabajar sobre las rodillas?",
+      "answer": "Funciona de forma puntual si mantienes las piernas juntas y en superficie plana, pero es bastante menos estable que el Apple Magic Keyboard. Al depender de una pata trasera abatible separada del teclado, requiere más longitud de apoyo y tiende a doblarse o cabecear si te mueves en el sofá o en un asiento de tren."
+    },
+    {
+      "question": "¿El Apple Magic Keyboard M4 protege el iPad si se cae al suelo?",
+      "answer": "Ofrece protección básica contra arañazos en la parte frontal y trasera cuando está cerrado, pero deja completamente expuestos los cuatro bordes de aluminio. Si cae de esquina sobre suelo duro, el impacto golpea directamente el chasis del iPad, mientras que el Logitech Combo Touch sí amortigua todo el perímetro con marco protector."
+    },
+    {
+      "question": "¿Puedo usar el teclado del iPad Pro M4 en un iPad Air M2 o M3 de 11 pulgadas?",
+      "answer": "No son intercambiables. Aunque ambos miden 11 pulgadas en diagonal, el iPad Pro M4 tiene un grosor de 5.3 mm y un patrón magnético distinto al del iPad Air M2/M3 de 6.1 mm. Debes comprar siempre el Logitech Combo Touch o el Magic Keyboard específico para la generación exacta de tu modelo."
+    }
+  ],
+  "relatedSlugs": [
+    "proteger-tablet-vuelos-equipaje-mano-consejos",
+    "atajos-teclado-imprescindibles-ipados-y-android",
+    "soporte-cocina-pared-magnetico-tablet-consejos",
+    "funda-sleeve-cabe-ipad-con-magic-keyboard"
+  ],
+  "wordCount": 2355,
+  "readTime": "12 min de lectura"
+}

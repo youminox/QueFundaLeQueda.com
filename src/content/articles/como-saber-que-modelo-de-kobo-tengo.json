@@ -1,0 +1,252 @@
+{
+  "id": 27,
+  "slug": "como-saber-que-modelo-de-kobo-tengo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fundas-kobo-ereaders",
+  "title": "Cómo Saber Qué Modelo de Kobo Tienes (Códigos N)",
+  "metaDescription": "Guía práctica sobre como saber que modelo kobo tengo. Respuesta directa con medidas exactas en milímetros, códigos de modelo y consejos para evitar.",
+  "primaryKeyword": "como saber que modelo kobo tengo",
+  "secondaryKeywords": [
+    "como saber que modelo kobo tengo guia",
+    "como saber que modelo kobo tengo medidas",
+    "compatibilidad como saber que modelo kobo tengo",
+    "evitar errores fundas kobo ereaders"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "Kobo Libra Colour/2/H2O, Clara Colour/BW/2E/HD, Nia, Sage y Elipsa 2E",
+    "modelCodes": "N428, N418, N873, N367, N365, N506, N249, N306, N778, N605",
+    "screenSize": "6\" / 7\" / 8\" / 10.3\"",
+    "dimensionsMm": "112 × 160 × 9,2 mm (Clara) a 193 × 227 × 7,5 mm (Elipsa 2E)",
+    "keyAlert": "Comprueba siempre el código N (como N428 o N367): dos Kobo de 6\" o 7\" cambian de grosor, puerto USB-C y posición del botón trasero."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-18",
+  "publishedAt": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "readTime": "7 min de lectura",
+  "wordCount": 1329,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para saber qué modelo de Kobo tienes, abre el menú Más > Configuración > Información del dispositivo (o Acerca de Kobo) desde la pantalla de inicio: allí verás el nombre comercial exacto. Si está apagado, gira el lector y busca en la parte inferior de la carcasa trasera el código regulatorio que empieza por «N» (por ejemplo, N428 o N367). Con ese código N y sus milímetros acertarás siempre con la funda.",
+  "products": [
+    {
+      "name": "Kobo SleepCover Oficial por código N",
+      "badge": "Ajuste Oficial Exacto",
+      "bestFor": "Quienes buscan tapa con encendido automático e imán trasero calibrado",
+      "compatibility": "Moldes dedicados: Libra Colour (N428), Clara Colour/BW (N367/N365) y Elipsa 2E (N605)",
+      "material": "Cuero vegano reciclado y microfibra",
+      "weight": "100–146 g según tamaño",
+      "priceRange": "29–50 € / $29–$49",
+      "keySpecs": [
+        "Activación magnética Sleep/Wake",
+        "Recortes exactos de botón y USB-C",
+        "Versiones plegables tipo origami"
+      ],
+      "pros": [
+        "Encaje milimétrico por modelo",
+        "Imanes traseros firmes al doblar"
+      ],
+      "cons": [
+        "Precio superior a terceras marcas",
+        "Bordes parcialmente expuestos en modelos finos"
+      ],
+      "analysis": "La Kobo SleepCover oficial fabrica moldes específicos por código N, algo esencial entre generaciones muy parecidas. Mientras Clara Colour (N367) y Clara BW (N365) comparten la misma funda, no sirven para Clara 2E (N506) ni Clara HD (N249).",
+      "queryES": "Kobo SleepCover funda oficial",
+      "queryUS": "Kobo SleepCover official case"
+    },
+    {
+      "name": "TUDIA SKN FLIP para eReaders Kobo",
+      "badge": "Antigolpes Trasera Clara",
+      "bestFor": "Proteger las cuatro esquinas mostrando el color o pegatinas del lector",
+      "compatibility": "Versiones específicas para Libra Colour (N428), Libra 2 (N418) y Clara Colour/BW (N367/N365)",
+      "material": "TPU transparente antiamarilleo y cubierta de poliuretano",
+      "weight": "110–150 g",
+      "priceRange": "18–24 € / $17–$23",
+      "keySpecs": [
+        "Esquinas reforzadas contra caídas",
+        "Tapa delantera con Sleep/Wake",
+        "Laterales texturizados de agarre"
+      ],
+      "pros": [
+        "Mayor protección perimetral que las tapas finas",
+        "Trasera transparente personalizable"
+      ],
+      "cons": [
+        "La tapa no se imanta atrás al abrirla",
+        "Exige seleccionar el código N exacto"
+      ],
+      "analysis": "La TUDIA SKN FLIP utiliza un chasis flexible de TPU moldeado a cada generación de Kobo. Verificar tu código N antes de pedirla garantiza que el orificio del botón trasero y el puerto USB-C queden perfectamente alineados sin presionar la carcasa.",
+      "queryES": "TUDIA SKN FLIP funda Kobo",
+      "queryUS": "TUDIA SKN FLIP Kobo case"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-mirar-el-modelo-en-ajustes-del-kobo",
+      "heading": "Cómo ver el nombre y modelo exacto desde los ajustes del Kobo",
+      "level": 2,
+      "paragraphs": [
+        "Si tu lector enciende con normalidad, resolver como saber que modelo kobo tengo lleva menos de diez segundos desde la interfaz del sistema. Muchas veces recordamos haber comprado un Kobo de 6 o 7 pulgadas, pero confundimos generaciones cercanas como Clara 2E y Clara BW o Libra 2 y Libra Colour.",
+        "Entra en la pantalla principal, pulsa el icono «Más» en la esquina inferior derecha, abre «Configuración» y toca en «Acerca de [nombre]» o «Información del dispositivo». En la parte superior aparecerá la denominación comercial exacta junto a la versión de software y los datos regulatorios."
+      ],
+      "bullets": [
+        "Pulsa Más (tres rayas horizontales) en la barra inferior.",
+        "Entra en Configuración > Información del dispositivo.",
+        "Anota el nombre completo (por ejemplo, Kobo Libra Colour o Kobo Clara BW)."
+      ]
+    },
+    {
+      "id": "donde-esta-el-codigo-n-en-la-carcasa",
+      "heading": "Dónde encontrar el código N grabado en la carcasa trasera",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el eReader está sin batería o bloqueado en pantalla, la clave definitiva está impresa directamente en el plástico del propio dispositivo. Dale la vuelta y revisa con buena luz la zona inferior de la tapa trasera, justo debajo del logotipo o junto a los sellos de certificación CE y FCC.",
+        "Ahí verás una línea discreta con el texto «Model: Nxxx» (por ejemplo, N428 en el Libra Colour o N367 en el Clara Colour). En modelos muy antiguos como el Kobo Touch o el Aura original, el código puede encontrarse también en la etiqueta del canto inferior o junto a la ranura microSD."
+      ],
+      "callout": {
+        "label": "Las variantes con letra final",
+        "text": "Algunos lectores muestran una letra al final del código, como N428B o N778K. A efectos de fundas y protectores, las medidas exteriores son idénticas al código base."
+      }
+    },
+    {
+      "id": "tabla-codigos-n-y-medidas-kobo",
+      "heading": "Tabla maestra de códigos N, pulgadas y medidas exactas en milímetros",
+      "level": 2,
+      "paragraphs": [
+        "Comprar una funda o carcasa guiándote solo por las pulgadas provoca la mayoría de devoluciones en Amazon. Kobo ha mantenido pantallas de 6 y 7 pulgadas durante varias generaciones modificando el grosor, el radio de las esquinas, la ubicación del botón de encendido trasero y el salto de Micro-USB a USB-C.",
+        "En esta tabla tienes reunidos todos los modelos modernos y clásicos más habituales con su código N, dimensiones exactas en milímetros, tipo de conector y notas prácticas de compatibilidad entre estuches."
+      ],
+      "table": {
+        "caption": "Códigos N de Kobo, medidas exactas y compatibilidad de fundas",
+        "headers": [
+          "Modelo Kobo",
+          "Código N",
+          "Pantalla",
+          "Medidas (mm)",
+          "Puerto y compatibilidad de funda"
+        ],
+        "rows": [
+          [
+            "Kobo Libra Colour",
+            "N428 / N428B",
+            "7\"",
+            "144,6 × 161 × 8,3",
+            "USB-C · Molde propio (no vale para Libra 2)"
+          ],
+          [
+            "Kobo Libra 2",
+            "N418",
+            "7\"",
+            "144,6 × 161,6 × 9,0",
+            "USB-C · Molde propio (más grueso y alto)"
+          ],
+          [
+            "Kobo Libra H2O",
+            "N873",
+            "7\"",
+            "144 × 159 × 5,0–7,8",
+            "Micro-USB · Molde propio"
+          ],
+          [
+            "Kobo Clara Colour",
+            "N367",
+            "6\"",
+            "112 × 160 × 9,2",
+            "USB-C · Comparte funda con Clara BW"
+          ],
+          [
+            "Kobo Clara BW",
+            "N365",
+            "6\"",
+            "112 × 160 × 9,2",
+            "USB-C · Comparte funda con Clara Colour"
+          ],
+          [
+            "Kobo Clara 2E",
+            "N506",
+            "6\"",
+            "112,05 × 159,02 × 8,66",
+            "USB-C · Incompatible con Clara BW/Colour"
+          ],
+          [
+            "Kobo Clara HD",
+            "N249",
+            "6\"",
+            "110 × 159,6 × 8,35",
+            "Micro-USB · Molde propio"
+          ],
+          [
+            "Kobo Nia",
+            "N306",
+            "6\"",
+            "112,4 × 159,3 × 9,2",
+            "Micro-USB · Botón superior, molde propio"
+          ],
+          [
+            "Kobo Sage",
+            "N778 / N778K",
+            "8\"",
+            "160,5 × 181,4 × 7,6",
+            "USB-C · Molde propio"
+          ],
+          [
+            "Kobo Forma",
+            "N782",
+            "8\"",
+            "160 × 177,7 × 8,5",
+            "Micro-USB · Borde fino 4,2 mm, molde propio"
+          ],
+          [
+            "Kobo Elipsa 2E",
+            "N605",
+            "10,3\"",
+            "193 × 227 × 7,5",
+            "USB-C · Incompatible con Elipsa 1ª gen (N604)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pistas-rapidas-sin-codigo-n-puertos-y-botones",
+      "heading": "Pistas rápidas si el código está borrado: puerto USB, botones y color",
+      "level": 2,
+      "paragraphs": [
+        "Si el texto serigrafiado de la parte trasera se ha desgastado por el uso sin estuche, todavía puedes identificar tu Kobo combinando tres rasgos físicos sencillos: el puerto de carga, la posición del botón de encendido y el bisel lateral.",
+        "Por ejemplo, en la gama de 6 pulgadas el Kobo Clara HD (N249) y el Kobo Nia (N306) llevan conector Micro-USB, mientras que Clara 2E, Clara BW y Clara Colour ya montan USB-C. Entre los modelos de 7 pulgadas asimétricos, el Libra H2O usa Micro-USB, mientras que Libra 2 y Libra Colour emplean USB-C; si tu pantalla muestra portadas y subrayados en color pastel, tienes un Libra Colour (N428) o un Clara Colour (N367)."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-al-comprar-fundas-kobo",
+      "heading": "Errores típicos al elegir funda Kobo en Amazon y cómo evitarlos",
+      "level": 2,
+      "paragraphs": [
+        "El tropiezo más habitual ocurre dentro de la serie Clara: muchos vendedores agrupan erróneamente el Kobo Clara 2E junto al Clara BW y Clara Colour en títulos genéricos de Amazon. Sin embargo, los Clara Colour (N367) y Clara BW (N365) son medio milímetro más gruesos (9,2 mm frente a 8,66 mm) y reubican el botón trasero, por lo que una carcasa rígida del 2E no cierra o presiona el encendido.",
+        "Algo similar sucede entre Kobo Libra 2 (N418) y Kobo Libra Colour (N428), o entre Kobo Elipsa (N604) y Elipsa 2E (N605). Antes de pulsar el botón de compra, contrasta siempre el código N de la ficha del producto con el de tu lector y evita fundas universales con gomas elásticas en las esquinas que tapan puertos o rozan los botones físicos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve una funda de Kobo Clara 2E para el Kobo Clara BW o Clara Colour?",
+      "answer": "No encaja correctamente. Aunque los tres tienen pantalla de 6 pulgadas y puerto USB-C, el Kobo Clara 2E (N506) mide 112,05 × 159,02 × 8,66 mm, mientras que Clara BW (N365) y Clara Colour (N367) miden 112 × 160 × 9,2 mm y cambian la ubicación del botón trasero."
+    },
+    {
+      "question": "¿Qué modelos de Kobo comparten exactamente la misma funda?",
+      "answer": "Los únicos modelos recientes totalmente intercambiables entre sí son el Kobo Clara Colour (N367) y el Kobo Clara BW (N365), ya que comparten chasis idéntico de 112 × 160 × 9,2 mm, botones y puerto USB-C. El resto de familias requieren su molde específico."
+    },
+    {
+      "question": "¿Dónde aparece el código N si mi Kobo no enciende?",
+      "answer": "Gira el dispositivo y busca en la parte inferior de la carcasa trasera la serigrafía regulatoria junto a los logotipos CE y FCC: verás «Model: Nxxx» (como N428, N418, N367 o N506). También figura en la etiqueta blanca de la caja original."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-kobo-clara-colour-y-bw",
+    "mejores-fundas-kobo-libra-colour",
+    "kobo-libra-colour-notebook-sleepcover-analisis",
+    "sirve-funda-kobo-libra-2-para-libra-colour"
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "id": 84,
+  "slug": "compatibilidad-xiaomi-focus-pen-y-smart-pen-2",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fundas-xiaomi-pad",
+  "title": "Compatibilidad Xiaomi Focus Pen y Smart Pen 2",
+  "metaDescription": "Guía práctica sobre xiaomi focus pen vs smart pen 2. Respuesta directa con medidas exactas en milímetros, códigos de modelo y consejos para evitar errores.",
+  "primaryKeyword": "xiaomi focus pen vs smart pen 2",
+  "secondaryKeywords": [
+    "xiaomi focus pen vs smart pen 2 guia",
+    "xiaomi focus pen vs smart pen 2 medidas",
+    "compatibilidad xiaomi focus pen vs smart pen 2",
+    "evitar errores fundas xiaomi pad"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "Xiaomi Pad 5 / Pad 6 (Smart Pen 2) frente a Xiaomi Pad 6S Pro / Pad 7 / Pad 7 Pro (Focus Pen)",
+    "modelCodes": "23031MP19G (Smart Pen 2) / 23089MP43C (Focus Pen)",
+    "screenSize": "11.0\" / 11.2\" / 12.4\"",
+    "dimensionsMm": "160 × 8.8 mm en ambos lápices (13 g Smart Pen 2 vs 15.6 g Focus Pen)",
+    "keyAlert": "No son intercambiables: cambian el protocolo del digitalizador y los botones. Tampoco funcionan en Redmi Pad Pro ni Redmi Pad SE."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-09",
+  "publishedAt": "2027-01-09",
+  "updatedAt": "2027-01-09",
+  "readTime": "8 min de lectura",
+  "wordCount": 1556,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Al comparar Xiaomi Focus Pen vs Smart Pen 2, ambos miden exactamente 160 × 8.8 mm, pero no son compatibles entre generaciones. El Xiaomi Focus Pen (23089MP43C, 15.6 g, 8,192 niveles de presión y 3 botones) solo funciona en Xiaomi Pad 6S Pro 12.4, Pad 7 y Pad 7 Pro. El Xiaomi Smart Pen 2 (23031MP19G, 13 g, 4,096 niveles y 2 botones) corresponde a Xiaomi Pad 5 y Pad 6. Ninguno sirve en la gama Redmi Pad.",
+  "products": [
+    {
+      "name": "Xiaomi Focus Pen",
+      "badge": "Lápiz oficial Pad 6S Pro y Pad 7",
+      "bestFor": "Usuarios de Xiaomi Pad 7, Pad 7 Pro y Pad 6S Pro 12.4 que dibujan o presentan diapositivas",
+      "compatibility": "Xiaomi Pad 7 (2410CRP4CG), Xiaomi Pad 7 Pro (24091RPADG) y Xiaomi Pad 6S Pro 12.4",
+      "material": "Cuerpo estilizado en acabado mate con botón Spotlight y punta de baja fricción",
+      "weight": "15.6 g (160 × 8.8 mm)",
+      "priceRange": "79–99 € / $85–$105",
+      "keySpecs": [
+        "8,192 niveles de sensibilidad a la presión y muestreo de 240 Hz",
+        "Latencia ultrabaja cercana a 3 ms en apps nativas compatibles",
+        "3 botones físicos: escritura, captura y botón multifunción Spotlight"
+      ],
+      "pros": [
+        "Trazado más preciso y respuesta inmediata en pantallas recientes",
+        "El botón Spotlight sirve como puntero láser virtual y disparador remoto",
+        "Carga magnética rápida acoplado al marco superior de la tablet"
+      ],
+      "cons": [
+        "Autonomía continua de unas 11 a 11.5 horas, muy inferior al Smart Pen 2",
+        "Incompatible por hardware con Xiaomi Pad 5, Pad 6 y familia Redmi Pad"
+      ],
+      "analysis": "El Xiaomi Focus Pen es el accesorio obligado si estrenas una Pad 7, Pad 7 Pro o Pad 6S Pro. Sus 8,192 niveles y botón Spotlight añaden funciones de presentación muy prácticas, aunque conviene elegir una funda con borde descubierto para aprovechar su carga magnética diaria.",
+      "queryES": "Xiaomi Focus Pen lápiz oficial",
+      "queryUS": "Xiaomi Focus Pen stylus"
+    },
+    {
+      "name": "Xiaomi Smart Pen 2",
+      "badge": "Lápiz oficial Pad 5 y Pad 6",
+      "bestFor": "Estudiantes y usuarios de Xiaomi Pad 6 o Pad 5 que buscan máxima autonomía entre cargas",
+      "compatibility": "Xiaomi Pad 6 (23043RP34G), Pad 6 Pro y serie Xiaomi Pad 5 (21051182G)",
+      "material": "Cuerpo ligero blanco mate con punta de elastómero en ángulo de 26°",
+      "weight": "13 g (160 × 8.8 mm)",
+      "priceRange": "69–95 € / $75–$99",
+      "keySpecs": [
+        "4,096 niveles de presión con fuerza de activación desde 5 gramos",
+        "Batería de hasta 150 horas de escritura continua con carga magnética",
+        "Carga ultrarrápida: 1 minuto aporta alrededor de 7 horas de uso"
+      ],
+      "pros": [
+        "Autonomía sobresaliente de hasta 150 horas por ciclo completo",
+        "Muy ligero en mano (13 g) para sesiones largas de apuntes",
+        "Retrocompatible con la generación anterior Xiaomi Pad 5"
+      ],
+      "cons": [
+        "No funciona en Xiaomi Pad 7, Pad 7 Pro ni Pad 6S Pro",
+        "Carece de botón Spotlight de puntero láser"
+      ],
+      "analysis": "El Xiaomi Smart Pen de segunda generación sigue siendo una compra fantástica si usas una Xiaomi Pad 6 o Pad 5. Pesa apenas 13 gramos, ofrece 150 horas reales de autonomía y se carga por completo en unos 18 minutos acoplado al lateral magnético de la tablet.",
+      "queryES": "Xiaomi Smart Pen 2 generacion",
+      "queryUS": "Xiaomi Smart Pen 2nd generation"
+    }
+  ],
+  "sections": [
+    {
+      "id": "medidas-exactas-y-ficha-tecnica-en-milimetros",
+      "heading": "Medidas exactas en milímetros y diferencias técnicas reales",
+      "level": 2,
+      "paragraphs": [
+        "En dimensiones exteriores cuesta distinguir a simple vista un Xiaomi Focus Pen de un Xiaomi Smart Pen 2: ambos comparten una longitud exacta de 160 mm y un diámetro de 8.8 mm, muy próximo al de un lápiz tradicional. Sin embargo, al sostenerlos notas de inmediato el reparto interno: el Focus Pen sube hasta los 15.6 gramos, mientras el Smart Pen de segunda generación se queda en unos ligeros 13 gramos.",
+        "La diferencia crítica no está en la carcasa sino en el digitalizador y los controles. El Focus Pen duplica la resolución de presión hasta 8,192 niveles, rebaja la latencia a unos 3 ms y suma un tercer botón Spotlight para usar el lápiz como puntero virtual o disparador de cámara. A cambio de ese despliegue electrónico, su batería ronda las 11 a 11.5 horas, frente a las impresionantes 150 horas del Smart Pen 2."
+      ],
+      "table": {
+        "caption": "Comparativa técnica verificada: Xiaomi Focus Pen frente a Xiaomi Smart Pen 2",
+        "headers": [
+          "Especificación",
+          "Xiaomi Focus Pen",
+          "Xiaomi Smart Pen (2ª Gen)"
+        ],
+        "rows": [
+          [
+            "Código de modelo",
+            "23089MP43C",
+            "23031MP19G"
+          ],
+          [
+            "Dimensiones (largo × diámetro)",
+            "160 × 8.8 mm",
+            "160 × 8.8 mm"
+          ],
+          [
+            "Peso",
+            "15.6 g",
+            "13 g"
+          ],
+          [
+            "Niveles de presión y muestreo",
+            "8,192 niveles / 240 Hz",
+            "4,096 niveles / 240 Hz"
+          ],
+          [
+            "Botones físicos",
+            "3 botones (Escritura, Captura, Spotlight)",
+            "2 botones (Principal y Secundario)"
+          ],
+          [
+            "Autonomía estimada",
+            "~11–11.5 horas de uso continuo",
+            "Hasta 150 horas de escritura"
+          ],
+          [
+            "Carga rápida magnética",
+            "1 min ≈ 40 min de uso",
+            "1 min ≈ 7 h (100 % en ~18 min)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "compatibilidad-por-tablet-y-codigos-de-modelo",
+      "heading": "Qué tablet acepta cada lápiz según su código de modelo",
+      "level": 2,
+      "paragraphs": [
+        "El motivo por el que estos lápices no son intercambiables radica en la pila de protocolo del panel táctil. Xiaomi actualizó el digitalizador a partir de la Xiaomi Pad 6S Pro de 12.4 pulgadas y lo mantuvo en las Xiaomi Pad 7 y Pad 7 Pro, dejando al Smart Pen 2 limitado a las generaciones Pad 5 y Pad 6.",
+        "También conviene disipar una duda muy repetida en consultas de compra: ni el Xiaomi Focus Pen ni el Xiaomi Smart Pen 2 son compatibles con la Redmi Pad Pro, la Redmi Pad SE ni la Redmi Pad original. Si tienes una Redmi Pad Pro, el único lápiz activo oficial que empareja y ofrece rechazo de palma es el Redmi Smart Pen independiente."
+      ],
+      "table": {
+        "caption": "Matriz oficial de compatibilidad por modelo de tablet Xiaomi y Redmi",
+        "headers": [
+          "Tablet y código global",
+          "Xiaomi Focus Pen",
+          "Xiaomi Smart Pen 2",
+          "Alternativa correcta si no vale"
+        ],
+        "rows": [
+          [
+            "Xiaomi Pad 5 (21051182G)",
+            "No compatible",
+            "Compatible",
+            "Xiaomi Smart Pen 1ª o 2ª Gen"
+          ],
+          [
+            "Xiaomi Pad 6 (23043RP34G)",
+            "No compatible",
+            "Compatible",
+            "Xiaomi Smart Pen 2"
+          ],
+          [
+            "Xiaomi Pad 6S Pro 12.4\"",
+            "Compatible",
+            "No compatible",
+            "Xiaomi Focus Pen"
+          ],
+          [
+            "Xiaomi Pad 7 / 7 Pro (2410CRP4CG / 24091RPADG)",
+            "Compatible",
+            "No compatible",
+            "Xiaomi Focus Pen"
+          ],
+          [
+            "Redmi Pad Pro (2405CRPFDG)",
+            "No compatible",
+            "No compatible",
+            "Redmi Smart Pen oficial"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Ojo con la compatibilidad",
+        "text": "Antes de comprar el lápiz, abre Ajustes > Sobre la tablet y confirma si tu equipo pertenece a la serie Xiaomi Pad 6 (Smart Pen 2) o Pad 7 / 6S Pro (Focus Pen)."
+      }
+    },
+    {
+      "id": "impacto-de-la-funda-en-la-carga-magnetica",
+      "heading": "Cómo influyen las fundas en la carga magnética y los compartimentos",
+      "level": 2,
+      "paragraphs": [
+        "Tanto el Focus Pen como el Smart Pen 2 prescinden de puerto USB-C: ambos cargan por inducción acoplándose a la franja magnética del borde de la tablet. Ese detalle convierte a la funda en un factor crítico. Si eliges una carcasa antigolpes con marco lateral grueso de silicona o plástico duro tapando esa zona, el lápiz ni cargará ni quedará imantado con fuerza.",
+        "Algo parecido ocurre con los estuches que incluyen un raíl rígido moldeado para guardar el lápiz. Aunque los dos miden 160 × 8.8 mm, la disposición de sus tres o dos botones cambia, y forzar un molde plástico demasiado estrecho puede mantener pulsado el botón Spotlight o desgastar el recubrimiento mate del cuerpo."
+      ],
+      "bullets": [
+        "Si buscas carga directa sin sacar la funda, elige cubiertas magnéticas abiertas o carcasas con rebaje lateral descubierto en la zona imantada.",
+        "Si prefieres una ranura interior cerrada para evitar que el lápiz caiga en la mochila, recuerda que deberás sacarlo y pegarlo al marco cada vez que toque recargarlo."
+      ]
+    },
+    {
+      "id": "autonomia-puntas-y-experiencia-de-escritura",
+      "heading": "Autonomía real, botones extra y ergonomía al tomar apuntes",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia de autonomía marca dos ritmos de uso muy distintos. Con el Smart Pen 2 puedes pasar semanas tomando apuntes universitarios gracias a sus 150 horas teóricas y a una carga rápida que recupera 7 horas de escritura en solo un minuto. Si usas una funda libro con compartimento separado del borde magnético, apenas notarás la necesidad de recargarlo.",
+        "El Focus Pen consume mucha más energía porque mantiene enlace constante de baja latencia cercano a 3 ms y alimenta la electrónica del botón Spotlight, ofreciendo alrededor de 11 a 11.5 horas seguidas (y unos 40 minutos tras un minuto pegado). En contrapartida, la sensación de inmediatez al bocetar sobre el panel 3:2 de la Pad 7 es claramente superior."
+      ]
+    },
+    {
+      "id": "consejos-para-evitar-errores-al-comprar",
+      "heading": "Tres comprobaciones rápidas antes de comprar stylus o funda en Amazon",
+      "level": 2,
+      "paragraphs": [
+        "Primero, desconfía de los anuncios de terceros que mezclan «para Pad 6 / Pad 7 / Redmi Pad Pro» en una misma variante: cada tablet tiene dimensiones, pines pogo y módulo de cámara distintos, igual que cada generación exige su lápiz oficial concreto.",
+        "Segundo, si compras una funda con solapa protectora para el lápiz —muy útil en el transporte diario—, comprueba en las reseñas que los imanes de la tapa no debiliten el agarre ni bloqueen la detección de carga inalámbrica del Focus Pen."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar el Xiaomi Focus Pen en una Xiaomi Pad 6 o el Smart Pen 2 en una Pad 7?",
+      "answer": "No. Aunque ambos lápices miden 160 × 8.8 mm, utilizan protocolos de digitalizador distintos y no emparejan fuera de su generación. El Smart Pen 2 solo funciona en Xiaomi Pad 5 y Pad 6, mientras el Focus Pen está restringido a Xiaomi Pad 6S Pro, Pad 7 y Pad 7 Pro."
+    },
+    {
+      "question": "¿Sirven el Focus Pen o el Smart Pen 2 en una Redmi Pad Pro o Redmi Pad SE?",
+      "answer": "No son compatibles con la línea Redmi. La Redmi Pad Pro requiere obligatoriamente el Redmi Smart Pen oficial (4,096 niveles y Bluetooth 5.1) para ofrecer rechazo de palma y sensibilidad a la presión, mientras la Redmi Pad SE básica no admite lápices activos propietarios de Xiaomi."
+    },
+    {
+      "question": "¿Una funda con soporte para lápiz sirve igual para ambos modelos?",
+      "answer": "Si la funda utiliza un lazo elástico o un canal amplio de silicona blanda, sí alojará ambos sin problemas porque comparten 160 × 8.8 mm. En cambio, en fundas con raíl de plástico rígido o si necesitas carga magnética directa, elige siempre el molde específico para tu modelo de tablet."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-xiaomi-pad-7-y-7-pro",
+    "mejores-fundas-redmi-pad-pro-y-redmi-pad-se",
+    "mejores-fundas-xiaomi-pad-6s-pro-y-redmi-pad-se-8-7",
+    "mejores-fundas-xiaomi-pad-6"
+  ]
+}

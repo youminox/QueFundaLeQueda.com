@@ -1,0 +1,210 @@
+{
+  "id": 46,
+  "slug": "configurar-teclado-bluetooth-espanol-enie-ipad-android",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "teclados-y-soportes",
+  "title": "Cómo Configurar la Letra Ñ en Teclado Bluetooth",
+  "metaDescription": "Guía práctica sobre poner ñ teclado bluetooth ipad android. Respuesta directa con medidas exactas en milímetros, códigos de modelo y consejos para.",
+  "primaryKeyword": "poner ñ teclado bluetooth ipad android",
+  "secondaryKeywords": [
+    "poner ñ teclado bluetooth ipad android guia",
+    "poner ñ teclado bluetooth ipad android medidas",
+    "compatibilidad poner ñ teclado bluetooth ipad android",
+    "evitar errores teclados y soportes"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "iPad (iPadOS 17/18/26) y tablets Android (Samsung, Xiaomi, Lenovo)",
+    "modelCodes": "A2696, A3354, A2902, A2836 / SM-X510, SM-X710 / TB330FU",
+    "screenSize": "8.3\" / 10.9\" / 11\" / 12.4\" / 13\"",
+    "dimensionsMm": "Teclados ISO 105 teclas (~250 × 105 × 8.9 mm) vs ANSI 104 teclas",
+    "keyAlert": "Si tu teclado físico es ANSI inglés (Intro rectangular horizontal), la Ñ funciona igual tras elegir Español en el sistema, aunque esté impreso un punto y coma."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-18",
+  "publishedAt": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 1259,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para poner ñ teclado bluetooth ipad android, entra en Ajustes con el teclado ya emparejado y cambia la distribución del teclado físico a Español. En iPadOS ve a Ajustes > General > Teclado > Teclado físico y elige Español o Español - ISO. En Android abre Administración general o Sistema > Idioma y entrada > Teclado físico y activa Español. La tecla situada a la derecha de la L escribirá la Ñ al instante.",
+  "products": [
+    {
+      "name": "Logitech Keys-To-Go 2 (Distribución Español QWERTY)",
+      "badge": "Español ISO oficial",
+      "bestFor": "Usuarios de iPad, Android y móvil que buscan tecla Ñ física dedicada y perfil ultrafino",
+      "compatibility": "iPadOS, iOS, Android, Windows y macOS por Bluetooth (Easy-Switch 3 dispositivos)",
+      "material": "Policarbonato compacto con tapa protectora integrada de poliuretano",
+      "weight": "222 g",
+      "priceRange": "75–89 € / $79–$89",
+      "keySpecs": [
+        "Tecla Ñ física en diseño ISO español",
+        "250 × 105 × 4.35–8.97 mm",
+        "Recorrido de tijera 1 mm y paso de 18 mm"
+      ],
+      "pros": [
+        "Incluye tecla Ñ y símbolos españoles grabados",
+        "Cambia entre iPad y Android con un toque"
+      ],
+      "cons": [
+        "Sin retroiluminación",
+        "No integra soporte para la tablet"
+      ],
+      "analysis": "En su versión española de Amazon España, el Logitech Keys-To-Go 2 trae la tecla Ñ grabada y atajos rotulados para iPadOS y Android. Con 250 × 105 mm y 222 g, cabe junto a cualquier funda folio sin problemas de compatibilidad por código de modelo.",
+      "queryES": "Logitech Keys-To-Go 2 teclado español",
+      "queryUS": "Logitech Keys-To-Go 2 Bluetooth keyboard"
+    },
+    {
+      "name": "ESR Rebound Magnetic Keyboard (Versión Español)",
+      "badge": "Funda teclado Ñ",
+      "bestFor": "Quienes prefieren una funda magnética flotante para iPad con trackpad y distribución española",
+      "compatibility": "Versiones específicas para iPad 10/11 A16 (A2696, A3354), Air 11\"/13\" (A2902, A3266) y Pro 11\"/13\" (A2836, A2925)",
+      "material": "Cuero vegano PU, base imantada de policarbonato y teclas ABS retroiluminadas",
+      "weight": "680–760 g (11\")",
+      "priceRange": "95–135 € / $99–$139",
+      "keySpecs": [
+        "Disponible en QWERTY Español con Ñ",
+        "Trackpad multitáctil y retroiluminación",
+        "Carga USB-C independiente"
+      ],
+      "pros": [
+        "Teclas retroiluminadas cómodas de noche",
+        "Cierre magnético seguro para el lápiz"
+      ],
+      "cons": [
+        "Exclusiva para el código A de cada iPad",
+        "Añade más peso que un teclado aparte"
+      ],
+      "analysis": "Si optas por funda con teclado, verifica en la ficha que indique «Español» o «ES QWERTY» antes de comprar, porque muchos vendedores mezclan variantes US ANSI más baratas. Al emparejarla por Bluetooth con iPadOS, selecciona Español - ISO para cuadrar la Ñ y la tecla de arroba.",
+      "queryES": "ESR Rebound Keyboard español iPad",
+      "queryUS": "ESR Rebound Magnetic Keyboard Case iPad"
+    }
+  ],
+  "sections": [
+    {
+      "id": "configurar-enie-teclado-bluetooth-ipad",
+      "heading": "Cómo activar la letra Ñ en iPad y iPadOS paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "En las tablets de Apple, cambiar el idioma del teclado en pantalla no modifica el mapa del teclado Bluetooth conectado. Por eso muchos ven la interfaz en español pero siguen obteniendo un punto y coma al pulsar la tecla de la Ñ.",
+        "Para resolver poner ñ teclado bluetooth ipad android en un iPad 10 (A2696), iPad A16 (A3354), Air M2 (A2902) o Pro M4 (A2836), enlaza el teclado primero: solo encendido aparece su menú en Ajustes."
+      ],
+      "bullets": [
+        "Abre Ajustes > General > Teclado con el teclado conectado.",
+        "Pulsa en «Teclado físico» y toca el idioma actual del accesorio.",
+        "Elige «Español» o «Español - ISO» si tienes Intro en L.",
+        "Pulsa Control + Espacio para alternar idiomas al vuelo."
+      ]
+    },
+    {
+      "id": "configurar-teclado-fisico-espanol-android",
+      "heading": "Cómo configurar la Ñ en tablets Android: Samsung, Xiaomi y Lenovo",
+      "level": 2,
+      "paragraphs": [
+        "En Android la ruta cambia según la marca, pero siempre exige asignar el diseño físico aparte. En Samsung Galaxy Tab (S9 FE SM-X510 o S9 SM-X710), ve a Ajustes > Administración general > Idioma y entrada > Teclado físico y marca Español.",
+        "En Xiaomi Pad con HyperOS o MIUI entra en Ajustes > Ajustes adicionales > Idiomas e introducción > Teclado físico (o Lápiz y teclado), abre «Configurar diseños» y deja solo Español. En Lenovo Tab (M11 TB330FU o P12) la ruta es Ajustes > Sistema > Idiomas e introducción > Teclado físico."
+      ],
+      "callout": {
+        "label": "Si Android ignora la Ñ",
+        "text": "Algunas ROM fallan con teclados Bluetooth genéricos usando Gboard. Instala Microsoft SwiftKey como teclado predeterminado y asigna ahí la distribución española."
+      }
+    },
+    {
+      "id": "diferencia-teclado-iso-espanol-vs-ansi-ingles",
+      "heading": "Teclado ISO español frente a ANSI inglés o latinoamericano: medidas y teclas",
+      "level": 2,
+      "paragraphs": [
+        "Antes de culpar al sistema operativo, observa el diseño físico. Europa usa el estándar ISO de 105 teclas (o compacto de ~250 × 105 mm en tablets), mientras Estados Unidos y parte de Latinoamérica emplean teclados ANSI de 104 teclas.",
+        "Fíjate en la tecla Intro y en el Shift izquierdo. Si el Intro es una barra horizontal de una fila, es ANSI: puedes escribir la Ñ eligiendo Español en iPadOS o Android pulsando junto a la L (donde va el punto y coma), pero faltará la tecla junto al Shift."
+      ],
+      "table": {
+        "caption": "Comparativa de distribuciones físicas en teclados Bluetooth para tablet",
+        "headers": [
+          "Característica",
+          "Español España (ISO)",
+          "Español Latinoamérica (ANSI/ISO)",
+          "Inglés EE. UU. (ANSI)"
+        ],
+        "rows": [
+          [
+            "Tecla Intro",
+            "Vertical alta en forma de L (2 filas)",
+            "Horizontal (ANSI) o en L según marca",
+            "Horizontal rectangular (1 fila)"
+          ],
+          [
+            "Tecla Ñ física",
+            "Sí, grabada a la derecha de la L",
+            "Sí, grabada a la derecha de la L",
+            "No; muestra punto y coma (; :)"
+          ],
+          [
+            "Tecla junto al Shift izquierdo",
+            "Sí, incluye símbolos < y >",
+            "Solo en versiones ISO; ausente en ANSI",
+            "No existe (Shift izquierdo más largo)"
+          ],
+          [
+            "Ubicación habitual de @",
+            "Alt Gr + 2 (u Option + 2 en Mac/iPad)",
+            "Alt Gr + Q o Alt Gr + 2 según variante",
+            "Shift + 2 (cambia al poner sistema ES)"
+          ],
+          [
+            "Ajuste recomendado en iPadOS",
+            "Español o Español - ISO",
+            "Español (Latinoamérica)",
+            "Español (si quieres Ñ en la tecla ;)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "solucion-simbolos-cambiados-y-tildes",
+      "heading": "Por qué salen símbolos cambiados al escribir tildes y cómo arreglarlo",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios logran poner la Ñ pero al pulsar la tilde aparece un corchete. Eso ocurre al elegir «Español (Latinoamérica)» en un teclado físico español de España, o al dejar el teclado Bluetooth en modo Windows/Android cuando usas un iPad.",
+        "Los teclados inalámbricos compactos usan atajos como Fn + Q (Android), Fn + W (Windows) y Fn + E (iPadOS). Si el teclado está en modo Windows dentro de iPadOS, los modificadores Option/Alt y la arroba se descolocan."
+      ],
+      "bullets": [
+        "Alterna entre «Español» y «Español - ISO» en iPadOS si notas invertidas º/ª y < >.",
+        "Pulsa el atajo Fn + iOS/Mac en teclados multiplataforma antes de configurar iPadOS.",
+        "Deja un solo idioma en Android para evitar cambios involuntarios con Shift + Espacio."
+      ]
+    },
+    {
+      "id": "que-comprobar-antes-de-comprar-teclado-amazon",
+      "heading": "Qué comprobar en Amazon antes de comprar un teclado o funda teclado",
+      "level": 2,
+      "paragraphs": [
+        "El error habitual al comprar en teclados y soportes es fijarse solo en la foto principal. Muchos anuncios muestran imágenes en inglés ANSI y entregan el teclado sin Ñ física aunque citen soporte en español.",
+        "Verifica que el título indique «QWERTY Español» o «ES Layout», y revisa las medidas: para tablets de 11 pulgadas (~248 a 250 mm de largo), busca un paso entre teclas de 17 a 18 mm. Si eliges una funda como ESR Rebound Keyboard, comprueba también tu código A."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede poner la Ñ en un teclado Bluetooth inglés sin la letra impresa?",
+      "answer": "Sí. Aunque sea un teclado ANSI inglés, al elegir Español en Ajustes > General > Teclado > Teclado físico en iPadOS o en Teclado físico dentro de Android, la tecla del punto y coma a la derecha de la L escribirá la Ñ minúscula y mayúscula."
+    },
+    {
+      "question": "¿Qué diferencia hay entre Español y Español - ISO en iPadOS?",
+      "answer": "Español - ISO ajusta el mapeo de teclados europeos de 105 teclas con Intro en L y tecla extra junto al Shift izquierdo (< y >). En teclados españoles oficiales de Apple o Logitech, Español - ISO evita que los símbolos salgan cambiados."
+    },
+    {
+      "question": "¿Cómo se escribe la arroba (@) tras configurar el teclado en español?",
+      "answer": "En iPadOS con teclado Apple o modo Mac, la arroba se escribe con Option + 2 o Alt + 2; en teclados en modo Android o PC, suele quedar en Alt Gr + 2 o Alt Gr + Q si elegiste Español Latinoamérica."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-con-teclado-ipad-calidad-precio",
+    "mejores-fundas-acolchadas-sleeves-y-soportes-tablet",
+    "apple-magic-keyboard-ipad-pro-m4-analisis",
+    "peso-total-funda-teclado-vs-folio-y-teclado-aparte"
+  ]
+}

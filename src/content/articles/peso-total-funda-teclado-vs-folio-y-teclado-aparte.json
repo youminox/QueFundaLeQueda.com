@@ -1,0 +1,210 @@
+{
+  "id": 47,
+  "slug": "peso-total-funda-teclado-vs-folio-y-teclado-aparte",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "teclados-y-soportes",
+  "title": "Peso en Mochila: Funda Teclado vs Teclado Aparte",
+  "metaDescription": "Guía práctica sobre peso funda teclado vs teclado aparte. Respuesta directa con medidas exactas en milímetros, códigos de modelo y consejos para evitar.",
+  "primaryKeyword": "peso funda teclado vs teclado aparte",
+  "secondaryKeywords": [
+    "peso funda teclado vs teclado aparte guia",
+    "peso funda teclado vs teclado aparte medidas",
+    "compatibilidad peso funda teclado vs teclado aparte",
+    "evitar errores teclados y soportes"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "iPad 10/11 (A16), iPad Air 11\"/13\" (M2/M3) e iPad Pro 11\"/13\" (M4)",
+    "modelCodes": "A2696, A3354, A2902, A3266, A2836, A2925",
+    "screenSize": "10.9\" / 11\" / 13\"",
+    "dimensionsMm": "Folio + Keys-To-Go 2 (~12–16 mm juntos) vs Magic Keyboard (21.8–24.8 mm)",
+    "keyAlert": "Una funda teclado de 11\" suma entre 474 g y 760 g permanentes; un folio de ~205 g más un teclado Bluetooth de 222 g te ahorra peso total y te permite dejar el teclado en casa."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-18",
+  "publishedAt": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 1202,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Al comparar peso funda teclado vs teclado aparte, un iPad Pro 11\" M4 (444 g) con Apple Magic Keyboard (580–600 g) alcanza unos 1.034 g fijos y 21.8 mm de grosor. Si usas un Smart Folio (~204 g) y un Logitech Keys-To-Go 2 aparte (222 g), el conjunto completo baja a ~870 g, y los días que solo lees o dibujas llevas apenas 648 g.",
+  "products": [
+    {
+      "name": "Logitech Keys-To-Go 2",
+      "badge": "Rey de la ligereza",
+      "bestFor": "Usuarios que quieren escribir rápido en cafeterías o bibliotecas sin cargar medio kilo extra a diario",
+      "compatibility": "Universal Bluetooth: iPad, iPhone, tablets Android, Windows y macOS",
+      "material": "Cuerpo ultrafino de policarbonato con tapa protectora integrada",
+      "weight": "222 g",
+      "priceRange": "75–89 € / $79–$89",
+      "keySpecs": [
+        "250 × 105 × 4.35–8.97 mm",
+        "Solo 222 g con pila CR2032 incluida",
+        "Multidispositivo hasta 3 equipos"
+      ],
+      "pros": [
+        "Mitad de peso que casi cualquier funda teclado",
+        "Independiente del código A si cambias de tablet"
+      ],
+      "cons": [
+        "Sin trackpad integrado",
+        "Requiere funda folio o soporte para apoyar la tablet"
+      ],
+      "analysis": "Con 222 g y menos de 9 mm en su parte más gruesa, el Logitech Keys-To-Go 2 pesa menos que la mayoría de fundas protectoras. Además de aligerar la mochila frente a una funda teclado rígida, sigue siendo válido cuando renueves tablet porque no depende de pines ni imanes traseros.",
+      "queryES": "Logitech Keys-To-Go 2 teclado bluetooth",
+      "queryUS": "Logitech Keys-To-Go 2 keyboard"
+    },
+    {
+      "name": "Apple Magic Keyboard para iPad Pro M4",
+      "badge": "Todo en uno sobre rodillas",
+      "bestFor": "Quienes trabajan horas en tren, avión o sillón sin mesa estable y necesitan trackpad háptico",
+      "compatibility": "Exclusivo iPad Pro 11\" M4 (A2836) e iPad Pro 13\" M4 (A2925); no sirve para Air ni iPad 10/A16",
+      "material": "Aluminio mecanizado en reposamuñecas, poliuretano exterior y bisagra flotante",
+      "weight": "580–600 g (11\") / 660–667 g (13\")",
+      "priceRange": "339–399 € / $299–$349",
+      "keySpecs": [
+        "258.8 × 201.9 × 21.8 mm cerrado (11\")",
+        "Smart Connector sin Bluetooth ni batería interna",
+        "Fila de funciones y puerto USB-C passthrough"
+      ],
+      "pros": [
+        "Estabilidad incomparable sobre las rodillas",
+        "Trackpad de vidrio amplio y teclado inmediato"
+      ],
+      "cons": [
+        "Duplica con creces el peso del iPad en mano",
+        "Inservible para leer cómodo en vertical sin sacarlo"
+      ],
+      "analysis": "El Apple Magic Keyboard M4 aligera respecto a generaciones anteriores, pero sigue sumando cerca de 590 g en 11\" y 665 g en 13\". Convierte el iPad en un portátil sólido de poco más de un kilo, a costa de penalizar la lectura manual si no lo retiras del acoplamiento magnético.",
+      "queryES": "Apple Magic Keyboard iPad Pro M4",
+      "queryUS": "Apple Magic Keyboard iPad Pro M4"
+    }
+  ],
+  "sections": [
+    {
+      "id": "desglose-gramos-reales-tablet-mas-teclado",
+      "heading": "Cuánto pesa realmente cada configuración en la mochila",
+      "level": 2,
+      "paragraphs": [
+        "Al mirar la ficha de una tablet solemos quedarnos con 444 g en el iPad Pro 11\" M4 (A2836), 464 g en el iPad Air 11\" M2 (A2902) o 477 g en el iPad 10/A16 (A2696/A3354). Pero lo que carga tu espalda es el conjunto completo con funda y teclado.",
+        "Ahí se decide peso funda teclado vs teclado aparte: una funda cantilever supera por sí sola el peso de la tablet y lleva el total a 1.030–1.250 gramos, como un portátil ultraligero."
+      ],
+      "bullets": [
+        "Tablet suelta (11\"): 444 g a 477 g en versiones Wi-Fi.",
+        "Funda folio magnética sencilla: añade entre 200 g y 240 g.",
+        "Funda teclado completa (11\"): suma de 474 g (Combo Touch M4) a 760 g (ESR Rebound)."
+      ]
+    },
+    {
+      "id": "tabla-comparativa-peso-y-grosor-milimetros",
+      "heading": "Tabla de pesos reales en gramos y grosor en milímetros",
+      "level": 2,
+      "paragraphs": [
+        "Para tomar una decisión sin sorpresas al meter la tablet en una mochila urbana o en un bolso bandolera, conviene comparar tanto la masa total en báscula como los milímetros de grosor cuando todo va cerrado.",
+        "La siguiente tabla reúne combinaciones reales para 11 y 13 pulgadas verificadas por chasis. Observa cómo la opción modular con teclado Bluetooth aparte no solo reduce gramos totales, sino que permite fragmentar el volumen en dos piezas planas."
+      ],
+      "table": {
+        "caption": "Comparativa de peso total en mochila y grosor cerrado por configuración",
+        "headers": [
+          "Configuración",
+          "Peso tablet",
+          "Peso funda + teclado",
+          "Peso total en mochila",
+          "Grosor aproximado"
+        ],
+        "rows": [
+          [
+            "iPad Pro 11\" M4 + Smart Folio + Logitech Keys-To-Go 2",
+            "444 g",
+            "~204 g + 222 g",
+            "~870 g (648 g sin teclado)",
+            "~10.5 mm + 8.97 mm"
+          ],
+          [
+            "iPad Pro 11\" M4 + Apple Magic Keyboard 11\"",
+            "444 g",
+            "~590 g",
+            "~1.034 g fijos",
+            "~21.8 mm cerrado"
+          ],
+          [
+            "iPad Air 11\" M2 + ESR Rebound Magnetic Keyboard",
+            "464 g",
+            "~760 g",
+            "~1.224 g fijos",
+            "~23–24 mm cerrado"
+          ],
+          [
+            "iPad 10/A16 + Folio ligero + Keys-To-Go 2",
+            "477 g",
+            "~210 g + 222 g",
+            "~909 g (687 g sin teclado)",
+            "~12 mm + 8.97 mm"
+          ],
+          [
+            "iPad Pro 13\" M4 + Apple Magic Keyboard 13\"",
+            "579 g",
+            "~665 g",
+            "~1.244 g fijos",
+            "~24.8 mm cerrado"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ventajas-funda-teclado-integrada-uso-movil",
+      "heading": "Cuándo compensa cargar una funda teclado todo en uno",
+      "level": 2,
+      "paragraphs": [
+        "Aunque una funda teclado fija supere el kilo, tiene un escenario imbatible: escribir sin mesa amplia. En la bandeja de un tren, en un avión o sobre las rodillas, la bisagra rígida del Apple Magic Keyboard o el pie de Logitech Combo Touch mantienen la pantalla firme sin balanceos.",
+        "También elimina fricción diaria. Al usar Smart Connector en modelos compatibles, el teclado toma energía del iPad sin emparejamiento Bluetooth ni baterías que vigilar."
+      ]
+    },
+    {
+      "id": "por-que-elegir-folio-ligero-y-teclado-aparte",
+      "heading": "Por qué una funda folio más teclado aparte gana en versatilidad",
+      "level": 2,
+      "paragraphs": [
+        "La trampa de las fundas teclado es arrastrar 600 gramos extra los días que apenas respondes correos. Con un folio ligero y un teclado aparte como Logitech Keys-To-Go 2, dejas esos 222 g en casa cuando vas solo a leer o dibujar.",
+        "En escritorio además mejora la postura: puedes elevar la tablet en un soporte y acercar el teclado. Y si cambias a Android, el teclado Bluetooth sigue sirviendo sin depender del código A."
+      ],
+      "callout": {
+        "label": "Ojo con la superficie de apoyo",
+        "text": "Un folio con teclado aparte exige mesa o pupitre. Si escribes mucho sobre las rodillas o en trayectos, una bisagra rígida integrada es más práctica."
+      }
+    },
+    {
+      "id": "errores-comunes-grosor-mochila-y-sleeves",
+      "heading": "Errores habituales de grosor en fundas acolchadas y bolsillos",
+      "level": 2,
+      "paragraphs": [
+        "Muchos compradores miden su tablet desnuda —entre 5.3 y 7.0 mm de grosor— y compran una funda acolchada ajustada de 11 pulgadas. Cuando le añaden el Apple Magic Keyboard (258.8 × 201.9 × 21.8 mm) o un ESR Rebound (~252 × 191 × 23 mm), la cremallera roza las esquinas o directamente no cierra.",
+        "Con el formato separado ocurre el problema inverso pero más fácil de gestionar: la tablet con folio entra holgada en cualquier sleeve de 11 pulgadas, y el teclado de 250 × 105 mm desliza en el bolsillo exterior frontal sin abultar el compartimento principal."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto peso ahorro llevando funda folio y teclado Bluetooth aparte?",
+      "answer": "En un conjunto de 11 pulgadas ahorras entre 160 y 350 gramos con todo en la mochila frente a un Magic Keyboard o ESR Rebound. Pero la ventaja real llega los días sin escritura intensiva: al dejar el teclado en casa, te quitas de encima entre 580 y 760 gramos."
+    },
+    {
+      "question": "¿Qué solución híbrida existe si quiero proteger la tablet pero quitar el teclado?",
+      "answer": "Las fundas con teclado desmontable magnético, como Logitech Combo Touch o Apple Magic Keyboard Folio, permiten separar el teclado dejando la carcasa trasera puesta. Aun así, la parte trasera con pie integrado sigue pesando más que un simple folio de poliuretano."
+    },
+    {
+      "question": "¿Cabe un teclado aparte como Logitech Keys-To-Go 2 en el bolsillo de una funda acolchada de 11 pulgadas?",
+      "answer": "En la mayoría sí, siempre que el bolsillo exterior mida al menos 260 × 120 mm útiles. El Keys-To-Go 2 mide 250 × 105 × 8.97 mm, por lo que entra cómodo en sleeves de 11 pulgadas con bolsillo lateral, aunque puede quedar justo en fundas ultraceñidas sin fuelle."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-con-teclado-ipad-calidad-precio",
+    "mejores-fundas-acolchadas-sleeves-y-soportes-tablet",
+    "apple-magic-keyboard-ipad-pro-m4-analisis",
+    "configurar-teclado-bluetooth-espanol-enie-ipad-android"
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "id": 79,
+  "slug": "cada-cuanto-cambiar-punta-apple-pencil-s-pen",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "protectores-y-lapices",
+  "title": "Cada Cuánto Cambiar la Punta del Apple Pencil",
+  "metaDescription": "Guía práctica sobre cuando cambiar punta apple pencil. Respuesta directa con medidas exactas en milímetros, códigos de modelo y consejos para evitar.",
+  "primaryKeyword": "cuando cambiar punta apple pencil",
+  "secondaryKeywords": [
+    "cuando cambiar punta apple pencil guia",
+    "cuando cambiar punta apple pencil medidas",
+    "compatibilidad cuando cambiar punta apple pencil",
+    "evitar errores protectores y lapices"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "Apple Pencil Pro / 2.ª Gen / USB-C / 1.ª Gen y Samsung S Pen (Galaxy Tab S6 Lite–S10)",
+    "modelCodes": "MX763ZM/A, MX2D3, MU8F2, MUWA3, MQLY3 / GH81-21783A (SM-X710, SM-X510, SM-X820)",
+    "screenSize": "7.9\" a 14.6\"",
+    "dimensionsMm": "Punta Apple ~1.0 mm (cuerpo 8.9 mm); punta S Pen 0.7 mm (vástago ~20 mm)",
+    "keyAlert": "Sustituye la punta en cuanto el extremo pierda más de 0.5 mm o deje ver un punto gris interior, antes de que el metal roce la pantalla."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-06",
+  "publishedAt": "2027-01-06",
+  "updatedAt": "2027-01-06",
+  "readTime": "6 min de lectura",
+  "wordCount": 1178,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sobre vidrio desnudo o cristal templado liso, la punta de un Apple Pencil dura entre 12 y 18 meses; con un protector mate textura papel baja a 2–4 meses en apuntes y a 3–6 semanas dibujando más de 2 horas al día. En un Samsung S Pen de punta blanda (0.7 mm), el recambio llega cada 4–8 meses en vidrio o 1–3 semanas en láminas rugosas.",
+  "products": [
+    {
+      "name": "Puntas Oficiales Apple",
+      "badge": "Recambio Original (4 uds.)",
+      "bestFor": "Mantener el trazo original y proteger el sensor de presión del Apple Pencil",
+      "compatibility": "Apple Pencil Pro (MX2D3), 2.ª gen (MU8F2), USB-C (MUWA3) y 1.ª gen (MQLY3)",
+      "material": "Polioximetileno (POM) de alta densidad",
+      "weight": "4 puntas (~1.0 mm de apoyo; cuerpo 8.9 mm)",
+      "priceRange": "20–25 € / $19–$25",
+      "keySpecs": [
+        "Referencia oficial MX763ZM/A (Europa) y MX763AM/A (América)",
+        "Rosca única para todos los Apple Pencil"
+      ],
+      "pros": [
+        "Ajuste sin holguras que alteren la inclinación",
+        "Desgaste uniforme sin deshilacharse"
+      ],
+      "cons": [
+        "Coste alto por unidad",
+        "Se lima rápido sobre láminas rugosas"
+      ],
+      "analysis": "El pack oficial de 4 unidades (MX763ZM/A / MX763AM/A) ofrece exactamente la densidad de POM y geometría de fábrica, evitando holguras y protegiendo la respuesta de presión en cualquier iPad.",
+      "queryES": "Apple Pencil puntas oficiales repuesto MX763",
+      "queryUS": "Apple Pencil Tips 4 Pack MX763AM"
+    },
+    {
+      "name": "Puntas S Pen",
+      "badge": "Kit 0.7 mm + Pinza",
+      "bestFor": "Reponer puntas en Galaxy Tab manteniendo los 4,096 niveles de presión",
+      "compatibility": "Galaxy Tab S9 (SM-X710), Tab S9 FE (SM-X510), Tab S8 (SM-X700), Tab S10+ (SM-X820) y Tab S6 Lite",
+      "material": "Elastómero blando (negro) o policarbonato rígido (blanco)",
+      "weight": "Punta de 0.7 mm y vástago de ~20 mm",
+      "priceRange": "9–16 € / $9–$16",
+      "keySpecs": [
+        "Referencia OEM GH81-21783A con pinza extractora",
+        "Trazo fino de 0.7 mm a presión"
+      ],
+      "pros": [
+        "Recambio económico en segundos",
+        "Opciones de punta blanda o rígida"
+      ],
+      "cons": [
+        "La goma blanda sufre en protectores mate",
+        "Tirar en ángulo puede doblar el vástago"
+      ],
+      "analysis": "Las puntas de 0.7 mm para S Pen encajan a presión con un vástago de unos 20 mm. Un kit con pinza permite alternar entre punta blanda en vidrio y punta rígida si usas protector mate.",
+      "queryES": "puntas repuesto Samsung S Pen Galaxy Tab S9 S8",
+      "queryUS": "Samsung S Pen replacement nibs tips Galaxy Tab S9 S8"
+    }
+  ],
+  "sections": [
+    {
+      "id": "intervalo-real-cambio-punta-segun-uso-y-pantalla",
+      "heading": "Intervalo real de cambio según las horas de uso y el tipo de pantalla",
+      "level": 2,
+      "paragraphs": [
+        "No existe una fecha fija para saber cuándo cambiar la punta del Apple Pencil o del S Pen: el desgaste depende de la superficie de contacto. Sobre vidrio desnudo o cristal templado 9H en un iPad Air M2/M3 (A2902), el rozamiento es mínimo y una punta oficial supera el año de apuntes.",
+        "Con una lámina mate textura papel de 0.125 a 0.15 mm la abrasión se multiplica. Escribiendo una hora diaria dura de 2 a 4 meses, pero ilustrando 2 a 5 horas al día puede aplanarse en 3 a 6 semanas."
+      ],
+      "bullets": [
+        "Vidrio liso (<3 h/semana): cambio cada 14–24 meses.",
+        "Cristal templado (1–2 h/día): cambio cada 9–14 meses.",
+        "Protector mate intensivo: cambio cada 3–10 semanas."
+      ]
+    },
+    {
+      "id": "tabla-medidas-desgaste-apple-pencil-vs-s-pen",
+      "heading": "Medidas exactas y comparativa de vida útil entre Apple Pencil y S Pen",
+      "level": 2,
+      "paragraphs": [
+        "El tamaño y el polímero de cada punta explican por qué el S Pen envejece distinto. El Apple Pencil (8.9 mm de cuerpo) monta una punta roscada de polioximetileno duro (POM) cuyo apoyo útil ronda 1.0 mm, pensada para resistir presión inclinada.",
+        "El Samsung S Pen de la Galaxy Tab S9 (SM-X710) o Tab S9 FE (SM-X510) usa un trazo de 0.7 mm con vástago de ~20 mm. Sus puntas negras llevan elastómero blando con gran agarre en cristal, pero se deshacen pronto en láminas texturizadas."
+      ],
+      "table": {
+        "caption": "Vida útil estimada por tipo de lápiz, diámetro de punta y superficie (uso medio de 1.5 h/día)",
+        "headers": [
+          "Lápiz y referencia",
+          "Medida y material",
+          "Vida en vidrio liso",
+          "Vida en lámina mate",
+          "Sistema de montaje"
+        ],
+        "rows": [
+          [
+            "Apple Pencil (MX763ZM/A)",
+            "~1.0 mm · POM rígido",
+            "12–18 meses",
+            "2–4 meses (3–6 sem. dibujo)",
+            "Rosca universal giratoria"
+          ],
+          [
+            "S Pen punta blanda (GH81-21783A)",
+            "0.7 mm · Elastómero",
+            "4–8 meses",
+            "1–3 semanas",
+            "Vástago recto a presión (~20 mm)"
+          ],
+          [
+            "S Pen punta dura blanca",
+            "0.7 mm · Policarbonato",
+            "10–15 meses",
+            "2–4 meses",
+            "Vástago recto a presión (~20 mm)"
+          ],
+          [
+            "Punta metálica genérica iPad/Tab",
+            "0.72–0.78 mm · Titanio/Acero",
+            "24+ meses (casi sin desgaste)",
+            "12–24 meses (desgasta la lámina)",
+            "Rosca Apple o vástago S Pen"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "senales-fisicas-para-detectar-una-punta-desgastada",
+      "heading": "Señales físicas y de trazo que indican que toca sustituir la punta",
+      "level": 2,
+      "paragraphs": [
+        "Antes de fallar por completo, el lápiz da señales claras. Si bajo luz directa la cúpula muestra un bisel plano de más de 0.5 mm, o el plástico blanco del Apple Pencil transparenta una sombra grisácea en el centro, toca desenroscarla.",
+        "También notarás un roce más áspero al trazar diagonales, líneas intermitentes al apoyar suave y menos precisión en letra pequeña. Apretar con una punta desgastada raya el recubrimiento oleofóbico o marca surcos en la lámina mate."
+      ],
+      "callout": {
+        "label": "Ojo con el núcleo interno",
+        "text": "En el Apple Pencil el emisor metálico interno queda a menos de 0.8 mm de la superficie de contacto; si apuras la punta hasta que asoma el metal, rayarás la pantalla al primer trazo."
+      }
+    },
+    {
+      "id": "compatibilidad-puntas-apple-pencil-y-s-pen-por-generacion",
+      "heading": "Compatibilidad exacta de roscas y medidas por generación y código de modelo",
+      "level": 2,
+      "paragraphs": [
+        "En Apple no hay confusión con recambios oficiales: la referencia MX763ZM/A (Europa) o MX763AM/A (América) sirve para Apple Pencil Pro (MX2D3), 2.ª generación (MU8F2), USB-C (MUWA3) y 1.ª generación (MQLY3), todos con cuerpo de 8.9 mm.",
+        "En Samsung, las puntas de 0.7 mm valen para Galaxy Tab S7, S8, S9 (SM-X710), S9 FE (SM-X510), S10+ (SM-X820), S10 Ultra (SM-X920) y Tab S6 Lite, pero no encajan en Galaxy Note antiguos ni en lápices de terceros."
+      ],
+      "bullets": [
+        "iPad Air M2/M3 (A2902, A2898, A3266, A3268) e iPad Pro M4 (A2836, A2925): misma punta MX763.",
+        "iPad 10 (A2696) y 11 A16 (A3354): admiten Pencil USB-C y 1.ª gen con idéntica rosca.",
+        "Lápices alternativos (Logitech, ESR, Metapen): suelen usar pasos de rosca propios no compatibles."
+      ]
+    },
+    {
+      "id": "como-cambiar-la-punta-sin-danar-el-sensor-ni-rayar-la-pantalla",
+      "heading": "Cómo sustituir la punta correctamente y alargar su duración sin trucos agresivos",
+      "level": 2,
+      "paragraphs": [
+        "Para cambiar la punta del Apple Pencil gírala con los dedos en sentido antihorario y enrosca la nueva hasta un tope suave, sin apretar de más. En el S Pen sujeta el extremo con la pinza metálica y tira recto siguiendo el eje del cuerpo para no doblar el vástago.",
+        "Para alargar su vida útil, limpia la pantalla con microfibra antes de sesiones largas, suaviza la curva de presión en tu app de dibujo y gira un cuarto de vuelta la punta del Apple Pencil cada dos semanas."
+      ],
+      "callout": {
+        "label": "Evita este error",
+        "text": "Evita cubrir la punta con cinta o capuchones gruesos de silicona: añaden 0.4–0.8 mm de grosor, restan precisión y falsean la inclinación."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Las puntas del Apple Pencil 1 y 2 sirven para el Apple Pencil Pro y el USB-C?",
+      "answer": "Sí. Apple mantiene exactamente la misma rosca y geometría de punta desde la primera generación hasta el Apple Pencil Pro y el modelo USB-C. Cualquier pack oficial MX763ZM/A o MX763AM/A encaja sin holguras en los cuatro modelos."
+    },
+    {
+      "question": "¿Es malo dejar la punta del Apple Pencil un poco desenroscada para que escriba distinto?",
+      "answer": "Sí es mala idea. Si la punta no hace tope firme contra la base roscada, el movimiento lateral provoca trazos dobles, fallos de detección al inclinar el lápiz y riesgo de que entre humedad o polvo en el sensor metálico interno."
+    },
+    {
+      "question": "¿Valen las puntas de metal para el S Pen o el Apple Pencil sin protector?",
+      "answer": "Funcionan técnicamente, pero no son recomendables sobre vidrio desnudo. Aunque el acero o el titanio casi no se desgastan, cualquier mota de polvo atrapada bajo una punta metálica rígida puede dejar microarañazos permanentes en la pantalla."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-protectores-pantalla-textura-papel-ipad-tablets",
+    "mejores-lapices-digitales-ipad-y-tablets-amazon",
+    "bellemond-kent-paper-protector-ipad-analisis",
+    "mejores-cristales-templados-9h-tablets-guia"
+  ]
+}

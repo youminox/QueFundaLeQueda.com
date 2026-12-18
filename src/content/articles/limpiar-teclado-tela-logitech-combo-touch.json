@@ -1,0 +1,194 @@
+{
+  "id": 208,
+  "slug": "limpiar-teclado-tela-logitech-combo-touch",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "teclados-y-soportes",
+  "title": "Cómo Limpiar el Teclado y Trackpad de tu Funda",
+  "metaDescription": "Guía práctica sobre como limpiar logitech combo touch. Respuesta directa con medidas exactas en milímetros, códigos de modelo y consejos para evitar.",
+  "primaryKeyword": "como limpiar logitech combo touch",
+  "secondaryKeywords": [
+    "como limpiar logitech combo touch guia",
+    "como limpiar logitech combo touch medidas",
+    "compatibilidad como limpiar logitech combo touch",
+    "evitar errores teclados y soportes"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "Logitech Combo Touch para iPad 10ª gen (A16), iPad Air (M2/M3) y iPad Pro (M4)",
+    "modelCodes": "A2696, A2757, A2902, A2903, A2836, A2837, A2925, A2926",
+    "screenSize": "10.9\" / 11\" / 12.9\" / 13\"",
+    "dimensionsMm": "Recorrido de tecla 1 mm · Pines Smart Connector (3 contactos) · Chasis 13.5–17 mm",
+    "keyAlert": "Desacopla siempre el teclado antes de limpiar, no pulverices líquidos sobre teclas o bisagras y deja secar por completo antes de volver a cerrar el iPad."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-28",
+  "publishedAt": "2027-03-28",
+  "updatedAt": "2027-03-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1264,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para limpiar una funda Logitech Combo Touch sin dañar su electrónica, desacopla primero el teclado del iPad y retira polvo o migas de las teclas de 1 mm con un cepillo suave en seco. Limpia la tela exterior, teclas y trackpad con una microfibra apenas humedecida en agua (o una gota mínima de alcohol isopropílico al 70% en manchas rebeldes), repasa en seco los 3 pines del Smart Connector y deja secar al aire.",
+  "products": [
+    {
+      "name": "Logitech Combo Touch",
+      "badge": "Teclado Modular Smart Connector",
+      "bestFor": "Escribir y navegar con trackpad en iPad 10, iPad Air e iPad Pro protegiendo bordes y esquinas",
+      "compatibility": "Modelos dedicados para iPad 10ª gen (A2696), iPad Air 11\"/13\" (A2902) e iPad Pro 11\"/13\" M4 (A2836, A2925)",
+      "material": "Tejido trenzado Oxford Grey (Air/10ª gen) o acabado liso Graphite con placa de aluminio (Pro M4)",
+      "weight": "495–660 g según tamaño",
+      "priceRange": "159–259 € / $159–$259",
+      "keySpecs": [
+        "Teclado desmontable retroiluminado con recorrido de tijera de 1 mm",
+        "Alimentación directa por Smart Connector de 3 pines sin batería propia"
+      ],
+      "pros": [
+        "Se separa en un segundo para limpiar, leer o dibujar con comodidad",
+        "Soporte trasero flexible y protección integral de esquinas"
+      ],
+      "cons": [
+        "La tela trenzada retiene pelusas y grasa si no se cepilla con frecuencia",
+        "El acabado Graphite de la versión M4 marca huellas con facilidad"
+      ],
+      "analysis": "La Logitech Combo Touch une una carcasa con soporte abatible y un teclado desmontable por Smart Connector de 3 pines. Ese diseño modular facilita su limpieza: al separar el teclado en un segundo, puedes cepillar y secar el conjunto sin acercar humedad al iPad.",
+      "queryES": "Logitech Combo Touch funda teclado iPad",
+      "queryUS": "Logitech Combo Touch iPad keyboard case"
+    },
+    {
+      "name": "OXO Good Grips Sweep & Swipe Kit de Limpieza",
+      "badge": "Herramienta en Seco Segura",
+      "bestFor": "Sacar migas y polvo bajo teclas de 1 mm y bordes del trackpad sin pulverizar líquidos",
+      "compatibility": "Universal para teclados finos de tablet (Combo Touch, Magic Keyboard) y pantallas",
+      "material": "Cerdas suaves sintéticas, punta biselada de silicona y almohadilla de microfibra",
+      "weight": "48 g",
+      "priceRange": "12–16 € / $11–$14",
+      "keySpecs": [
+        "Cepillo retráctil suave para barrer entre teclas de tijera",
+        "Punta de silicona para ranuras del trackpad y almohadilla de microfibra"
+      ],
+      "pros": [
+        "Limpieza en seco sin riesgo de filtrar líquido a la membrana",
+        "Formato compacto fácil de llevar en la mochila junto al iPad"
+      ],
+      "cons": [
+        "No incluye solución líquida para manchas antiguas sobre tela"
+      ],
+      "analysis": "El kit OXO Good Grips Sweep & Swipe simplifica el mantenimiento diario de fundas con teclado ultrafino. Sus cerdas barren migas alrededor de teclas de 1 mm sin forzar los capuchones, la punta biselada limpia el perímetro del trackpad y la microfibra retira la grasa.",
+      "queryES": "OXO Good Grips kit limpieza teclado pantalla",
+      "queryUS": "OXO Good Grips Sweep Swipe keyboard cleaner"
+    }
+  ],
+  "sections": [
+    {
+      "id": "identifica-tu-material-tejido-trenzado-vs-graphite",
+      "heading": "Identifica el material de tu funda: tejido trenzado frente a acabado Graphite M4",
+      "level": 2,
+      "paragraphs": [
+        "Antes de aplicar cualquier método sobre como limpiar logitech combo touch, identifica tu generación. Las versiones Oxford Grey o Sand —para iPad 10ª generación (A2696, A2757), iPad Air 4/5 e iPad Pro M1/M2— llevan tejido textil trenzado que disimula roces, pero retiene sudor y pelusas en el lomo.",
+        "La versión Graphite para iPad Pro 11 y 13 M4 (A2836, A2925) e iPad Air M2/M3 (A2902) sustituye la tela por un recubrimiento liso suave al tacto con base inferior de aluminio y perfil de 13.5 mm. No atrapa fibras, aunque muestra más huellas y requiere paños suaves para no rayar el acabado mate."
+      ]
+    },
+    {
+      "id": "protocolo-seguro-por-zonas-y-tiempos-secado",
+      "heading": "Protocolo seguro por zonas: qué usar y cuánto esperar antes de acoplar el iPad",
+      "level": 2,
+      "paragraphs": [
+        "La norma oficial de Logitech es trabajar con el teclado separado magnéticamente y con el iPad fuera de la carcasa si repasas la bisagra. Nunca pulverices agua ni sprays directamente sobre la funda: humedece el paño y escúrrelo hasta dejarlo casi seco.",
+        "Cada zona admite un cuidado distinto. La tabla siguiente resume qué producto usar, qué errores evitar y cuánto tiempo esperar antes de volver a cerrar el teclado sobre la pantalla."
+      ],
+      "table": {
+        "caption": "Guía de limpieza por zona para Logitech Combo Touch (tela, teclas, trackpad y pines)",
+        "headers": [
+          "Zona de la funda",
+          "Método recomendado",
+          "Qué evitar",
+          "Secado previo"
+        ],
+        "rows": [
+          [
+            "Tejido trenzado o carcasa Graphite",
+            "Microfibra húmeda en agua tibia; alcohol 70% puntual en mancha",
+            "Empapar la tela, estropajos, lejía o amoniaco",
+            "15–20 min abierto"
+          ],
+          [
+            "Teclas de tijera (recorrido 1 mm)",
+            "Brocha suave boca abajo y microfibra apenas húmeda",
+            "Arrancar teclas con palanca o verter líquidos",
+            "10–15 min abierto"
+          ],
+          [
+            "Trackpad multitáctil y bordes",
+            "Microfibra seca o apenas húmeda; punta blanda en la ranura",
+            "Limpiacristales con amoniaco o alcohol continuo",
+            "5 min"
+          ],
+          [
+            "Pines del Smart Connector (3 contactos)",
+            "Microfibra totalmente seca (o hisopo apenas rozado con alcohol)",
+            "Agua del grifo, objetos metálicos o gomas abrasivas",
+            "Inmediato / 2 min"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "limpiar-teclas-1-mm-y-ranuras-del-trackpad",
+      "heading": "Cómo limpiar las teclas de 1 mm y las esquinas del trackpad sin arrancar piezas",
+      "level": 2,
+      "paragraphs": [
+        "Las teclas de la Combo Touch tienen solo 1 mm de recorrido sobre tijeras plásticas muy finas, así que nunca hagas palanca para desmontarlas: las pestañas se parten con facilidad. Inclina el teclado boca abajo a 45° y barre en diagonal entre filas con una brocha suave o un cepillo tipo OXO Sweep & Swipe.",
+        "Para migas en el borde del trackpad —que mide unos 95 a 125 mm de ancho según la versión de 11\" o 13\"—, desliza una punta blanda de silicona o la esquina de un papel sin presionar la membrana. Luego pasa una microfibra húmeda muy escurrida para retirar el brillo graso."
+      ],
+      "bullets": [
+        "Con aire comprimido, mantén el bote siempre vertical a 15 cm en ráfagas cortas para no expulsar líquido frío.",
+        "En manchas rebeldes sobre tela Oxford Grey, usa agua con una gota mínima de jabón neutro y aclara con otro paño solo con agua."
+      ]
+    },
+    {
+      "id": "mantenimiento-smart-connector-y-cortes-intermitentes",
+      "heading": "Limpieza del Smart Connector de 3 pines para evitar desconexiones del teclado",
+      "level": 2,
+      "paragraphs": [
+        "Si el iPad deja de detectar el teclado o el trackpad falla a ratos tras limpiarlo, revisa los tres contactos metálicos del Smart Connector, situados en el canto en iPad 10 (A2696) o en la trasera en iPad Air y Pro.",
+        "Una fina película de grasa o pelusa bloquea la transmisión eléctrica. Limpia en seco con microfibra tanto los tres pines con resorte de la funda como los tres círculos dorados del iPad; si hay suciedad pegada, usa un hisopo apenas humedecido en alcohol isopropílico y espera dos minutos."
+      ],
+      "callout": {
+        "label": "Ojo con la compatibilidad",
+        "text": "Si tras limpiar los 3 pines sigue sin responder, reinicia el iPad acoplado y revisa en Ajustes > General > Teclado > Teclado físico si lo detecta."
+      }
+    },
+    {
+      "id": "errores-comunes-productos-prohibidos-en-fundas-con-teclado",
+      "heading": "Productos prohibidos y errores frecuentes que arruinan las fundas con teclado",
+      "level": 2,
+      "paragraphs": [
+        "El error más destructivo es lavar la funda bajo el grifo o empapar el lomo textil. Bajo la tela trenzada hay refuerzos rígidos, adhesivos y pistas ultrafinas hacia la retroiluminación LED que se despegan y oxidan con la humedad.",
+        "Evita también limpiacristales con amoniaco, acetona, lejía y masillas limpiadoras pegajosas. El amoniaco daña el tratamiento oleófugo del trackpad y reseca el marco de TPU, mientras que las masillas dejan restos atrapados entre las fibras del tejido."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede usar alcohol isopropílico para limpiar la tela de la Logitech Combo Touch?",
+      "answer": "Sí, pero de forma puntual y aplicado siempre sobre un paño suave, nunca vertido directo. Logitech admite una cantidad mínima de alcohol isopropílico en manchas rebeldes del tejido exterior o el lomo, evitando aplicarlo a diario sobre el trackpad."
+    },
+    {
+      "question": "¿Por qué dejó de funcionar el teclado o el trackpad después de limpiarlo?",
+      "answer": "Suele deberse a humedad residual bajo las teclas o suciedad en los 3 pines del Smart Connector. Desacopla el teclado, déjalo abierto boca abajo sobre una toalla seca al menos 30 minutos y repasa en seco los contactos de ambos lados."
+    },
+    {
+      "question": "¿Cómo quitar el brillo grasiento del trackpad y el reposamanos sin rayarlo?",
+      "answer": "Pasa una microfibra apenas humedecida en agua destilada o agua tibia bien escurrida y seca de inmediato con otro paño limpio. En el marco Graphite M4, una gota mínima de jabón neutro diluido en el paño elimina la grasa sin marcas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-con-teclado-ipad-calidad-precio",
+    "mejores-fundas-acolchadas-sleeves-y-soportes-tablet",
+    "logitech-combo-touch-vs-apple-magic-keyboard",
+    "soportes-reposacabezas-coche-tablets-ninos"
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "id": 207,
+  "slug": "staedtler-noris-digital-en-samsung-y-scribe",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "protectores-y-lapices",
+  "title": "Dónde Funciona el Staedtler Noris Digital EMR",
+  "metaDescription": "Guía práctica sobre staedtler noris digital compatibilidad. Respuesta directa con medidas exactas en milímetros, códigos de modelo y consejos para.",
+  "primaryKeyword": "staedtler noris digital compatibilidad",
+  "secondaryKeywords": [
+    "staedtler noris digital compatibilidad guia",
+    "staedtler noris digital compatibilidad medidas",
+    "compatibilidad staedtler noris digital compatibilidad",
+    "evitar errores protectores y lapices"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "Samsung Galaxy Tab S6/S7/S8/S9/S10 y FE, Kindle Scribe, reMarkable 2, Boox y Supernote",
+    "modelCodes": "180 22 (Classic) · 180J 22 (Jumbo) · SM-X510, SM-X710, SM-P620, RM110",
+    "screenSize": "7.8\" / 10.2\" / 10.3\" / 10.9\" / 11\" / 12.4\" / 14.6\"",
+    "dimensionsMm": "Classic 175 × 7.5 mm (8.7 g) · Jumbo 140 × 9.1 mm (10 g) · Punta 0.7 mm",
+    "keyAlert": "Solo funciona en pantallas con digitalizador Wacom EMR pasivo; es totalmente incompatible con iPad, Galaxy Tab A9+ (SM-X210) y reMarkable Paper Pro."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-27",
+  "publishedAt": "2027-03-27",
+  "updatedAt": "2027-03-27",
+  "readTime": "6 min de lectura",
+  "wordCount": 1242,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Staedtler Noris Digital (Classic 180 22 y Jumbo 180J 22) funciona de forma nativa en tablets y lectores con digitalizador Wacom EMR pasivo: Samsung Galaxy Tab S (S6 a S10, versiones FE y S6 Lite), Kindle Scribe, reMarkable 1 y 2 (RM110), Onyx Boox Note/Tab y Supernote. No usa batería ni Bluetooth, y es incompatible con iPad, Galaxy Tab A9+ y reMarkable Paper Pro.",
+  "products": [
+    {
+      "name": "Staedtler Noris Digital Jumbo (180J 22)",
+      "badge": "Con Borrador Trasero",
+      "bestFor": "Apuntes prolongados en Galaxy Tab S, Kindle Scribe o reMarkable 2 con agarre triangular grueso",
+      "compatibility": "Pantallas Wacom EMR: Galaxy Tab S6–S10 / FE / S6 Lite (SM-P620), Kindle Scribe, reMarkable 2 (RM110), Boox y Supernote",
+      "material": "Compuesto WOPEX de madera reciclada con acabado suave",
+      "weight": "10 g (140 × 9.1 mm)",
+      "priceRange": "32–45 € / $34–$46",
+      "keySpecs": [
+        "4,096 niveles de presión y punta fina reemplazable de 0.7 mm",
+        "Borrador digital blando integrado en el extremo posterior"
+      ],
+      "pros": [
+        "Cuerpo triangular de 9.1 mm que reduce la fatiga al escribir",
+        "Borrador trasero reconocido en Scribe, reMarkable 2 y Samsung Notes"
+      ],
+      "cons": [
+        "Sin botón lateral ni imanes para fijarse al borde de la tablet",
+        "Sin Bluetooth para gestos Air Actions en Samsung"
+      ],
+      "analysis": "El Noris Digital Jumbo (180J 22) mide 140 × 9.1 mm e integra un borrador trasero blando muy práctico en Kindle Scribe o Galaxy Tab S9 FE. Al ser más grueso que un lápiz estándar, conviene usar fundas con presilla elástica amplia.",
+      "queryES": "Staedtler Noris Digital Jumbo 180J 22 EMR",
+      "queryUS": "Staedtler Noris Digital Jumbo 180J 22 stylus"
+    },
+    {
+      "name": "Staedtler Noris Digital Classic (180 22)",
+      "badge": "Perfil Lápiz Clásico",
+      "bestFor": "Sensación fiel de lápiz hexagonal fino para bocetar y subrayar documentos",
+      "compatibility": "Pantallas Wacom EMR: Galaxy Tab S (SM-X510, SM-X710), Kindle Scribe, reMarkable 2, Boox Note/Tab y Supernote",
+      "material": "Compuesto WOPEX hexagonal amarillo y negro",
+      "weight": "8.7 g (175 × 7.5 mm)",
+      "priceRange": "24–34 € / $26–$35",
+      "keySpecs": [
+        "Formato hexagonal de 175 × 7.5 mm y solo 8.7 g",
+        "Punta de 0.7 mm con detección de inclinación sin batería"
+      ],
+      "pros": [
+        "Equilibrio y grosor idénticos a un lápiz de grafito tradicional",
+        "Encaja en la mayoría de portabolígrafos de fundas estándar"
+      ],
+      "cons": [
+        "Carece de borrador trasero y de botón lateral programable"
+      ],
+      "analysis": "Con 175 × 7.5 mm y 8.7 g, el Classic (180 22) replica un lápiz escolar para ofrecer trazos precisos sobre pantallas EMR sin cargar baterías. Aunque no incluye goma trasera, cabe en presillas estrechas de fundas para Boox o Galaxy Tab.",
+      "queryES": "Staedtler Noris Digital Classic 180 22 EMR",
+      "queryUS": "Staedtler Noris Digital Classic 180 22 stylus"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-wacom-emr-y-diferencias-classic-jumbo",
+      "heading": "Cómo funciona la tecnología Wacom EMR y diferencias entre Classic y Jumbo",
+      "level": 2,
+      "paragraphs": [
+        "Para acertar con la staedtler noris digital compatibilidad hay que fijarse en el digitalizador bajo el cristal. Tanto el Classic (180 22) como el Jumbo (180J 22) usan resonancia electromagnética pasiva Wacom EMR: el panel genera un campo de baja energía que alimenta la bobina del lápiz al acercar la punta a menos de 10 mm, sin pilas ni Bluetooth.",
+        "Ambos ofrecen 4,096 niveles de presión, detección de inclinación y rechazo de palma. El Classic mide 175 × 7.5 mm (8.7 g) con cuerpo hexagonal sin goma; el Jumbo mide 140 × 9.1 mm (10 g) con sección triangular y borrador trasero blando."
+      ],
+      "bullets": [
+        "Punta fina de 0.7 mm en polímero POM, diseñada para controlar el trazo sobre cristal liso.",
+        "Cero emparejamiento: pasa de un Kindle Scribe a una Galaxy Tab S al instante."
+      ]
+    },
+    {
+      "id": "tabla-compatibilidad-exacta-por-marca-y-modelo",
+      "heading": "Tabla de compatibilidad real por marca, código de modelo y funciones activas",
+      "level": 2,
+      "paragraphs": [
+        "No todas las tablets táctiles ni todas las generaciones de una misma marca mantienen el mismo digitalizador. Mientras Samsung conserva Wacom EMR en la familia Galaxy Tab S, otros equipos recientes han cambiado de tecnología.",
+        "Esta tabla resume en qué modelos escribe el Staedtler Noris Digital, dónde funciona la goma trasera del Jumbo y qué dispositivos populares ignoran el lápiz."
+      ],
+      "table": {
+        "caption": "Compatibilidad del Staedtler Noris Digital (180 22 y 180J 22) por dispositivo",
+        "headers": [
+          "Dispositivo y códigos",
+          "¿Escribe?",
+          "Borrador Jumbo",
+          "Notas técnicas"
+        ],
+        "rows": [
+          [
+            "Galaxy Tab S6–S10 / FE / S6 Lite (SM-X510, SM-X710, SM-P620)",
+            "Sí",
+            "Sí",
+            "Presión y rechazo de palma; sin Air Actions Bluetooth"
+          ],
+          [
+            "Amazon Kindle Scribe (2022 y 2024)",
+            "Sí",
+            "Sí",
+            "Escritura, inclinación y borrador listos de fábrica"
+          ],
+          [
+            "reMarkable 1 y reMarkable 2 (RM110)",
+            "Sí",
+            "Sí",
+            "Totalmente compatible; sin imán de sujeción lateral"
+          ],
+          [
+            "reMarkable Paper Pro (RM01A / RM02A)",
+            "No",
+            "No",
+            "Usa lápiz activo propio; incompatible con Wacom EMR"
+          ],
+          [
+            "Onyx Boox Note / Tab / Go 10.3 y Supernote",
+            "Sí",
+            "Sí",
+            "Válido en modelos con stylus EMR incluido de serie"
+          ],
+          [
+            "Apple iPad, Galaxy Tab A9+ (SM-X210) y Xiaomi Pad",
+            "No",
+            "No",
+            "Digitalizador capacitivo o activo propietario, no EMR"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "comportamiento-en-samsung-galaxy-tab-s-y-s6-lite",
+      "heading": "Qué esperar al usarlo en Samsung Galaxy Tab S, S9 FE y S6 Lite",
+      "level": 2,
+      "paragraphs": [
+        "En tablets Samsung con S Pen incluido —como Galaxy Tab S9 FE (SM-X510), Tab S9 (SM-X710), Tab S10 o Tab S6 Lite (SM-P620)—, el Noris Digital sustituye al S Pen al escribir y dibujar. Mantiene el puntero flotante (Air View) y activa el borrador al girar el modelo Jumbo en Samsung Notes.",
+        "Ten en cuenta dos diferencias frente al S Pen oficial: no incorpora batería Bluetooth para disparar la cámara ni gestos Air Actions, y tampoco lleva botón lateral ni imanes internos para pegarse al chasis, por lo que conviene guardarlo en una funda con presilla."
+      ],
+      "callout": {
+        "label": "Ojo con la compatibilidad",
+        "text": "Las Samsung Galaxy Tab A (como Tab A9+ SM-X210 o Tab A8) carecen de capa Wacom EMR; ningún Staedtler Noris Digital funciona en ellas."
+      }
+    },
+    {
+      "id": "rendimiento-en-kindle-scribe-remarkable-2-y-boox",
+      "heading": "Uso en Kindle Scribe, reMarkable 2 y lectores E-Ink Boox o Supernote",
+      "level": 2,
+      "paragraphs": [
+        "En lectores de tinta electrónica como Kindle Scribe, reMarkable 2 (RM110), Supernote o Onyx Boox Note y Tab, el Staedtler Noris Digital destaca por ergonomía y precio frente a varios lápices oficiales. Sobre láminas mate de tinta electrónica, su punta blanda de 0.7 mm ofrece un trazo silencioso cercano al grafito.",
+        "Vigila un detalle clave al renovar equipo: el reMarkable Paper Pro (RM01A) abandonó Wacom EMR por un lápiz activo con batería, dejando fuera al Noris Digital. Además, usa siempre recambios originales Staedtler 180 22, ya que su vástago es más fino que el de 1.6 mm de Samsung o reMarkable."
+      ]
+    },
+    {
+      "id": "como-afectan-fundas-magneticas-y-protectores-de-pantalla",
+      "heading": "Cómo evitar interferencias de fundas magnéticas y protectores de pantalla",
+      "level": 2,
+      "paragraphs": [
+        "Incluso en tablets compatibles, una funda genérica con imanes de neodimio potentes en la solapa o cierres laterales puede distorsionar el campo EMR y desviar el trazo 3 o 4 mm en las esquinas. Si notas saltos del cursor, prueba el lápiz sacando la tablet de la funda.",
+        "Respecto al protector, un cristal templado de 0.33 mm conserva intacta la sensibilidad EMR pero vuelve más resbaladizo el apoyo de la punta de 0.7 mm. Las láminas mate con textura papel mejoran la fricción al escribir, a cambio de desgastar antes las puntas blandas."
+      ],
+      "bullets": [
+        "Cristal templado 0.33 mm: protege frente a golpes y desgasta menos la punta.",
+        "Lámina mate textura papel: mayor control y sin reflejos, con mayor desgaste de punta."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué el Staedtler Noris Digital no funciona en iPad ni en la Galaxy Tab A9+?",
+      "answer": "Porque ni los iPad ni la Galaxy Tab A9+ (SM-X210) integran digitalizador Wacom EMR. Apple emplea un protocolo activo propio para el Apple Pencil, mientras que la gama Tab A solo reconoce punteros capacitivos que imitan el dedo."
+    },
+    {
+      "question": "¿Funciona el borrador trasero del Noris Digital Jumbo en Kindle Scribe y Samsung Notes?",
+      "answer": "Sí. Kindle Scribe, Samsung Notes, reMarkable 2 y la app nativa de Onyx Boox reconocen automáticamente el extremo trasero del Staedtler Noris Digital Jumbo (180J 22) para borrar trazos al girar el lápiz."
+    },
+    {
+      "question": "¿Valen las puntas del Samsung S Pen o de reMarkable en el Staedtler Noris Digital?",
+      "answer": "No conviene intercambiarlas. Aunque las puntas oficiales de Samsung y reMarkable miden alrededor de 1.6 mm en el vástago, las del Staedtler Noris Digital tienen un diámetro menor y otra longitud, por lo que pueden atascarse o dañar el sensor."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-protectores-pantalla-textura-papel-ipad-tablets",
+    "mejores-lapices-digitales-ipad-y-tablets-amazon",
+    "cristal-templado-9h-vs-protector-textura-papel",
+    "paperlike-vs-bellemond-vs-esr-paper-feel"
+  ]
+}

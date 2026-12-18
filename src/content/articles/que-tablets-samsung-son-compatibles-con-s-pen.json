@@ -1,0 +1,230 @@
+{
+  "id": 146,
+  "slug": "que-tablets-samsung-son-compatibles-con-s-pen",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fundas-samsung-tab",
+  "title": "Qué Samsung Galaxy Tab Soportan S Pen (y Tab A9+)",
+  "metaDescription": "Guía práctica sobre que samsung tab tiene s pen. Respuesta directa con medidas exactas en milímetros, códigos de modelo y consejos para evitar errores.",
+  "primaryKeyword": "que samsung tab tiene s pen",
+  "secondaryKeywords": [
+    "que samsung tab tiene s pen guia",
+    "que samsung tab tiene s pen medidas",
+    "compatibilidad que samsung tab tiene s pen",
+    "evitar errores fundas samsung tab"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "Galaxy Tab S6 Lite, S8, S9, S9 FE, S10 FE, S10+, S10 Ultra (Sí) vs Galaxy Tab A9 / A9+ (No)",
+    "modelCodes": "SM-P620, SM-X510, SM-X520, SM-X710, SM-X820, SM-X920 (S Pen) / SM-X110, SM-X210 (Sin S Pen)",
+    "screenSize": "10,4\" / 10,9\" / 11\" / 12,4\" / 14,6\"",
+    "dimensionsMm": "244,5 × 154,3 × 7,0 mm (S6 Lite) hasta 326,4 × 208,6 × 5,5 mm (S10 Ultra)",
+    "keyAlert": "La Galaxy Tab A9+ (SM-X210) NO soporta S Pen oficial porque carece de digitalizador EMR; ningún lápiz de Samsung escribirá en ella con presión."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-17",
+  "publishedAt": "2027-02-17",
+  "updatedAt": "2027-02-17",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Todas las Samsung Galaxy Tab de gama S recientes —incluidas las series Tab S6 Lite (2020/2022/2024), Tab S7, S8, S9, S9 FE, S10 FE, S10+ y S10 Ultra— soportan S Pen de serie y lo traen incluido en la caja. Por el contrario, las Galaxy Tab A9 y Tab A9+ (SM-X110 y SM-X210) NO son compatibles con S Pen porque su pantalla carece de capa digitalizadora Wacom EMR.",
+  "products": [
+    {
+      "name": "Staedtler Noris Digital",
+      "badge": "Alternativa Ergonómica EMR",
+      "bestFor": "Estudiantes y dibujantes que quieren un lápiz con forma de lápiz tradicional de madera sin batería",
+      "compatibility": "Compatible con cualquier Samsung Galaxy Tab S6 Lite, S7, S8, S9, S9 FE, S10 FE, S10+ y S10 Ultra (no válido en Tab A9/A9+)",
+      "material": "Compuesto WOPEX antideslizante de tacto cálido con punta fina intercambiable",
+      "weight": "8,7 g (Clásico) / 10 g (Jumbo)",
+      "priceRange": "28–42 € / $29–$45",
+      "keySpecs": [
+        "Tecnología pasiva Wacom EMR con 4.096 niveles de presión",
+        "No necesita carga ni emparejamiento Bluetooth",
+        "Versión Jumbo con goma de borrar trasera integrada"
+      ],
+      "pros": [
+        "Agarre hexagonal o triangular mucho más cómodo en sesiones largas",
+        "Funciona al instante en toda la gama Tab S compatible"
+      ],
+      "cons": [
+        "No se adhiere magnéticamente a la trasera de la tablet",
+        "No incluye botón lateral ni gestos Air Actions por Bluetooth"
+      ],
+      "analysis": "El Staedtler Noris Digital es la alternativa favorita cuando el S Pen original te resulta demasiado fino o resbaladizo para tomar apuntes durante horas. Utiliza exactamente la misma tecnología pasiva Wacom EMR de las Galaxy Tab S, aunque conviene recordar que tampoco funcionará en una Galaxy Tab A9+ porque la limitación está en el panel.",
+      "queryES": "Staedtler Noris Digital Samsung Tab",
+      "queryUS": "Staedtler Noris Digital EMR stylus"
+    },
+    {
+      "name": "Samsung S Pen Oficial",
+      "badge": "Repuesto y Uso Original",
+      "bestFor": "Reemplazar el lápiz perdido manteniendo acople magnético en funda o chasis y botones laterales",
+      "compatibility": "Modelos específicos para Tab S6 Lite, Tab S9/S9 FE y Tab S10+/Ultra; versión Creator Edition para gama Tab S",
+      "material": "Policarbonato ligero con punta de elastómero reemplazable e imán interno",
+      "weight": "8,5–10,6 g según edición",
+      "priceRange": "39–89 € / $45–$99",
+      "keySpecs": [
+        "4.096 niveles de presión, detección de inclinación y rechazo de palma",
+        "Botón lateral configurable para borrador rápido o menú Air Command",
+        "Resistencia IP68 en variantes S9, S9 FE, S10 FE y serie S10"
+      ],
+      "pros": [
+        "Encaja en las ranuras de fundas originales y de marcas como Spigen",
+        "Mantiene el botón de acceso directo y las notas con pantalla apagada"
+      ],
+      "cons": [
+        "Las versiones pasivas (FE/S6 Lite) no tienen gestos Bluetooth a distancia",
+        "Precio alto si compras la versión Bluetooth o Creator Edition suelta"
+      ],
+      "analysis": "Si buscas exactamente el mismo ajuste dentro del compartimento de tu funda, el Samsung S Pen Oficial sigue siendo la compra más segura. Fíjate antes en si tu tablet utiliza S Pen pasivo sin batería (como Tab S6 Lite, S9 FE o S10 FE) o versión Bluetooth con carga trasera (Tab S9, S10+ y S10 Ultra).",
+      "queryES": "Samsung S Pen original Galaxy Tab",
+      "queryUS": "Samsung S Pen official Galaxy Tab"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-tab-a9-plus-no-soporta-s-pen",
+      "heading": "Por qué la Galaxy Tab A9+ no soporta S Pen aunque tenga 11 pulgadas",
+      "level": 2,
+      "paragraphs": [
+        "Una de las confusiones más frecuentes al buscar qué Samsung Tab tiene S Pen ocurre con la Galaxy Tab A9+ (códigos SM-X210 Wi-Fi y SM-X216B 5G). Como comparte tamaño de pantalla de 11 pulgadas con la Tab S9 y tiene un diseño muy parecido, muchos compradores dan por hecho que podrán usar un S Pen oficial comprándolo aparte.",
+        "Sin embargo, Samsung reserva la lámina digitalizadora Wacom EMR bajo el cristal para la familia Galaxy Tab S (incluidas las ediciones económicas S6 Lite y Fan Edition) y para la gama profesional Active. La serie Tab A9 y A9+ prescinde de ese sensor físico para reducir costes, así que ningún S Pen oficial ni lápiz EMR como el Staedtler Noris Digital registrará trazos ni niveles de presión en ella."
+      ],
+      "callout": {
+        "label": "Ojo con los lápices genéricos para Tab A9+",
+        "text": "En una Galaxy Tab A9+ solo funcionan lápices capacitivos universales (punta de goma o disco transparente) que imitan un dedo en la pantalla, sin rechazo de palma ni sensibilidad a la presión."
+      }
+    },
+    {
+      "id": "tabla-modelos-samsung-tab-s-pen-medidas",
+      "heading": "Tabla de Galaxy Tab compatibles con S Pen, códigos SM-X y medidas en mm",
+      "level": 2,
+      "paragraphs": [
+        "Esta tabla reúne las tabletas Samsung más habituales en tiendas actualmente con su código de modelo, compatibilidad real con S Pen y dimensiones exactas en milímetros. Tener ambos datos juntos evita dos errores clásicos: comprar un lápiz para una tablet incompatible y pedir una funda equivocada por confundir diagonales similares.",
+        "Presta especial atención a las diferencias milimétricas entre la Tab A9+, la Tab S9 FE y la Tab S9 estándar: aunque todas se anuncian alrededor de las 10,9 y 11 pulgadas, cambian en largo, ancho y ubicación de botones o ranura magnética para guardar el stylus."
+      ],
+      "table": {
+        "caption": "Compatibilidad oficial con S Pen, códigos de modelo y medidas en milímetros",
+        "headers": [
+          "Modelo Samsung",
+          "Códigos frecuentes",
+          "Medidas (mm)",
+          "¿Soporta S Pen?",
+          "Tipo de S Pen / Acople"
+        ],
+        "rows": [
+          [
+            "Galaxy Tab A9 (8,7\")",
+            "SM-X110 / SM-X115",
+            "211,0 × 124,7 × 8,0",
+            "No",
+            "Sin soporte EMR (solo capacitivo básico)"
+          ],
+          [
+            "Galaxy Tab A9+ (11\")",
+            "SM-X210 / SM-X216B",
+            "257,1 × 168,7 × 6,9",
+            "No",
+            "Sin soporte EMR (solo capacitivo básico)"
+          ],
+          [
+            "Galaxy Tab S6 Lite (10,4\")",
+            "SM-P610 / P613 / P620",
+            "244,5 × 154,3 × 7,0",
+            "Sí (incluido)",
+            "S Pen pasivo EMR magnético lateral"
+          ],
+          [
+            "Galaxy Tab S9 FE (10,9\")",
+            "SM-X510 / SM-X516B",
+            "254,3 × 165,8 × 6,5",
+            "Sí (incluido)",
+            "S Pen pasivo EMR IP68 magnético"
+          ],
+          [
+            "Galaxy Tab S10 FE (10,9\")",
+            "SM-X520 / SM-X526B",
+            "254,3 × 165,8 × 6,0",
+            "Sí (incluido)",
+            "S Pen pasivo EMR IP68 magnético"
+          ],
+          [
+            "Galaxy Tab S9 (11\")",
+            "SM-X710 / SM-X716B",
+            "254,3 × 165,8 × 5,9",
+            "Sí (incluido)",
+            "S Pen EMR + Bluetooth con carga trasera"
+          ],
+          [
+            "Galaxy Tab S10+ (12,4\")",
+            "SM-X820 / SM-X826B",
+            "285,4 × 185,4 × 5,6",
+            "Sí (incluido)",
+            "S Pen EMR + Bluetooth con carga trasera"
+          ],
+          [
+            "Galaxy Tab S10 Ultra (14,6\")",
+            "SM-X920 / SM-X926B",
+            "326,4 × 208,6 × 5,5",
+            "Sí (incluido)",
+            "S Pen EMR + Bluetooth con carga trasera"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diferencia-s-pen-pasivo-vs-bluetooth",
+      "heading": "Diferencia entre el S Pen pasivo (FE y S6 Lite) y el S Pen Bluetooth",
+      "level": 2,
+      "paragraphs": [
+        "Aunque todas las Galaxy Tab S escriben con idéntica precisión gracias a la tecnología Wacom EMR, no todos los S Pen funcionan exactamente igual fuera de la pantalla. En la Galaxy Tab S6 Lite, Tab S9 FE y Tab S10 FE el S Pen incluido es completamente pasivo: no lleva batería interna, nunca necesita cargarse y se fija mediante imán al marco lateral o a la franja trasera de la funda.",
+        "En las gamas superiores como Tab S8, Tab S9, Tab S10+ y Tab S10 Ultra, el S Pen añade un pequeño supercondensador y radio Bluetooth. Para escribir y dibujar sigue funcionando sin batería, pero al acoplarlo en la banda magnética trasera se recarga en minutos para habilitar gestos a distancia (Air Actions), disparo remoto de cámara y cambio de diapositivas."
+      ],
+      "bullets": [
+        "Escribir y dibujar: idéntica compatibilidad cruzada entre casi todos los S Pen de la familia Tab S.",
+        "Gestos aéreos Bluetooth: solo disponibles si tu tablet tiene bobina de carga trasera y admite Air Actions."
+      ]
+    },
+    {
+      "id": "como-afecta-el-s-pen-al-elegir-funda",
+      "heading": "Cómo afecta el S Pen a la elección de funda protectora y cristal templado",
+      "level": 2,
+      "paragraphs": [
+        "El tipo de S Pen condiciona directamente qué funda conviene comprar. En las tablets que cargan el lápiz en la parte posterior —como Tab S9, S9+, S10+ y S10 Ultra—, muchas fundas añaden una ranura trasera o un bolsillo abultado justo debajo de la cámara. Si compras una carcasa antigua o genérica que tape esa banda magnética, el lápiz no se cargará ni quedará firme al guardarla en la mochila.",
+        "En cuanto al cristal templado, las pantallas con digitalizador EMR admiten láminas de vidrio de 0,3 mm sin perder sensibilidad, siempre que no acumulen burbujas en los bordes. Eso sí, si dibujas a diario y notas la punta demasiado deslizante sobre vidrio brillante, puedes optar por protectores mate tipo papel, teniendo en cuenta que desgastan ligeramente antes las puntas blandas del S Pen."
+      ]
+    },
+    {
+      "id": "errores-comunes-al-comprar-s-pen-y-fundas",
+      "heading": "Errores comunes al comprar un lápiz de repuesto o cambiar de funda",
+      "level": 2,
+      "paragraphs": [
+        "Un fallo habitual consiste en comprar un S Pen de smartphone Galaxy Z Fold para usarlo en una tablet, o viceversa. El S Pen Fold Edition utiliza una punta retráctil y calibración específica para pantallas plegables, mientras que en una Galaxy Tab S necesitas un S Pen estándar de tablet, un S Pen Creator Edition o un lápiz Wacom EMR compatible como el Staedtler Noris Digital.",
+        "El segundo error afecta a los imanes de las fundas baratas de terceros. Algunas carcasas con cierre magnético muy fuerte colocan un imán justo detrás del panel donde apoyas la mano; al pasar el S Pen por esa zona puntual puede aparecer un ligero desvío del cursor o pérdida momentánea de presión hasta que retiras la tapa imantada de la espalda."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede usar un S Pen en la Samsung Galaxy Tab A9 o Tab A9+?",
+      "answer": "No. Ni la Galaxy Tab A9 (SM-X110) ni la Galaxy Tab A9+ (SM-X210) incluyen digitalizador Wacom EMR en la pantalla. Si acercas un S Pen oficial o un Staedtler Noris Digital no detectará ningún trazo; en esos modelos solo sirven lápices capacitivos básicos sin presión ni rechazo de palma."
+    },
+    {
+      "question": "¿El S Pen viene incluido en la caja de las Galaxy Tab S compatibles?",
+      "answer": "Sí. Samsung incluye el S Pen de serie dentro de la caja en toda la gama compatible actual: Galaxy Tab S6 Lite, Tab S9 FE, Tab S10 FE, Tab S9, S9+, S9 Ultra, Tab S10+ y Tab S10 Ultra. Solo tendrás que comprarlo aparte en caso de pérdida o si prefieres un lápiz más grueso como el Creator Edition o Staedtler."
+    },
+    {
+      "question": "¿Las fundas de Galaxy Tab S9 FE y Tab S10 FE sirven igual para guardar el S Pen?",
+      "answer": "Ambas comparten exactamente el mismo alto y ancho (254,3 × 165,8 mm), aunque la Tab S10 FE baja el grosor de 6,5 mm a 6,0 mm. En fundas tipo libro magnéticas suelen ser muy compatibles, pero en carcasas rígidas muy ceñidas o con compartimento moldeado para el lápiz conviene confirmar que el vendedor liste ambos códigos (SM-X510 y SM-X520)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-samsung-galaxy-tab-a9-plus",
+    "mejores-fundas-samsung-galaxy-tab-s9-fe",
+    "mejores-fundas-samsung-galaxy-tab-s10-plus-y-ultra",
+    "spigen-tough-armor-pro-samsung-tab-analisis"
+  ],
+  "wordCount": 1613,
+  "readTime": "8 min de lectura"
+}

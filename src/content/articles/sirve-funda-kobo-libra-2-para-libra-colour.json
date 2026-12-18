@@ -1,0 +1,221 @@
+{
+  "id": 28,
+  "slug": "sirve-funda-kobo-libra-2-para-libra-colour",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fundas-kobo-ereaders",
+  "title": "¿Sirve la Funda de Kobo Libra 2 en Libra Colour?",
+  "metaDescription": "Guía práctica sobre funda kobo libra 2 sirve libra colour. Respuesta directa con medidas exactas en milímetros, códigos de modelo y consejos para.",
+  "primaryKeyword": "funda kobo libra 2 sirve libra colour",
+  "secondaryKeywords": [
+    "funda kobo libra 2 sirve libra colour guia",
+    "funda kobo libra 2 sirve libra colour medidas",
+    "compatibilidad funda kobo libra 2 sirve libra colour",
+    "evitar errores fundas kobo ereaders"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "Kobo Libra 2 (7\", 2021) y Kobo Libra Colour (7\", 2024)",
+    "modelCodes": "N418 (Libra 2) vs N428 / N428B (Libra Colour)",
+    "screenSize": "7.0\"",
+    "dimensionsMm": "144.6 × 161.6 × 9.0 mm (N418) vs 144.6 × 161.0 × 8.3 mm (N428)",
+    "keyAlert": "No son compatibles en carcasas ajustadas: el Libra Colour es 0.7 mm más fino y 0.6 mm más bajo, cambia la curvatura de bordes y desalinea el sensor magnético."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-18",
+  "publishedAt": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 1178,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "No, una funda ajustada de Kobo Libra 2 (código N418) no sirve para el Kobo Libra Colour (código N428). Aunque ambos lectores usan pantalla asimétrica de 7 pulgadas, el Libra Colour es 0.7 mm más fino (8.3 mm frente a 9.0 mm) y 0.6 mm más corto (161.0 mm frente a 161.6 mm). En carcasas rígidas queda suelto, desalinea el puerto USB-C y falla el encendido magnético automático.",
+  "products": [
+    {
+      "name": "TUDIA SKN FLIP Libra",
+      "badge": "Molde exacto N428",
+      "bestFor": "Quienes buscan trasera transparente para pegatinas, tapa abatible y sujeción para lápiz",
+      "compatibility": "Kobo Libra Colour (N428 / N428B) exclusivamente",
+      "material": "TPU transparente antiamarilleo y cuero sintético PU",
+      "weight": "130–145 g",
+      "priceRange": "22–28 € / $23–$29",
+      "keySpecs": [
+        "Encaje dedicado a 8.3 mm de grosor",
+        "Ranura lateral compatible con Kobo Stylus 2",
+        "Tapa plegable con imán Sleep/Wake"
+      ],
+      "pros": [
+        "Esquinas reforzadas contra caídas",
+        "Recortes precisos para USB-C y botón trasero"
+      ],
+      "cons": [
+        "No encaja en Kobo Libra 2 (N418)",
+        "Añade algo de volumen en el borde del lápiz"
+      ],
+      "analysis": "Moldeada específicamente para los 144.6 × 161.0 × 8.3 mm del Kobo Libra Colour (N428). Su trasera de TPU transparente deja ver láminas o pegatinas sin ceder ni bloquear botones.",
+      "queryES": "TUDIA SKN FLIP funda Kobo Libra Colour N428",
+      "queryUS": "TUDIA SKN FLIP case Kobo Libra Colour"
+    },
+    {
+      "name": "Kobo Notebook SleepCover",
+      "badge": "Oficial con espacio para Stylus",
+      "bestFor": "Lectores que subrayan o toman notas a color con el Kobo Stylus 2",
+      "compatibility": "Kobo Libra Colour (N428 / N428B)",
+      "material": "Plástico reciclado símil piel y forro de microfibra",
+      "weight": "140–150 g",
+      "priceRange": "45–50 € / $45–$50",
+      "keySpecs": [
+        "Hueco magnético interno para Kobo Stylus 2",
+        "Soporte integrado en dos ángulos de lectura",
+        "Activación automática calibrada para N428"
+      ],
+      "pros": [
+        "Ajuste oficial milimétrico sin holguras",
+        "Protege el lápiz dentro del lomo al viajar"
+      ],
+      "cons": [
+        "Precio elevado frente a fundas genéricas",
+        "Inservible en Kobo Libra 2 y Libra H2O"
+      ],
+      "analysis": "Diseñada por Rakuten Kobo para los 8.3 mm del Libra Colour, alinea el sensor Hall sin fallos y resguarda el Kobo Stylus 2 en su canal magnético interno.",
+      "queryES": "Kobo Notebook SleepCover Libra Colour",
+      "queryUS": "Kobo Libra Colour Notebook SleepCover"
+    }
+  ],
+  "sections": [
+    {
+      "id": "medidas-exactas-libra-2-vs-libra-colour",
+      "heading": "Medidas en milímetros y códigos N: Libra 2 frente a Libra Colour",
+      "level": 2,
+      "paragraphs": [
+        "Para comprobar si una funda kobo libra 2 sirve libra colour conviene comparar sus fichas físicas. A simple vista parecen gemelos por la pantalla asimétrica de 7 pulgadas, los dos botones laterales de paso de página y el botón trasero de encendido.",
+        "Sin embargo, al cambiar de generación Kobo redujo el grosor y acortó el alto del chasis. El Kobo Libra 2 (N418) mide 144.6 × 161.6 × 9.0 mm y pesa 215 g; el Kobo Libra Colour (N428) mide 144.6 × 161.0 × 8.3 mm y baja a 199.5 g."
+      ],
+      "table": {
+        "caption": "Comparativa física entre Kobo Libra H2O, Libra 2 y Libra Colour",
+        "headers": [
+          "Especificación",
+          "Kobo Libra H2O (2019)",
+          "Kobo Libra 2 (2021)",
+          "Kobo Libra Colour (2024)"
+        ],
+        "rows": [
+          [
+            "Código de modelo",
+            "N873",
+            "N418",
+            "N428 / N428B"
+          ],
+          [
+            "Pantalla",
+            "7.0\" E Ink Carta",
+            "7.0\" E Ink Carta 1200",
+            "7.0\" E Ink Kaleido 3"
+          ],
+          [
+            "Ancho × Alto",
+            "144.0 × 159.0 mm",
+            "144.6 × 161.6 mm",
+            "144.6 × 161.0 mm"
+          ],
+          [
+            "Grosor",
+            "7.8 mm",
+            "9.0 mm",
+            "8.3 mm"
+          ],
+          [
+            "Peso oficial",
+            "192 g",
+            "215 g",
+            "199.5 g"
+          ],
+          [
+            "Soporte de lápiz",
+            "No",
+            "No",
+            "Sí (Kobo Stylus 2)"
+          ],
+          [
+            "Funda compartida con N428",
+            "No compatible",
+            "No compatible en carcasas ajustadas",
+            "Referencia base"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-no-encajan-las-carcasas-de-libra-2",
+      "heading": "Por qué fallan las SleepCover oficiales y carcasas rígidas entre ambos",
+      "level": 2,
+      "paragraphs": [
+        "Al evaluar compatibilidad funda kobo libra 2 sirve libra colour, la diferencia clave está en los 0.7 mm de grosor y los 0.6 mm de altura. Las SleepCover oficiales y carcasas rígidas sujetan el lector con pestañas perimetrales calculadas a la décima de milímetro.",
+        "Si colocas un Libra Colour en una carcasa rígida de Libra 2, queda flojo y puede soltarse ante un golpe. Al revés —meter un Libra 2 de 9.0 mm en un estuche de 8.3 mm— fuerza las esquinas y puede rajar el plástico."
+      ],
+      "bullets": [
+        "Grosor (-0.7 mm): impide que las pestañas de una carcasa N418 abracen con firmeza el perfil de 8.3 mm del N428.",
+        "Altura (-0.6 mm): deja una holgura vertical visible que desplaza ligeramente el bisel.",
+        "Curvatura trasera: el rebaje de la empuñadura asimétrica cambió sutilmente entre ambos moldes."
+      ]
+    },
+    {
+      "id": "puerto-usbc-boton-trasero-e-imanes",
+      "heading": "Puerto USB-C, botón de encendido e imanes de reposo automático",
+      "level": 2,
+      "paragraphs": [
+        "La tolerancia de los recortes también condiciona el uso diario. Tanto el N418 como el N428 llevan el puerto USB-C abajo y el botón circular atrás, pero el cambio de 0.6 mm en alto y 0.7 mm en grosor hace que cables USB-C gruesos topen con el marco ajeno.",
+        "Además, ambos usan un sensor de efecto Hall que suspende la pantalla al cerrar la tapa. Con una cubierta del Libra 2 sobre el Libra Colour, el imán queda desalineado o sin fuerza, causando encendidos accidentales dentro de la mochila."
+      ],
+      "callout": {
+        "label": "Ojo con el soporte para lápiz",
+        "text": "El Kobo Libra 2 no admite stylus, así que ninguna de sus fundas incluye alojamiento para el Kobo Stylus 2; si usas lápiz en el Libra Colour necesitarás un estuche pensado para el N428."
+      }
+    },
+    {
+      "id": "que-accesorios-si-pueden-aprovecharse-entre-modelos",
+      "heading": "Qué fundas sí se pueden compartir y qué ocurre con las de TPU",
+      "level": 2,
+      "paragraphs": [
+        "El único accesorio heredable sin complicaciones entre ambos lectores es un estuche acolchado tipo sobre o bolsa con cremallera de 7 pulgadas. Al compartir una superficie frontal casi idéntica (144.6 × 161 mm), el Libra Colour entra cómodo y protegido.",
+        "Las carcasas blandas de TPU o silicona del Libra 2 pueden ceder para entrar, pero dejan el borde algo arrugado y endurecen el botón trasero. Para uso diario conviene comprar un molde nativo N428."
+      ],
+      "bullets": [
+        "Totalmente compatibles: sobres acolchados y bolsas universales para e-readers de 7 pulgadas.",
+        "Uso comprometido: fundas de silicona o TPU blando del Libra 2 (holgura lateral y tacto impreciso).",
+        "Incompatibles: Kobo SleepCover oficial de Libra 2, carcasas rígidas snap-on y protectores con marco exacto."
+      ]
+    },
+    {
+      "id": "como-evitar-errores-al-comprar-funda-para-libra-colour",
+      "heading": "Consejos para elegir la funda de Libra Colour sin equivocarte",
+      "level": 2,
+      "paragraphs": [
+        "Para evitar errores en fundas kobo ereaders al comprar por internet, gira tu lector y revisa el código grabado en la zona inferior trasera: si lees N428 o N428B es un Libra Colour; si indica N418 corresponde al Libra 2.",
+        "Desconfía de anuncios que prometen validez conjunta para «Libra H2O / Libra 2 / Libra Colour» en una carcasa rígida. Prioriza opciones dedicadas para N428 como la TUDIA SKN FLIP Libra o la Kobo Notebook SleepCover si usas el Kobo Stylus 2."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar una funda magnética oficial del Kobo Libra 2 en el Kobo Libra Colour?",
+      "answer": "No es recomendable. Aunque el ancho es idéntico (144.6 mm), el Libra Colour es 0.7 mm más delgado y 0.6 mm más bajo, por lo que la carcasa oficial del Libra 2 no sujeta bien las esquinas y el imán de reposo automático puede fallar."
+    },
+    {
+      "question": "¿Los protectores de pantalla o micas del Libra 2 sirven en el Libra Colour?",
+      "answer": "Las láminas recortadas exclusivamente para el panel activo de 7 pulgadas coinciden en área útil, pero las micas de cristal templado que cubren todo el frontal pueden variar ligeramente en las esquinas y en la altura total de 161.0 mm frente a 161.6 mm."
+    },
+    {
+      "question": "¿Cómo distingo rápido si una funda es para Libra 2 o para Libra Colour?",
+      "answer": "Revisa dos pistas en la ficha técnica: el código de modelo compatible (N418 para Libra 2 frente a N428 para Libra Colour) y la presencia de hueco o clip para el Kobo Stylus 2, exclusivo del Libra Colour."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-kobo-clara-colour-y-bw",
+    "mejores-fundas-kobo-libra-colour",
+    "kobo-libra-colour-notebook-sleepcover-analisis",
+    "como-saber-que-modelo-de-kobo-tengo"
+  ]
+}

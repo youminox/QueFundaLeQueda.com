@@ -1,0 +1,229 @@
+{
+  "id": 185,
+  "slug": "smart-connector-ipad-compatibilidad-generaciones",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fundas-ipad",
+  "title": "Smart Connector del iPad: Compatibilidad Real",
+  "metaDescription": "Guía práctica sobre smart connector ipad compatibilidad. Respuesta directa con medidas exactas en milímetros, códigos de modelo y consejos para evitar.",
+  "primaryKeyword": "smart connector ipad compatibilidad",
+  "secondaryKeywords": [
+    "smart connector ipad compatibilidad guia",
+    "smart connector ipad compatibilidad medidas",
+    "compatibilidad smart connector ipad compatibilidad",
+    "evitar errores fundas ipad"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "iPad 10.ª/11.ª Gen (A16), iPad 7/8/9, iPad Air 4/5/M2/M3 y iPad Pro (2018–M4)",
+    "modelCodes": "A2696, A3354 (Base lateral) | A2902, A3266, A2836, A2925 (Air/Pro trasero) | A2602 (iPad 9 lateral)",
+    "screenSize": "10.2\" / 10.9\" / 11\" / 12.9\" / 13\"",
+    "dimensionsMm": "248.6 × 179.5 × 7.0 mm (iPad 10/A16) · 247.6 × 178.5 × 6.1 mm (Air 11\") · 249.7 × 177.5 × 5.3 mm (Pro 11\" M4)",
+    "keyAlert": "Los 3 pines no garantizan compatibilidad: Apple divide el Smart Connector entre el canto lateral (iPad básico) y el panel trasero (Air y Pro), y cambia los imanes entre M2 y M4."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-14",
+  "publishedAt": "2027-03-14",
+  "updatedAt": "2027-03-14",
+  "readTime": "9 min de lectura",
+  "wordCount": 1758,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "No todos los teclados con Smart Connector sirven para cualquier iPad. Aunque el puerto magnético de tres pines transmite energía y datos de forma idéntica, Apple cambia su ubicación física según la gama: el iPad 10 y el iPad 11 (A16) lo llevan en el canto lateral, mientras que el iPad Air y el iPad Pro lo integran en la trasera. Además, el iPad Pro M4 modificó grosor e imanes, impidiendo reutilizar fundas anteriores.",
+  "products": [
+    {
+      "name": "Logitech Combo Touch para iPad (10.ª Gen y 11.ª Gen A16 / Air 11\" M2-M3)",
+      "badge": "Alternativa Modular",
+      "bestFor": "Quienes quieren aprovechar el Smart Connector sin batería ni Bluetooth en un estuche con soporte abatible y teclado desmontable",
+      "compatibility": "Versiones dedicadas según generación: iPad 10/A16 (A2696/A3354), iPad Air 4/5/M2/M3 (11\" y 13\") o iPad Pro M4",
+      "material": "Tejido técnico resistente a rozaduras con marco perimetral de polímero amortiguador",
+      "weight": "572 g (versión iPad 10) / ~495 g (versión Pro 11\" M4)",
+      "priceRange": "159–229 € / $159–$229",
+      "keySpecs": [
+        "Alimentación instantánea por Smart Connector de tres pines sin carga USB-C",
+        "Teclado magnético separable que permite usar la tableta con pie en modo dibujo",
+        "Trackpad multitáctil amplio con fila superior de accesos de iPadOS"
+      ],
+      "pros": [
+        "Protege las cuatro esquinas a diferencia de los teclados flotantes abiertos",
+        "Se desconecta el teclado en un segundo para leer o tomar apuntes cómodos"
+      ],
+      "cons": [
+        "Cada generación de iPad exige su referencia exacta por posición de pines",
+        "Ocupa más fondo en mesas pequeñas por el pie abatible trasero"
+      ],
+      "analysis": "La familia Logitech Combo Touch es la mejor forma de aprovechar el Smart Connector pagando menos que por el teclado oficial de Apple. Eso sí, al elegirlo debes verificar si tu modelo monta los tres pines en el borde lateral (iPad 10 y A16) o en la parte trasera inferior (Air M2/M3 y Pro M4), porque los moldes no son intercambiables.",
+      "queryES": "Logitech Combo Touch iPad Smart Connector",
+      "queryUS": "Logitech Combo Touch iPad Smart Connector"
+    },
+    {
+      "name": "Apple Magic Keyboard (iPad Air M2/M3 y versión dedicada iPad Pro M4)",
+      "badge": "Integración Oficial",
+      "bestFor": "Usuarios de iPad Air o iPad Pro que buscan escritura estable sobre el regazo, bisagra flotante y puerto USB-C pasante",
+      "compatibility": "Modelo estándar para Air 4/5/M2/M3 y Pro 11\" (1.ª–4.ª gen) / 12.9\" (3.ª–6.ª gen); modelo rediseñado exclusivo para Pro 11\" y 13\" M4",
+      "material": "Poliuretano suave con bisagra de aluminio (reposamanos de aluminio en la versión Pro M4)",
+      "weight": "600 g (11\" estándar) / ~580 g (Pro 11\" M4)",
+      "priceRange": "299–399 € / $299–$349",
+      "keySpecs": [
+        "Acoplamiento magnético directo sobre el Smart Connector trasero inferior",
+        "Puerto USB-C lateral en la bisagra para carga pasante sin ocupar el de la tableta",
+        "Teclas con mecanismo de tijera retroiluminadas y trackpad háptico en el M4"
+      ],
+      "pros": [
+        "Cero latencia de escritura y apertura rápida con una sola mano",
+        "Mantiene estable la pantalla inclinada incluso trabajando sobre las piernas"
+      ],
+      "cons": [
+        "Incompatible con iPad 10, iPad A16 y modelos con conector lateral",
+        "El modelo antiguo no encaja ni cierra correctamente sobre un iPad Pro M4"
+      ],
+      "analysis": "El Magic Keyboard oficial exprime el Smart Connector trasero con carga pasante USB-C y bisagra flotante rígida. Su mayor trampa comercial está en la frontera del chip M4: aunque el puerto trasero parece idéntico, el chasis ultrafino de 5.3 mm del iPad Pro M4 requiere obligatoriamente el Magic Keyboard M4, mientras que el Air M2 y M3 conserva la compatibilidad previa.",
+      "queryES": "Apple Magic Keyboard iPad Air Pro",
+      "queryUS": "Apple Magic Keyboard iPad Air Pro"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-el-smart-connector-y-por-que-importa",
+      "heading": "Cómo funciona el puerto de tres pines y por qué fragmenta los accesorios",
+      "level": 2,
+      "paragraphs": [
+        "Si estás investigando sobre smart connector ipad compatibilidad antes de comprar una funda con teclado, conviene entender qué hacen esos tres pequeños círculos metálicos dorados en el aluminio. A diferencia de un teclado Bluetooth convencional, el Smart Connector transmite energía bidireccional, datos de pulsación y toma de tierra al instante por contacto físico magnético. Esto elimina la necesidad de cargar una batería extra en la funda y evita retrasos al despertar la pantalla.",
+        "El problema surge porque Apple no ha mantenido una única posición estándar en su catálogo. Según la familia de tableta y el año de lanzamiento, la marca ha movido esos tres pines entre el lateral izquierdo (en orientación vertical) y la zona inferior trasera, además de alterar el grosor en milímetros y la polaridad de los imanes de sujeción. Por eso dos fundas con el mismo sistema de tres contactos pueden ser totalmente incompatibles entre sí."
+      ],
+      "bullets": [
+        "Transmisión directa de datos y corriente sin emparejamiento inalámbrico ni interruptores.",
+        "Ubicación dividida en dos arquitecturas incompatibles: canto lateral o panel trasero.",
+        "Alineación magnética milimétrica que bloquea accesorios de generaciones anteriores o posteriores."
+      ]
+    },
+    {
+      "id": "smart-connector-ipad-compatibilidad-medidas",
+      "heading": "Tabla maestra de medidas, códigos A y posición del Smart Connector",
+      "level": 2,
+      "paragraphs": [
+        "Para comprobar la compatibilidad exacta sin fiarte de títulos genéricos en tiendas en línea, revisa siempre el código alfanumérico que empieza por la letra A en la parte trasera del chasis o dentro de Ajustes > General > Información. Varias generaciones comparten tamaño de pantalla comercial —como las 10.9 y 11 pulgadas—, pero esconden diferencias de entre 0.8 y 2.1 milímetros que impiden que los pines hagan contacto.",
+        "En esta guía comparativa reunimos todas las familias modernas junto a sus dimensiones oficiales en milímetros y el lugar donde se sitúa el conector magnético."
+      ],
+      "table": {
+        "caption": "Compatibilidad del Smart Connector por generación, código A y medidas exactas",
+        "headers": [
+          "Modelo de iPad",
+          "Códigos A principales",
+          "Medidas (mm)",
+          "Posición Smart Connector",
+          "Teclado oficial compatible"
+        ],
+        "rows": [
+          [
+            "iPad 9.ª / 8.ª / 7.ª Gen (10.2\")",
+            "A2602, A2270, A2197",
+            "250.6 × 174.1 × 7.5",
+            "Canto lateral izquierdo",
+            "Smart Keyboard clásico (no Folio)"
+          ],
+          [
+            "iPad 10.ª Gen y 11.ª Gen A16",
+            "A2696, A2757 / A3354, A3355",
+            "248.6 × 179.5 × 7.0",
+            "Canto lateral izquierdo",
+            "Magic Keyboard Folio exclusivo"
+          ],
+          [
+            "iPad Air 4 / Air 5 / Air 11\" M2-M3",
+            "A2316, A2588 / A2902, A3266",
+            "247.6 × 178.5 × 6.1",
+            "Panel trasero inferior",
+            "Magic Keyboard estándar 11\""
+          ],
+          [
+            "iPad Air 13\" M2 / M3",
+            "A2898, A2899",
+            "280.6 × 214.9 × 6.1",
+            "Panel trasero inferior",
+            "Magic Keyboard 12.9\"/13\" (Air)"
+          ],
+          [
+            "iPad Pro 11\" (2018–M2)",
+            "A1980, A2228, A2377, A2759",
+            "247.6 × 178.5 × 5.9",
+            "Panel trasero inferior",
+            "Magic Keyboard estándar 11\""
+          ],
+          [
+            "iPad Pro 11\" M4 (2024)",
+            "A2836, A2837",
+            "249.7 × 177.5 × 5.3",
+            "Panel trasero inferior",
+            "Magic Keyboard Pro 11\" M4"
+          ],
+          [
+            "iPad Pro 13\" M4 (2024)",
+            "A2925, A2926",
+            "281.6 × 215.5 × 5.1",
+            "Panel trasero inferior",
+            "Magic Keyboard Pro 13\" M4"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diferencia-conector-lateral-vs-trasero",
+      "heading": "Conector lateral frente a conector trasero: por qué el iPad 10 y A16 van aparte",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual ocurre al comparar el iPad básico de décima o undécima generación (chip A16) con el iPad Air de 11 pulgadas. Ambos muestran marcos simétricos, puerto USB-C y una pantalla casi idéntica, pero el iPad 10 (A2696) y el iPad A16 (A3354) ubican el Smart Connector en el canto largo lateral, pensado para apoyarse sobre el borde inferior en modo horizontal junto al Magic Keyboard Folio de dos piezas.",
+        "Por el contrario, toda la gama iPad Air desde la cuarta generación hasta los modelos M2 y M3 coloca los tres pines en la parte trasera inferior del aluminio. Si acercas un iPad 10 o un iPad A16 a un Magic Keyboard diseñado para Air o Pro, ni los imanes sostendrán la tableta ni habrá contacto eléctrico posible. En sentido inverso, tampoco puedes aprovechar un Smart Keyboard antiguo de iPad 9 (A2602), porque aunque también sea lateral, tiene distinto espaciado magnético y un chasis de 250.6 × 174.1 mm."
+      ],
+      "callout": {
+        "label": "Ojo con la compatibilidad",
+        "text": "El iPad mini (6.ª generación y A17 Pro) no incluye Smart Connector en ninguno de sus lados ni en la trasera; cualquier funda con teclado para este tamaño funciona obligatoriamente por Bluetooth."
+      }
+    },
+    {
+      "id": "salto-del-ipad-pro-m4-y-compatibilidad-con-air-m2-m3",
+      "heading": "Qué cambia en los iPad Pro M4 y qué comparten con los Air M2 y M3",
+      "level": 2,
+      "paragraphs": [
+        "Quienes actualizan desde un iPad Pro de 2018–2022 hacia un iPad Pro M4 suelen dar por hecho que podrán conservar su Magic Keyboard o su Logitech Combo Touch anterior. Sin embargo, el paso a la pantalla OLED permitió a Apple adelgazar el iPad Pro de 11 pulgadas hasta 5.3 mm y el de 13 pulgadas hasta apenas 5.1 mm, alterando ligeramente la altura y la distribución interna de los imanes traseros.",
+        "Mientras tanto, los iPad Air de 11 pulgadas (M2 y M3) conservan las cotas históricas de 247.6 × 178.5 × 6.1 mm. Eso permite una ventaja clara para el bolsillo: el Magic Keyboard clásico de 11 pulgadas funciona perfectamente tanto en el Air 4 y Air 5 como en el Air M2 y M3, igual que la versión de 12.9 pulgadas (3.ª a 6.ª gen) sirve en el iPad Air de 13 pulgadas, aunque conviene vigilar siempre la forma del recorte de cámara en fundas rígidas tipo Combo Touch."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-y-fundas-protectoras",
+      "heading": "Cómo evitar errores al combinar carcasas protectoras con el Smart Connector",
+      "level": 2,
+      "paragraphs": [
+        "Un detalle poco comentado es que las fundas de silicona o TPU convencionales bloquean el Smart Connector trasero a menos que el fabricante deje una ventana abierta o integre contactos pasantes. Si compras una carcasa trasera genérica sin recorte inferior ni pines de transferencia, tendrás que retirar la funda cada vez que quieras acoplar un teclado magnético.",
+        "Para evitar devoluciones innecesarias en Amazon o tiendas especializadas, aplica siempre tres comprobaciones rápidas antes de pagar: confirma el código A en la descripción, verifica si el anuncio nombra explícitamente tu chip (A16, M2, M3 o M4) y desconfía de cualquier funda que prometa servir a la vez para iPad 10 y iPad Air o iPad Pro."
+      ],
+      "bullets": [
+        "Busca modelos con pines pasantes si deseas llevar carcasa protectora y acoplar teclado sin desmontar nada.",
+        "En Logitech Combo Touch, no mezcles la referencia de iPad Air M2/M3 con la de iPad Pro M4 aunque ambos midan 11 pulgadas.",
+        "Recuerda que el iPad 10 (A2696) y el iPad 11 A16 (A3354) sí comparten exactamente los mismos accesorios laterales."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El iPad 10 y el iPad 11 (A16) usan exactamente el mismo Smart Connector?",
+      "answer": "Sí. Tanto el iPad de 10.ª generación (A2696, A2757, A2777) como el iPad de 11.ª generación con chip A16 (A3354, A3355, A3356) mantienen las mismas medidas de 248.6 × 179.5 × 7.0 mm y el Smart Connector en el canto lateral izquierdo, por lo que comparten el mismo Magic Keyboard Folio y las mismas versiones de Logitech Combo Touch."
+    },
+    {
+      "question": "¿Puedo usar un teclado Magic Keyboard de iPad Air en un iPad Pro M4?",
+      "answer": "No funciona correctamente. Aunque ambos modelos colocan los tres pines en la parte trasera inferior, el iPad Pro M4 cambió la disposición magnética y redujo el grosor a 5.3 mm (11\") y 5.1 mm (13\"). Necesitas obligatoriamente la generación de Magic Keyboard o Logitech Combo Touch diseñada específicamente para iPad Pro M4."
+    },
+    {
+      "question": "¿Existe algún adaptador para usar teclados con Smart Connector en otro iPad?",
+      "answer": "No existen adaptadores fiables ni oficiales para convertir el Smart Connector lateral en trasero o reubicar los pines entre generaciones. La alineación combina imanes de neodimio, distancia exacta al borde y protocolo cifrado de Apple; si tu tableta no tiene el teclado compatible disponible, la alternativa práctica es un teclado Bluetooth magnético."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-ipad-10-y-11-generacion-a16",
+    "mejores-fundas-ipad-air-11-m2-m3",
+    "mejores-fundas-ipad-pro-11-y-13-m4",
+    "logitech-combo-touch-ipad-analisis-opiniones"
+  ]
+}

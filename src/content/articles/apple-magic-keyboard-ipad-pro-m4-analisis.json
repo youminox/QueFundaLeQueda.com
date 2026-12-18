@@ -1,0 +1,264 @@
+{
+  "id": 45,
+  "slug": "apple-magic-keyboard-ipad-pro-m4-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "teclados-y-soportes",
+  "title": "Apple Magic Keyboard iPad Pro M4: Análisis Real",
+  "metaDescription": "Análisis completo de apple magic keyboard ipad pro m4: materiales, ajuste real, pros, contras y comparativa frente a Apple Magic Keyboard M4 y Logitech.",
+  "primaryKeyword": "apple magic keyboard ipad pro m4",
+  "secondaryKeywords": [
+    "apple magic keyboard ipad pro m4 amazon",
+    "apple magic keyboard ipad pro m4 opiniones",
+    "comparativa apple magic keyboard ipad pro m4",
+    "compatibilidad teclados y soportes"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "iPad Pro 11\" (M4) e iPad Pro 13\" (M4)",
+    "modelCodes": "A2836, A2837, A2925, A2926 (Teclados MWR23 / MWR53)",
+    "screenSize": "11\" / 13\"",
+    "dimensionsMm": "Para chasis de 249.7 × 177.5 × 5.3 mm (11\") y 281.6 × 215.5 × 5.1 mm (13\")",
+    "keyAlert": "Exclusivo para iPad Pro M4: no sirve en iPad Pro M1/M2 ni en iPad Air M2/M3 porque cambian el grosor y la matriz magnética."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-18",
+  "publishedAt": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "readTime": "12 min de lectura",
+  "wordCount": 2518,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Apple Magic Keyboard para iPad Pro M4 transforma la tableta en un equipo ultracompacto con reposamuñecas de aluminio, fila de 14 teclas de función y trackpad de vidrio háptico. Se conecta al instante por Smart Connector, incluye puerto USB-C en la bisagra y pesa en torno a 580 g en 11\" y 662 g en 13\", aunque deja los cantos expuestos y solo encaja en los modelos M4.",
+  "comparisonTable": {
+    "caption": "Apple Magic Keyboard para iPad Pro M4 frente a sus alternativas directas",
+    "headers": [
+      "Modelo",
+      "Compatibilidad",
+      "Material",
+      "Punto fuerte",
+      "Perfil ideal"
+    ],
+    "rows": [
+      [
+        "Apple Magic Keyboard M4",
+        "iPad Pro 11\" y 13\" M4 (A2836, A2925)",
+        "Aluminio mecanizado y poliuretano suave",
+        "Trackpad háptico de vidrio, fila de funciones y Smart Connector",
+        "Productividad móvil y escritura intensiva"
+      ],
+      [
+        "Logitech Combo Touch M4",
+        "iPad Pro 11\" y 13\" M4 (A2836, A2925)",
+        "Tejido técnico, TPU y base de aluminio",
+        "Teclado desmontable y protección total de cantos",
+        "Uso mixto con dibujo y lectura manual"
+      ],
+      [
+        "ESR Rebound Keyboard M4",
+        "iPad Pro 11\" y 13\" M4 (A2836, A2925)",
+        "Cuero vegano, PC e imanes traseros",
+        "Soporte flotante magnético con carcasa separable",
+        "Presupuesto medio con estilo voladizo"
+      ],
+      [
+        "Apple Magic Keyboard Folio",
+        "iPad 10ª Gen (A2696, A2757, A2777)",
+        "Poliuretano rígido y soporte trasero",
+        "Dos piezas separables con pie regulable",
+        "Usuarios de iPad base (no vale en Pro M4)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Apple Magic Keyboard M4",
+      "badge": "Producto Analizado · Mejor Tacto",
+      "bestFor": "Quienes buscan la experiencia más cercana a un MacBook en escritorio o sobre las rodillas",
+      "compatibility": "iPad Pro 11\" M4 (A2836, A2837) e iPad Pro 13\" M4 (A2925, A2926)",
+      "material": "Interior de aluminio mecanizado, bisagra metálica y exterior de poliuretano",
+      "weight": "~580 g (11\") / ~662 g (13\")",
+      "priceRange": "329–399 € / $299–$349",
+      "keySpecs": [
+        "Fila superior de 14 teclas de función con brillo, volumen y Escape",
+        "Trackpad de vidrio más amplio con respuesta háptica uniforme",
+        "Bisagra de aluminio con puerto USB-C para carga directa (pass-through)"
+      ],
+      "pros": [
+        "Estabilidad sobresaliente sobre el regazo y mesas estrechas de tren o avión",
+        "Teclado retroiluminado silencioso sin batería propia ni emparejamiento Bluetooth",
+        "Libera el USB-C principal del iPad para discos externos o monitores"
+      ],
+      "cons": [
+        "Precio muy elevado y sin protección en los cuatro bordes de aluminio",
+        "No admite dibujo cómodo con Apple Pencil Pro sin desmontar la tablet"
+      ],
+      "analysis": "El Apple Magic Keyboard para iPad Pro M4 corrige las carencias históricas de la generación anterior sin sacrificar la firmeza de su bisagra en voladizo. Al abrirlo, el reposamuñecas de aluminio aporta rigidez inmediata y evita esa sensación plástica al apoyar las palmas durante horas de redacción. La nueva fila de 14 teclas de función ahorra viajes al centro de control para ajustar brillo o música, mientras el trackpad de vidrio con motor háptico responde igual de bien en cualquier esquina, algo clave al seleccionar texto o editar hojas de cálculo. La conexión directa mediante Smart Connector elimina latencias y cargas independientes, y el USB-C integrado en la bisagra permite enchufar el cargador mientras dejas libre el puerto Thunderbolt del iPad. A cambio, los cantos quedan al aire y el acabado exterior de poliuretano exige cuidado frente a roces en mochilas sin compartimento acolchado.",
+      "queryES": "Apple Magic Keyboard iPad Pro M4 español",
+      "queryUS": "Apple Magic Keyboard iPad Pro M4"
+    },
+    {
+      "name": "Logitech Combo Touch M4",
+      "badge": "Mejor Protección y Versatilidad",
+      "bestFor": "Usuarios que alternan redacción larga con toma de notas o ilustración usando Apple Pencil Pro",
+      "compatibility": "Versiones dedicadas para iPad Pro 11\" M4 (A2836) e iPad Pro 13\" M4 (A2925)",
+      "material": "Tejido técnico suave al tacto, marco perimetral y respaldo reforzado",
+      "weight": "474 g (11\") / 660 g (13\")",
+      "priceRange": "229–269 € / $229–$259",
+      "keySpecs": [
+        "Teclado retroiluminado desmontable al instante con Smart Connector",
+        "Trackpad multitáctil amplio con clic mecánico en toda la superficie",
+        "Pie trasero articulado continuo para reclinar hasta ángulos bajos de dibujo"
+      ],
+      "pros": [
+        "Más ligero en la versión de 11 pulgadas y cubre las cuatro esquinas del chasis",
+        "Al quitar el teclado, el iPad conserva funda protectora y atril trasero",
+        "Cuesta notablemente menos que el accesorio oficial de Apple"
+      ],
+      "cons": [
+        "Necesita más fondo de mesa por la pata trasera desplegada",
+        "No incluye puerto USB-C adicional en la bisagra ni soporte firme en las rodillas"
+      ],
+      "analysis": "La Logitech Combo Touch para iPad Pro M4 es el rival más sólido si no quieres vivir atado a una posición fija de portátil. En lugar de suspender la tableta por imanes, envuelve los bordes finos de 5.1 o 5.3 mm en una carcasa ajustada con pie trasero abatible. Cuando necesitas redactar, encajas el teclado magnético mediante el Smart Connector y disfrutas de teclas bien espaciadas, fila de atajos de iPadOS y un trackpad enorme. En cuanto quieres leer un PDF en el sofá o dibujar con el Apple Pencil Pro, tiras del teclado y sigues teniendo una funda protectora con soporte regulable en ángulo bajo. Su punto débil aparece en escritorios diminutos o sobre las piernas, donde el conjunto ocupa más profundidad y flexa más que el voladizo de aluminio de Apple, además de no ser compatible con las pantallas de vidrio nanotexturizado según advierte la propia marca.",
+      "queryES": "Logitech Combo Touch iPad Pro M4 español",
+      "queryUS": "Logitech Combo Touch iPad Pro M4"
+    },
+    {
+      "name": "ESR Rebound Keyboard M4",
+      "badge": "Alternativa Económica Flotante",
+      "bestFor": "Presupuestos ajustados que quieren el formato flotante magnético sin pagar más de 300 euros",
+      "compatibility": "iPad Pro 11\" M4 (A2836, A2837) e iPad Pro 13\" M4 (A2925, A2926)",
+      "material": "Cuero vegano exterior, policarbonato rígido y bisagra metálica magnética",
+      "weight": "~830 g (11\") / ~1,082 g (13\")",
+      "priceRange": "115–149 € / $119–$139",
+      "keySpecs": [
+        "Carcasa trasera magnética desmontable que protege cantos al separar el teclado",
+        "Conexión por Bluetooth con batería recargable vía USB-C independiente",
+        "Cierre magnético superior que asegura el Apple Pencil Pro durante el transporte"
+      ],
+      "pros": [
+        "Cuesta menos de la mitad que el Apple Magic Keyboard M4",
+        "Añade una carcasa fina interna que sí protege los bordes del iPad",
+        "Permite girar o apoyar la tablet en modo lectura rápida"
+      ],
+      "cons": [
+        "Considerablemente más pesado y grueso (hasta ~25–30 mm cerrado en conjunto)",
+        "Requiere emparejamiento Bluetooth y recargar la batería del teclado"
+      ],
+      "analysis": "El ESR Rebound Keyboard M4 (también comercializado como Rebound 360) replica la estética flotante del Magic Keyboard a una fracción del precio, añadiendo un detalle muy práctico: una carcasa interior fina donde encaja el iPad Pro M4 antes de imantarse al brazo abatible. Gracias a eso, puedes despegar la tableta para leer en vertical sin dejar desprotegidos los cantos de aluminio. Su teclado retroiluminado ofrece buen recorrido y el trackpad cumple para tareas de oficina, aunque la precisión gestual y el tacto del clic quedan un escalón por debajo del vidrio háptico de Apple. El gran peaje es el peso y el grosor: supera los 830 g en 11 pulgadas y ronda el kilo en 13 pulgadas, acercando el conjunto al peso de un portátil tradicional de 14 pulgadas y obligándote a vigilar la batería interna del teclado.",
+      "queryES": "ESR Rebound Keyboard 360 iPad Pro M4",
+      "queryUS": "ESR Rebound Magnetic Keyboard Case iPad Pro M4"
+    },
+    {
+      "name": "Apple Magic Keyboard Folio",
+      "badge": "Ojo: Solo iPad Base",
+      "bestFor": "Usuarios del iPad de 10ª generación que buscan el diseño oficial separable en dos piezas",
+      "compatibility": "Exclusivo para iPad 10ª generación (A2696, A2757, A2777); NO compatible con iPad Pro M4",
+      "material": "Poliuretano exterior rígido con panel trasero magnético y pie articulado",
+      "weight": "~570–580 g",
+      "priceRange": "269–299 € / $249",
+      "keySpecs": [
+        "Diseño modular en dos piezas independientes (teclado + respaldo con pie)",
+        "Fila de 14 teclas de función y trackpad mecánico con Smart Connector",
+        "Acoplamiento lateral mediante los pines situados en el canto del iPad base"
+      ],
+      "pros": [
+        "Permite retirar el teclado manteniendo el soporte trasero de forma nativa",
+        "Mantiene la fila completa de teclas de función sin depender de Bluetooth"
+      ],
+      "cons": [
+        "Incompatibilidad física total con el iPad Pro M4 (cambia posición del Smart Connector)",
+        "Su acabado blanco tiende a ensuciarse rápido y tampoco cubre las esquinas"
+      ],
+      "analysis": "Incluimos el Apple Magic Keyboard Folio en esta comparativa por una razón práctica muy frecuente en Amazon: muchos compradores confunden el nombre «Magic Keyboard Folio» con el «Magic Keyboard» del iPad Pro M4. Aunque ambos comparten la estética blanca y la fila de 14 teclas de función, son accesorios totalmente distintos e incompatibles entre sí. El Magic Keyboard Folio utiliza el Smart Connector lateral del iPad de 10ª generación (códigos A2696, A2757 y A2777) y se divide en dos piezas con pata trasera abatible, un concepto cercano al de Logitech. Si intentas acoplarlo a un iPad Pro M4 (A2836 o A2925), ni los imanes ni los contactos coinciden porque el Pro lleva los tres pines en la parte trasera inferior. Si tienes un M4 y quieres desmontar el teclado, tu opción real es el Logitech Combo Touch M4.",
+      "queryES": "Apple Magic Keyboard Folio iPad 10 generacion",
+      "queryUS": "Apple Magic Keyboard Folio iPad 10th gen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-aluminio-y-ajuste-en-ipad-pro-m4",
+      "heading": "Diseño en aluminio, peso real y ajuste milimétrico en el iPad Pro M4",
+      "level": 2,
+      "paragraphs": [
+        "El cambio más evidente al sacar de la caja el apple magic keyboard ipad pro m4 está en el interior: Apple sustituyó la goma blanda de generaciones pasadas por un reposamuñecas de aluminio anodizado a juego con el chasis del iPad en Negro Espacial o Plata. Al tacto se siente frío, rígido y mucho más resistente al desgaste por sudor o roce de relojes.",
+        "También se nota la dieta respecto al modelo anterior: la versión de 11 pulgadas ronda los 580 gramos y la de 13 pulgadas baja hasta unos 662 gramos. Sumado a un iPad Pro M4 de apenas 5.3 mm o 5.1 mm de grosor, el conjunto cerrado resulta sorprendentemente fino, aunque sigue siendo un bloque compacto cuyo exterior de poliuretano conviene transportar en una funda sleeve acolchada."
+      ],
+      "bullets": [
+        "11\" M4 (teclado MWR23): ~580 g de peso del teclado, ~1.03 kg combinado con el iPad Pro.",
+        "13\" M4 (teclado MWR53): ~662 g de peso del teclado, ~1.24 kg combinado con el iPad Pro.",
+        "Apertura máxima de bisagra pensada para ángulos de escritorio y regazo, no para plegado plano de 180 grados."
+      ]
+    },
+    {
+      "id": "escritura-fila-funciones-y-trackpad-haptico",
+      "heading": "Experiencia de escritura, fila de 14 teclas y trackpad háptico",
+      "level": 2,
+      "paragraphs": [
+        "Escribir textos largos en el Magic Keyboard M4 ofrece una respuesta firme gracias al mecanismo de tijera de 1 mm de recorrido y retroiluminación automática. La gran mejora diaria es la incorporación de la fila superior de 14 teclas de función, que incluye Escape, brillo de pantalla, iluminación del teclado, controles multimedia, volumen y bloqueo rápido.",
+        "El trackpad crece en superficie y da el salto a un panel de vidrio con respuesta háptica por vibración, igualando la precisión de un portátil moderno. Al eliminar la bisagra mecánica de clic tradicional, puedes pulsar en la parte superior, en el centro o en las esquinas inferiores con exactamente la misma sensibilidad y sin ruidos secos."
+      ],
+      "callout": {
+        "label": "Teclado físico en Español (Ñ)",
+        "text": "Antes de cerrar la compra en Amazon, revisa que la ficha indique distribución Español (España) o Español (Latinoamérica) según prefieras la tecla Enter en L invertida y la Ñ serigrafiada de fábrica."
+      }
+    },
+    {
+      "id": "compatibilidad-exacta-codigos-y-apple-pencil-pro",
+      "heading": "Compatibilidad exacta por códigos A, puertos y Apple Pencil Pro",
+      "level": 2,
+      "paragraphs": [
+        "No existe retrocompatibilidad ni hacia atrás ni con la gama Air. El Magic Keyboard M4 solo funciona con el iPad Pro de 11 pulgadas M4 (códigos A2836 Wi-Fi y A2837 Cellular, chasis de 249.7 × 177.5 × 5.3 mm) y con el iPad Pro de 13 pulgadas M4 (códigos A2925 Wi-Fi y A2926 Cellular, chasis de 281.6 × 215.5 × 5.1 mm). Si tienes un iPad Pro M1 o M2, la matriz magnética no sujeta bien el equipo.",
+        "En el lateral derecho superior, el borde magnético del iPad queda completamente despejado cuando está acoplado al teclado, de modo que el Apple Pencil Pro se imanta y se carga sin estorbos. Además, el puerto USB-C izquierdo integrado en la bisagra de aluminio permite alimentar el iPad a buena velocidad mientras reservas el puerto USB-C/Thunderbolt de la tableta para tarjetas SD, monitores o almacenamiento externo."
+      ]
+    },
+    {
+      "id": "comparativa-real-frente-a-logitech-y-esr",
+      "heading": "Cómo queda frente al Logitech Combo Touch y el ESR Rebound",
+      "level": 2,
+      "paragraphs": [
+        "En uso puro de portátil —escribir en un tren, apoyar el equipo sobre las rodillas en el sofá o trabajar en cafeterías con mesas pequeñas—, el apple magic keyboard ipad pro m4 no tiene rival directo. Ocupa poco fondo, no depende de ninguna pata trasera y la rigidez de la bisagra evita cabeceos al teclear rápido.",
+        "Sin embargo, esa especialización deja dos renuncias claras frente a sus competidores de Amazon. El Logitech Combo Touch M4 protege las cuatro esquinas de aluminio en todo momento y te deja quitar el teclado para dibujar con el Apple Pencil Pro apoyado en un ángulo bajo; mientras que el ESR Rebound Keyboard M4 cuesta menos de la mitad y añade una carcasa interna, aunque pagando el peaje de cargar por Bluetooth y sumar bastante más peso en la mochila."
+      ]
+    },
+    {
+      "id": "para-quien-si-y-para-quien-no-vale-la-pena",
+      "heading": "Veredicto de compra: cuándo compensa pagar el precio oficial",
+      "level": 2,
+      "paragraphs": [
+        "Este teclado merece la inversión si el iPad Pro M4 es tu herramienta principal de redacción, gestión de correo, hojas de cálculo o programación ligera fuera de la oficina y valoras que ocupe y pese lo mínimo posible al escribir sobre las piernas. La durabilidad del interior de aluminio y la inmediatez del Smart Connector justifican su coste frente a teclados Bluetooth genéricos.",
+        "Por el contrario, conviene descartarlo si tomas apuntes a mano todos los días, ilustras con el Apple Pencil Pro o trabajas en entornos donde un golpe lateral es probable. Tener que retirar el iPad del soporte flotante para apoyarlo plano sobre la mesa deja el aluminio de 5.1 mm completamente desnudo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir sin equivocarte",
+    "paragraphs": [
+      "El primer filtro antes de pulsar en comprar es confirmar el código A de cuatro cifras grabado en la trasera del iPad o visible en Ajustes > General > Información. Solo los modelos A2836, A2837 (11 pulgadas) y A2925, A2926 (13 pulgadas) corresponden al iPad Pro M4. Comprar por error la versión anterior de 12.9 pulgadas o la del iPad Air de 11 y 13 pulgadas te obligará a tramitar una devolución inmediata porque cambian tanto el grosor como la posición de los imanes.",
+      "El segundo paso es decidir cómo prefieres equilibrar protección y portabilidad en tu rutina diaria. Si te mueves mucho entre reuniones, viajas en tren o tecleas sobre el regazo, el diseño en voladizo del Magic Keyboard M4 es el más cómodo, estable y rápido de abrir. En cambio, si pasas media jornada dibujando con el Apple Pencil Pro o te preocupa rayar los cantos de aluminio de 5.1 mm, un formato desmontable con carcasa perimetral completa como el Logitech Combo Touch M4 resulta más práctico.",
+      "Por último, presta atención al idioma físico del teclado y al color en las ofertas de Amazon. Es frecuente encontrar descuentos atractivos en variantes QWERTY inglés internacional o alemán QWERTZ que no incluyen la tecla Ñ física ni los símbolos españoles en su serigrafía original. Verifica siempre que la ficha indique distribución española antes de confirmar el pedido, y recuerda que el acabado negro disimula mejor el paso del tiempo que el blanco."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve el Apple Magic Keyboard del iPad Pro M4 en un iPad Pro M1/M2 o en un iPad Air?",
+      "answer": "No. Apple rediseñó la distribución de imanes y el punto de apoyo para el chasis ultrafino de 5.1 y 5.3 mm del iPad Pro M4. Ni los modelos Pro M1/M2 anteriores ni los iPad Air M2/M3 encajan correctamente ni mantienen el cierre magnético seguro."
+    },
+    {
+      "question": "¿El puerto USB-C de la bisagra sirve para conectar memorias USB o solo para cargar?",
+      "answer": "El puerto USB-C integrado en la bisagra metálica del Magic Keyboard M4 está pensado exclusivamente para alimentación eléctrica (carga pass-through hacia el iPad). Para transferir datos, conectar discos SSD o sacar vídeo a un monitor debes utilizar el puerto USB-C principal de la tableta."
+    },
+    {
+      "question": "¿Se puede usar un cristal templado o lámina mate con el Magic Keyboard M4?",
+      "answer": "Sí, admite protectores de pantalla finos de hasta unos 0.30–0.33 mm o láminas mate tipo papel sin impedir el cierre magnético ni rozar el aluminio del teclado. Si montas un cristal demasiado grueso (más de 0.45 mm), la tapa puede quedar ligeramente entreabierta en el borde."
+    }
+  ],
+  "relatedSlugs": [
+    "configurar-teclado-bluetooth-espanol-enie-ipad-android",
+    "peso-total-funda-teclado-vs-folio-y-teclado-aparte",
+    "elegir-talla-funda-sleeve-tablet-con-funda-puesta",
+    "mejores-fundas-con-teclado-ipad-calidad-precio"
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "id": 29,
+  "slug": "le-queda-funda-kobo-clara-2e-a-clara-bw-colour",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fundas-kobo-ereaders",
+  "title": "¿Sirve la Funda de Kobo Clara 2E en BW/Colour?",
+  "metaDescription": "Guía práctica sobre funda kobo clara 2e sirve clara colour. Respuesta directa con medidas exactas en milímetros, códigos de modelo y consejos para.",
+  "primaryKeyword": "funda kobo clara 2e sirve clara colour",
+  "secondaryKeywords": [
+    "funda kobo clara 2e sirve clara colour guia",
+    "funda kobo clara 2e sirve clara colour medidas",
+    "compatibilidad funda kobo clara 2e sirve clara colour",
+    "evitar errores fundas kobo ereaders"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "Kobo Clara 2E (2022) frente a Kobo Clara BW y Clara Colour (2024)",
+    "modelCodes": "N506 (Clara 2E) vs N365 (Clara BW) / N367 (Clara Colour)",
+    "screenSize": "6.0\"",
+    "dimensionsMm": "112.05 × 159.02 × 8.66 mm (N506) vs 112.0 × 160.0 × 9.2 mm (N365/N367)",
+    "keyAlert": "Compatibilidad parcial: Clara BW y Colour comparten molde exacto, pero son 0.54 mm más gruesos y 1 mm más altos que la Clara 2E; evita carcasas rígidas del 2E."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-18",
+  "publishedAt": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 1149,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Solo a medias: las fundas flexibles o tipo libro amplias del Kobo Clara 2E (N506) suelen encajar en los Kobo Clara BW (N365) y Clara Colour (N367), pero las carcasas rígidas a presión no sirven bien. Los modelos de 2024 miden 112.0 × 160.0 × 9.2 mm frente a los 112.05 × 159.02 × 8.66 mm del 2E, por lo que entran forzados o desalinean el botón trasero.",
+  "products": [
+    {
+      "name": "Kobo Clara SleepCover",
+      "badge": "Oficial BW y Colour",
+      "bestFor": "Quienes quieren ajuste oficial exacto para 9.2 mm de grosor y soporte de lectura",
+      "compatibility": "Kobo Clara Colour (N367) y Kobo Clara BW (N365)",
+      "material": "Cuero vegano reciclado y microfibra interior",
+      "weight": "100–115 g",
+      "priceRange": "29–35 € / $29–$35",
+      "keySpecs": [
+        "Molde nativo de 112 × 160 × 9.2 mm",
+        "Soporte plegable vertical y horizontal",
+        "Encendido y reposo magnético automático"
+      ],
+      "pros": [
+        "Cierre firme sin forzar las esquinas",
+        "Recorte exacto para el botón trasero"
+      ],
+      "cons": [
+        "Deja algo holgado a un Clara 2E (8.66 mm)",
+        "Precio superior al de marcas genéricas"
+      ],
+      "analysis": "Unifica el ajuste oficial para Clara BW (N365) y Clara Colour (N367), respetando los 9.2 mm de grosor del chasis reparable con soporte plegable estable.",
+      "queryES": "Kobo Clara SleepCover funda oficial Colour BW",
+      "queryUS": "Kobo Clara Colour BW SleepCover official case"
+    },
+    {
+      "name": "TUDIA SKN Clear",
+      "badge": "Trasera transparente N365/N367",
+      "bestFor": "Lectores que prefieren proteger solo el cuerpo y lucir pegatinas detrás",
+      "compatibility": "Kobo Clara Colour (N367) y Kobo Clara BW (N365) — versión 2024",
+      "material": "TPU transparente resistente al amarilleo",
+      "weight": "55–65 g",
+      "priceRange": "15–20 € / $15–$20",
+      "keySpecs": [
+        "Esquinas reforzadas contra impactos",
+        "Botón trasero integrado con relieve táctil",
+        "Bordes elevados alrededor de la pantalla de 6\""
+      ],
+      "pros": [
+        "Ligera y muy fácil de sujetar con una mano",
+        "Permite personalizar la parte posterior"
+      ],
+      "cons": [
+        "No cubre la pantalla frontal al transportarla",
+        "La versión antigua para Clara 2E no encaja bien en N365/N367"
+      ],
+      "analysis": "Su edición de 2024 adapta el marco de TPU a los 9.2 mm del Clara BW y Colour. Verifica en la ficha que indique N365/N367 y no el molde anterior del 2E.",
+      "queryES": "TUDIA SKN Clear funda Kobo Clara Colour BW",
+      "queryUS": "TUDIA SKN Clear case Kobo Clara Colour BW"
+    }
+  ],
+  "sections": [
+    {
+      "id": "medidas-exactas-clara-2e-bw-y-colour",
+      "heading": "Medidas exactas en milímetros: Clara 2E frente a Clara BW y Colour",
+      "level": 2,
+      "paragraphs": [
+        "Para comprobar si una funda kobo clara 2e sirve clara colour conviene revisar las cotas de los tres modelos de 6 pulgadas. A simple vista parecen iguales porque todos colocan el USB-C centrado abajo y el botón trasero arriba a la derecha.",
+        "Al rediseñar el chasis en 2024 para hacerlo reparable, Kobo ganó altura y espesor. El Kobo Clara 2E (N506) mide 112.05 × 159.02 × 8.66 mm, mientras que Clara BW (N365) y Clara Colour (N367) miden 112.0 × 160.0 × 9.2 mm."
+      ],
+      "table": {
+        "caption": "Comparativa física de la familia Kobo Clara de 6 pulgadas",
+        "headers": [
+          "Especificación",
+          "Kobo Clara HD (2018)",
+          "Kobo Clara 2E (2022)",
+          "Clara BW / Colour (2024)"
+        ],
+        "rows": [
+          [
+            "Código de modelo",
+            "N249",
+            "N506",
+            "N365 (BW) / N367 (Colour)"
+          ],
+          [
+            "Pantalla",
+            "6.0\" E Ink Carta",
+            "6.0\" E Ink Carta 1200",
+            "6.0\" Carta 1300 / Kaleido 3"
+          ],
+          [
+            "Ancho × Alto",
+            "110.0 × 159.6 mm",
+            "112.05 × 159.02 mm",
+            "112.0 × 160.0 mm"
+          ],
+          [
+            "Grosor",
+            "8.35 mm",
+            "8.66 mm",
+            "9.20 mm"
+          ],
+          [
+            "Peso aproximado",
+            "166 g",
+            "171 g",
+            "174 g"
+          ],
+          [
+            "Puerto y botón",
+            "Micro-USB y botón inferior",
+            "USB-C inferior y botón trasero",
+            "USB-C inferior y botón trasero"
+          ],
+          [
+            "Funda compartida con BW/Colour",
+            "No compatible",
+            "Parcial (solo blandas o con holgura)",
+            "100 % intercambiables entre sí"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diferencia-entre-carcasas-rigidas-y-flexibles",
+      "heading": "Carcasas rígidas frente a fundas blandas: dónde aparece el problema",
+      "level": 2,
+      "paragraphs": [
+        "Sobre compatibilidad funda kobo clara 2e sirve clara colour hay opiniones divididas porque todo depende del material. Ese medio milímetro extra de grosor (0.54 mm) y casi un milímetro de altura (0.98 mm) se notan enseguida en moldes rígidos.",
+        "Si metes un Clara BW o Colour en una SleepCover rígida de Clara 2E, entra muy forzado, las esquinas no cierran bien y el plástico puede fisurarse. Al revés, un Clara 2E en una carcasa rígida de 2024 baila."
+      ],
+      "bullets": [
+        "Carcasas rígidas snap-on de Clara 2E: no recomendadas para BW/Colour por exceso de presión en esquinas.",
+        "Fundas de TPU flexible o silicona: ceden lo justo para entrar, aunque tensan los bordes laterales.",
+        "Estuches tipo libro con cuna elástica o goma blanda: suelen tolerar las tres referencias (N506, N365 y N367)."
+      ]
+    },
+    {
+      "id": "boton-trasero-puerto-usbc-e-imanes",
+      "heading": "Botón trasero, puerto USB-C e imanes de encendido automático",
+      "level": 2,
+      "paragraphs": [
+        "En posición de botones y puertos, los tres modelos modernos coinciden: USB-C inferior centrado y botón trasero hundido arriba. Por eso algunas fundas genéricas con recortes amplios se venden como válidas para Clara 2E, BW y Colour.",
+        "El problema surge en carcasas con orificios ceñidos, como bumpers transparentes. La primera TUDIA SKN Clear del Clara 2E (8.66 mm) no casa con el chasis de 9.2 mm de 2024 y exige comprar la versión específica N365/N367."
+      ],
+      "callout": {
+        "label": "Qué pasa con el reposo magnético",
+        "text": "El sensor Hall de la pantalla mantiene la misma zona entre 2E, BW y Colour, pero si una tapa rígida de Clara 2E no cierra plana por el grosor extra de 0.54 mm, la función de reposo automático puede fallar."
+      }
+    },
+    {
+      "id": "clara-bw-y-clara-colour-son-gemelos",
+      "heading": "Kobo Clara BW y Clara Colour: el mismo cuerpo al milímetro",
+      "level": 2,
+      "paragraphs": [
+        "Entre Kobo Clara BW y Kobo Clara Colour la compatibilidad es total. Comparten exactamente 112.0 × 160.0 × 9.2 mm, 174 gramos de peso y la misma carcasa trasera negra texturizada.",
+        "Por eso Kobo vende la misma Kobo Clara SleepCover oficial para ambos, y cualquier protector rígido o mica de cristal templado de Clara Colour sirve sin cambios en Clara BW."
+      ]
+    },
+    {
+      "id": "consejos-para-comprar-funda-clara-sin-errores",
+      "heading": "Cómo verificar tu modelo y comprar la funda adecuada en Amazon",
+      "level": 2,
+      "paragraphs": [
+        "Para evitar errores en fundas kobo ereaders antes de pagar, revisa el código N en la parte baja trasera o en Configuración > Información del dispositivo. El Clara 2E (N506) lleva trasera azul reciclada; Clara BW (N365) y Colour (N367) llevan trasera negra.",
+        "Si estrenas funda para Clara BW o Colour, busca moldes etiquetados como «2024 / N365 / N367» —como la Kobo Clara SleepCover oficial o la TUDIA SKN Clear 2024— y reutiliza fundas del Clara 2E solo si son flexibles."
+      ],
+      "bullets": [
+        "Trasera azul + código N506 = Kobo Clara 2E (8.66 mm).",
+        "Trasera negra + código N365 o N367 = Kobo Clara BW o Colour (9.20 mm).",
+        "Puerto micro-USB + botón abajo (N249) = Kobo Clara HD, incompatible con todos los posteriores."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿La funda Kobo Clara SleepCover oficial del Clara 2E sirve en el Clara Colour?",
+      "answer": "No ajusta bien. Al tener una estructura rígida moldeada para los 8.66 mm de grosor y 159.02 mm de alto del Clara 2E, el Clara Colour (9.2 mm y 160 mm) entra forzado, puede dañar las esquinas e impedir que la tapa cierre plana."
+    },
+    {
+      "question": "¿Las fundas del Kobo Clara Colour valen para el Kobo Clara BW?",
+      "answer": "Sí, al 100 %. Tanto el Kobo Clara Colour (N367) como el Kobo Clara BW (N365) comparten exactamente las mismas medidas de 112.0 × 160.0 × 9.2 mm, botones, puerto USB-C y ubicación de imanes."
+    },
+    {
+      "question": "¿Sirve una funda del antiguo Kobo Clara HD para el Clara 2E, BW o Colour?",
+      "answer": "No. El Kobo Clara HD (N249) usa puerto micro-USB y botón de encendido en el borde inferior, además de medir 110.0 × 159.6 × 8.35 mm, por lo que tapa puertos y deja el botón inaccesible en modelos posteriores."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-kobo-clara-colour-y-bw",
+    "mejores-fundas-kobo-libra-colour",
+    "kobo-libra-colour-notebook-sleepcover-analisis",
+    "como-saber-que-modelo-de-kobo-tengo"
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "id": 176,
+  "slug": "atajos-teclado-imprescindibles-ipados-y-android",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "teclados-y-soportes",
+  "title": "Atajos de Teclado Clave para iPadOS y Android",
+  "metaDescription": "Guía práctica sobre atajos teclado ipad android. Respuesta directa con medidas exactas en milímetros, códigos de modelo y consejos para evitar errores.",
+  "primaryKeyword": "atajos teclado ipad android",
+  "secondaryKeywords": [
+    "atajos teclado ipad android guia",
+    "atajos teclado ipad android medidas",
+    "compatibilidad atajos teclado ipad android",
+    "evitar errores teclados y soportes"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "iPad Pro 11\"/13\" M4, iPad Air 11\" M2/M3, iPad 10/11 y Samsung Galaxy Tab S9/S9 FE/S10+",
+    "modelCodes": "A2836, A2925 / A2902, A3266 / A2696, A3354 / SM-X710, SM-X510, SM-X820",
+    "screenSize": "10.9\" / 11\" / 12.4\" / 13\"",
+    "dimensionsMm": "249,7 × 177,5 × 5,3 mm (Pro 11 M4) / 281,6 × 215,5 × 5,1 mm (Pro 13 M4) / 254,3 × 165,8 × 5,9 mm (Tab S9)",
+    "keyAlert": "En iPadOS la tecla principal es Comando (⌘) y Globo (🌐); en Android la edición usa Ctrl y el sistema responde a Meta (Win/Buscar)."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-08",
+  "publishedAt": "2027-03-08",
+  "updatedAt": "2027-03-08",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para dominar los atajos de teclado en iPad y Android, recuerda la regla de teclas modificadoras: iPadOS centraliza tanto sistema como texto en Comando (⌘) y Globo (🌐) para multitarea (⌘ + Espacio busca apps, ⌘ + Tab alterna ventanas y mantener ⌘ muestra los atajos de cada app). En Android, copiar y pegar usan Ctrl + C/V, mientras el sistema usa Meta (tecla Windows, ⌘ o Buscar): Meta + Enter va al inicio, Alt + Tab cambia de app y Meta + / abre la chuleta oficial.",
+  "products": [
+    {
+      "name": "Logitech Combo Touch para iPad (Smart Connector)",
+      "badge": "Mejor Fila de Funciones",
+      "bestFor": "Escribir con teclado español ISO desmontable, trackpad amplio y atajos físicos sin batería interna",
+      "compatibility": "Versiones dedicadas para iPad 10/11 (A2696/A3354), Air 11 M2/M3 (A2902/A3266) y Pro 11/13 M4 (A2836/A2925)",
+      "material": "Tejido exterior técnico, marco TPU protector, bisagra trasera plegable y teclas retroiluminadas",
+      "weight": "474–660 g según modelo de iPad",
+      "priceRange": "159–259 € / $159–$259",
+      "keySpecs": [
+        "Conexión directa por Smart Connector sin carga ni Bluetooth",
+        "Fila superior dedicada con brillo, dictado, captura y multimedia",
+        "Teclado magnético desmontable para leer o dibujar con soporte trasero"
+      ],
+      "pros": [
+        "Protege las cuatro esquinas de la tablet incluso al quitar el teclado",
+        "Disponible en distribución española con tecla Ñ física"
+      ],
+      "cons": [
+        "Añade grosor total de hasta 13,5 mm en modelos Pro M4",
+        "Requiere superficie firme para desplegar la peana trasera"
+      ],
+      "analysis": "El Logitech Combo Touch sobresale cuando priorizas atajos directos en fila superior física sin recordar combinaciones largas: captura de pantalla, brillo de retroiluminación o bloqueo están a un toque. Su carcasa envolvente lleva la funda del iPad Pro 11\" M4 a 254,1 × 189,4 × 13,5 mm, protegiendo cantos sin depender de Bluetooth.",
+      "queryES": "Logitech Combo Touch iPad teclado español",
+      "queryUS": "Logitech Combo Touch iPad keyboard case"
+    },
+    {
+      "name": "Apple Magic Keyboard para iPad Pro M4 / Air",
+      "badge": "Experiencia Portátil",
+      "bestFor": "Trabajar sobre el regazo con bisagra flotante estable, reposamuñecas de aluminio y trackpad háptico",
+      "compatibility": "Modelos específicos según generación: iPad Pro 11/13 M4 (A2836/A2925) o versión previa para Air 11 M2/M3 (A2902/A3266)",
+      "material": "Poliuretano exterior, bisagra flotante de aluminio y trackpad de vidrio con respuesta háptica (en M4)",
+      "weight": "~580 g (versión 11\" M4)",
+      "priceRange": "299–399 € / $299–$349",
+      "keySpecs": [
+        "Fila de 14 teclas de función en la generación iPad Pro M4",
+        "Puerto USB-C lateral para carga passthrough sin ocupar el de la tablet",
+        "Teclas con mecanismo de tijera de 1 mm de recorrido"
+      ],
+      "pros": [
+        "Equilibrio impecable para escribir sobre las piernas o en mesas pequeñas",
+        "Integración nativa instantánea con Globo (🌐) y Comando (⌘) en iPadOS"
+      ],
+      "cons": [
+        "Deja expuestos los bordes laterales si la tablet cae al suelo",
+        "Precio elevado y sin compatibilidad cruzada entre Pro M4 y Air"
+      ],
+      "analysis": "El Apple Magic Keyboard para iPad Pro M4 añade por fin la fila de 14 teclas de función y trackpad de vidrio háptico con un peso cercano a 580 g en 11 pulgadas. Su diseño en voladizo libera el puerto USB-C principal para monitores o SSD mientras usas el conector de la bisagra solo para cargar.",
+      "queryES": "Apple Magic Keyboard iPad teclado español",
+      "queryUS": "Apple Magic Keyboard iPad"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-entre-tecla-comando-ctrl-y-meta",
+      "heading": "Cómo cambian las teclas modificadoras entre iPadOS y Android",
+      "level": 2,
+      "paragraphs": [
+        "Quien alterna entre una tablet Apple y una Android suele tropezar al primer minuto por culpa de las teclas modificadoras. En iPadOS prácticamente toda la productividad gira alrededor de Comando (⌘) y la tecla Globo (🌐): copiar es ⌘ + C, buscar es ⌘ + Espacio y organizar ventanas en pantalla dividida depende de Globo junto con las flechas.",
+        "En Android el sistema divide responsabilidades entre dos modificadores. Para editar texto dentro de Word, Google Docs o el navegador sigues utilizando Ctrl + C, Ctrl + V o Ctrl + Z igual que en Windows; pero para moverte por el sistema operativo, abrir notificaciones o volver atrás necesitas la tecla Meta, que según tu teclado Bluetooth aparece serigrafiada como icono de Windows, Buscar o ⌘."
+      ],
+      "bullets": [
+        "Truco universal en iPadOS: mantén pulsada la tecla ⌘ dos segundos en cualquier aplicación para abrir la ventana flotante con sus atajos exactos.",
+        "Truco equivalente en Android: pulsa Meta + / (barra inclinada) para consultar los atajos activos del sistema y de la app abierta."
+      ]
+    },
+    {
+      "id": "tabla-comparativa-atajos-teclado-ipad-android",
+      "heading": "Tabla maestra de atajos esenciales en iPadOS y Android",
+      "level": 2,
+      "paragraphs": [
+        "Memorizar diez combinaciones concretas multiplica la velocidad de trabajo sin tener que levantar las manos hacia la pantalla táctil. En la tabla inferior reunimos las acciones diarias de navegación, captura, texto y multitarea lado a lado para ambos sistemas.",
+        "Ten presente que en tablets Samsung Galaxy Tab con One UI también puedes lanzar el modo escritorio Samsung DeX mediante Fn + DeX en fundas oficiales o rematar ventanas flotantes con Alt + F4 como en un ordenador clásico."
+      ],
+      "table": {
+        "caption": "Equivalencia directa de atajos de teclado clave en iPadOS frente a Android",
+        "headers": [
+          "Acción",
+          "Atajo en iPadOS",
+          "Atajo en Android / One UI",
+          "Nota práctica"
+        ],
+        "rows": [
+          [
+            "Ir a pantalla de inicio",
+            "⌘ + H",
+            "Meta + Enter (o Alt + Esc)",
+            "Cierra la vista actual sin borrar la sesión"
+          ],
+          [
+            "Cambiar entre apps abiertas",
+            "⌘ + Tab",
+            "Alt + Tab",
+            "Añade Shift para retroceder en el selector"
+          ],
+          [
+            "Buscar apps o archivos",
+            "⌘ + Espacio",
+            "Meta (solo) o Meta + Espacio",
+            "Abre Spotlight en iPadOS o buscador del launcher"
+          ],
+          [
+            "Copiar / Cortar / Pegar / Deshacer",
+            "⌘ + C / X / V / Z",
+            "Ctrl + C / X / V / Z",
+            "Usa Ctrl + Retroceso en Android para borrar palabra"
+          ],
+          [
+            "Captura de pantalla",
+            "⌘ + Shift + 3 (o + 4 editar)",
+            "Meta + Shift + S (o tecla dedicada)",
+            "Combo Touch incluye botón directo en fila superior"
+          ],
+          [
+            "Ver guía de atajos en pantalla",
+            "Mantener pulsada ⌘",
+            "Meta + /",
+            "Muestra combinaciones válidas en la app actual"
+          ],
+          [
+            "Panel de notificaciones / atrás",
+            "🌐 + N / ⌘ + [ (en navegador)",
+            "Meta + N / Meta + Retroceso",
+            "Escape también retrocede en muchos menús Android"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "multitarea-y-productividad-en-ipados-sin-tocar-la-pantalla",
+      "heading": "Atajos avanzados de multitarea y ventanas en iPadOS",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de copiar y pegar, iPadOS oculta atajos muy útiles en la tecla Globo (🌐) para colocar dos aplicaciones en Split View o trabajar con Organizador Visual sin arrastrar ventanas con el dedo. Si pulsas 🌐 + ← o 🌐 + →, la aplicación activa se acopla al lado izquierdo o derecho de la pantalla para elegir enseguida la segunda app.",
+        "También puedes traer el Dock en cualquier momento con ⌥ + ⌘ + D, bloquear el iPad al levantarte de la mesa con Control + ⌘ + Q o abrir la Biblioteca de Apps con ⌘ + Shift + A. Si trabajas mucho en Safari, ⌘ + T abre pestaña, ⌘ + W la cierra y ⌘ + L salta directo a la barra de direcciones."
+      ],
+      "callout": {
+        "label": "Personaliza Control y Bloq Mayús",
+        "text": "Si vienes de Windows y pulsas Control por costumbre al copiar, entra en Ajustes > General > Teclado > Teclado físico > Teclas modificadoras en iPadOS y reasigna teclas como Bloq Mayús a Escape."
+      }
+    },
+    {
+      "id": "atajos-ocultos-android-y-samsung-dex",
+      "heading": "Atajos rápidos en Android, One UI y modo Samsung DeX",
+      "level": 2,
+      "paragraphs": [
+        "Las versiones recientes de Android 14 y Android 15 mejoraron notablemente la respuesta con teclados externos para tablets de pantalla grande. Además de Alt + Tab para saltar entre aplicaciones recientes, puedes abrir accesos directos al instante desde cualquier lugar: Meta + B abre el navegador, Meta + E lanza el correo, Meta + C el calendario y Meta + I los ajustes del sistema.",
+        "En tablets Samsung como la Galaxy Tab S9 (SM-X710), Tab S9 FE (SM-X510) o Tab S10+ (SM-X820), cambiar al entorno DeX convierte la tablet en un escritorio con ventanas libres. Allí funcionan atajos clásicos de ordenador como Alt + F4 para cerrar la ventana activa, Meta + L para bloquear la pantalla o Meta + P para desplegar los ajustes rápidos."
+      ]
+    },
+    {
+      "id": "compatibilidad-medidas-en-mm-y-errores-de-distribucion-espanola",
+      "heading": "Compatibilidad por milímetros, pines magnéticos y teclado español con Ñ",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar una funda con teclado para aprovechar estos atajos, confirma las medidas exactas en milímetros y los contactos magnéticos de tu modelo. Un error habitual es asumir que toda tablet de 11 pulgadas comparte funda: el iPad Pro 11\" M4 (A2836) mide 249,7 × 177,5 × 5,3 mm con una nueva alineación de imanes incompatible con el iPad Air 11\" M2/M3 (A2902/A3266, 247,6 × 178,5 × 6,1 mm) y con el iPad 10/11 (A2696/A3354, 248,6 × 179,5 × 7,0 mm).",
+        "En Android pasa lo mismo con el grosor y el conector pogo: aunque Galaxy Tab S9 (SM-X710) y Tab S9 FE (SM-X510) miden 254,3 × 165,8 mm, cambian ligeramente de grosor (5,9 frente a 6,5 mm) y la Tab S10+ (SM-X820) sube a 285,4 × 185,4 × 5,6 mm. Revisa también que la distribución sea español ISO con tecla Ñ física; un teclado inglés ANSI reduce la tecla Enter y obliga a configurar el idioma por software si quieres escribir tildes cómodamente."
+      ],
+      "bullets": [
+        "Logitech Combo Touch Pro 11\" M4: 254,1 × 189,4 × 13,5 mm cerrados; Pro 13\" M4 (A2925): 286,0 × 227,5 × 13,5 mm.",
+        "Evita fundas Bluetooth genéricas sin ajuste dedicado si usas atajos de brillo o captura: muchas mapean mal la fila superior en iPadOS."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué no me funciona el atajo de tilde o la Ñ en un teclado Bluetooth nuevo?",
+      "answer": "Ocurre cuando el sistema operativo detecta el teclado físico con distribución inglés EE. UU. en lugar de Español ISO. En iPadOS ve a Ajustes > General > Teclado > Teclado físico y elige Español; en Android entra en Administración general o Idioma > Teclado físico y selecciona Español. Con el ajuste correcto, incluso un teclado sin Ñ grabada escribirá acentos y eñes en su posición."
+    },
+    {
+      "question": "¿Puedo usar un teclado diseñado para Windows en un iPad y usar sus atajos?",
+      "answer": "Sí. Un teclado Bluetooth estándar de Windows funciona perfectamente en iPadOS: la tecla Windows (Win) equivale automáticamente a Comando (⌘), Alt hace las veces de Opción (⌥) y la mayoría de atajos de copia, búsqueda o cambio de aplicación operan igual. Si prefieres intercambiar Ctrl por ⌘, puedes remapearlas desde Ajustes > Teclado físico > Teclas modificadoras."
+    },
+    {
+      "question": "¿La funda Logitech Combo Touch funciona sin Bluetooth igual que el Apple Magic Keyboard?",
+      "answer": "Sí. Ambas fundas para iPad se alimentan y transmiten pulsaciones y gestos del trackpad mediante los tres pines dorados del Smart Connector trasero, sin emparejamiento Bluetooth ni batería propia. Solo debes elegir la referencia exacta para tu código de modelo (por ejemplo A2836 en Pro 11 M4 o A2902/A3266 en Air 11 M2/M3) para que encajen pines y dimensiones."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-con-teclado-ipad-calidad-precio",
+    "mejores-fundas-acolchadas-sleeves-y-soportes-tablet",
+    "soportes-brazo-articulado-cama-kindle-tablet",
+    "fundas-con-teclado-espanol-letra-n-ipad-android"
+  ],
+  "wordCount": 1679,
+  "readTime": "8 min de lectura"
+}

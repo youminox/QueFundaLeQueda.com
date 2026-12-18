@@ -1,0 +1,210 @@
+{
+  "id": 234,
+  "slug": "quitar-cristal-templado-roto-sin-rayar-tablet",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "protectores-y-lapices",
+  "title": "Cómo Retirar un Cristal Templado Roto con Cuidado",
+  "metaDescription": "Guía práctica sobre como quitar cristal templado roto. Respuesta directa con medidas exactas en milímetros, códigos de modelo y consejos para evitar.",
+  "primaryKeyword": "como quitar cristal templado roto",
+  "secondaryKeywords": [
+    "como quitar cristal templado roto guia",
+    "como quitar cristal templado roto medidas",
+    "compatibilidad como quitar cristal templado roto",
+    "evitar errores protectores y lapices"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "iPad Pro 11\" M4, iPad Air 11\" M2, iPad 10ª gen y Galaxy Tab S9",
+    "modelCodes": "A2836, A2837, A2902, A2696, SM-X710",
+    "screenSize": "10.9\" / 11\" / 13\"",
+    "dimensionsMm": "Cristal templado 0.20–0.33 mm; tarjeta/púa plástica de 0.4–0.8 mm; cinta de 48–50 mm",
+    "keyAlert": "Nunca uses cuchillas metálicas ni levantes el cristal a 90° sin cinta previa: las esquirlas sueltas rayan la capa oleofóbica de la pantalla original."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-13",
+  "publishedAt": "2027-04-13",
+  "updatedAt": "2027-04-13",
+  "readTime": "8 min de lectura",
+  "wordCount": 1481,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para quitar un cristal templado roto de tu tablet sin rayar el panel, apágala, retira la funda y cubre toda la lámina fracturada con tiras de cinta de embalar de 48–50 mm para compactar las esquirlas. Luego desliza una tarjeta o púa plástica de 0.4–0.8 mm bajo la esquina más sana (máximo 3–5 mm) y despega despacio en un ángulo menor de 25°, nunca con hojas metálicas.",
+  "products": [
+    {
+      "name": "Spigen Glas.tR EZ Fit",
+      "badge": "Reemplazo con Bandeja Precisa",
+      "bestFor": "Reponer un cristal roto en iPad sin burbujas ni descuadres junto a la funda",
+      "compatibility": "Versiones específicas para iPad Pro 11\" M4 (A2836), iPad Air 11\" (A2902) e iPad 10 (A2696)",
+      "material": "Vidrio templado de dureza 9H y ~0.20 mm de espesor",
+      "weight": "~38 g (lámina instalada)",
+      "priceRange": "18–26 € / $18–$25",
+      "keySpecs": [
+        "Espesor reducido de ~0.20 mm con buena respuesta táctil y Apple Pencil",
+        "Marco autoalineador EZ Fit específico por generación de iPad",
+        "Recorte ajustado al área plana para convivir con fundas envolventes"
+      ],
+      "pros": [
+        "Instalación guiada en menos de un minuto tras limpiar la pantalla",
+        "Bordes compatibles con carcasas de bordes elevados"
+      ],
+      "cons": [
+        "Cada código de iPad exige su referencia exacta; no es intercambiable",
+        "No incluye cobertura para tabletas Android económicas"
+      ],
+      "analysis": "Tras retirar una mica dañada, el mayor riesgo es volver a dejar motas o pegar el nuevo cristal torcido rozando el labio de la funda. La bandeja EZ Fit de Spigen centra su vidrio de 0.20 mm con margen perimetral exacto, reduciendo levantamientos en esquinas.",
+      "queryES": "Spigen Glas tR EZ Fit iPad protector cristal templado",
+      "queryUS": "Spigen Glas tR EZ Fit iPad screen protector"
+    },
+    {
+      "name": "ESR Armorite",
+      "badge": "Máxima Resistencia a Impactos",
+      "bestFor": "Quienes ya rompieron un cristal fino y buscan mayor absorción en iPad Pro o Air",
+      "compatibility": "Modelos dedicados para iPad Pro 11\"/13\" M4 (A2836) e iPad Air 11\"/13\" M2",
+      "material": "Vidrio templado reforzado 9H de 0.33 mm con adhesivo anti-burbujas",
+      "weight": "~52 g (lámina instalada en 11\")",
+      "priceRange": "20–30 € / $20–$28",
+      "keySpecs": [
+        "Grosor de 0.33 mm probado frente a cargas de hasta 50 kg (110 lbs)",
+        "Bandeja UltraFit con tira automática de retirada de polvo",
+        "Compatible con fundas con teclado tipo Magic Keyboard"
+      ],
+      "pros": [
+        "Soporta mejor golpes secos en mochila que láminas genéricas muy delgadas",
+        "Sistema UltraFit minimiza el polvo atrapado tras el cambio"
+      ],
+      "cons": [
+        "La línea Armorite de alta presión se centra sobre todo en iPad",
+        "Ligeramente más grueso (0.33 mm) que opciones ultrafinas de 0.20 mm"
+      ],
+      "analysis": "Si tu protector anterior estalló por presión dentro del bolso, subir a los 0.33 mm reforzados del ESR Armorite aporta un margen extra real frente a impactos puntuales. Su bandeja UltraFit arrastra micropartículas justo antes de sellar el adhesivo sobre el cristal limpio.",
+      "queryES": "ESR Armorite iPad cristal templado UltraFit",
+      "queryUS": "ESR Armorite iPad tempered glass UltraFit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-raya-la-pantalla-al-retirar-un-cristal-roto",
+      "heading": "Por qué se raya una tablet al quitar un protector de cristal templado roto",
+      "level": 2,
+      "paragraphs": [
+        "El vidrio original de un iPad Pro 11 M4 (A2836) o una Samsung Galaxy Tab S9 (SM-X710) es muy resistente, pero su capa oleofóbica superficial puede marcarse en segundos si se combina fricción con partículas duras. Cuando un protector templado de 0.20 a 0.33 mm se fractura en telaraña, el peligro no proviene del adhesivo de silicona que lo fija, sino de los fragmentos de vidrio de 1 a 3 mm que se sueltan al doblar la lámina.",
+        "El otro error clásico consiste en meter la punta de un cúter, un destornillador o una navaja entre el borde biselado del protector y el chasis de aluminio. El acero tiene mayor dureza que el recubrimiento de la pantalla y cualquier resbalón deja una muesca permanente junto al marco negro."
+      ],
+      "callout": {
+        "label": "Precaución con pantallas mate de fábrica",
+        "text": "Si tu tablet tiene acabado vidrio nanotexturizado o mate grabado (como ciertos iPad Pro o Huawei PaperMatte), evita por completo el alcohol excesivo y cualquier raspado: usa solo herramienta plástica limpia y paño de microfibra."
+      }
+    },
+    {
+      "id": "preparacion-y-herramientas-exactas-en-milimetros",
+      "heading": "Preparación previa y herramientas seguras con sus medidas en milímetros",
+      "level": 2,
+      "paragraphs": [
+        "Antes de tocar el cristal dañado, apaga por completo la tablet para ver mejor las grietas a contraluz y evitar pulsaciones accidentales. Quita la funda o carcasa protectora —en especial las fundas rugerizadas con marco frontal— para dejar totalmente despejado el perímetro de la pantalla y evitar hacer palanca sobre bordes de plástico.",
+        "Trabaja sobre una mesa despejada, ponte gafas protectoras si el vidrio está muy pulverizado y ten a mano cinta adhesiva ancha de embalar (48–50 mm de ancho), una púa de guitarra o tarjeta plástica fina de 0.4 a 0.8 mm de espesor, un tramo de hilo dental encerado si la lámina resiste, y un paño de microfibra limpio."
+      ],
+      "bullets": [
+        "Cinta de embalar transparente (48–50 mm): cubre la superficie en 3 o 4 tiras solapadas de extremo a extremo.",
+        "Púa o tarjeta de PVC (0.4–0.8 mm): desliza bajo la esquina sin mellar el vidrio de fábrica.",
+        "Calor suave opcional: secador de pelo a 15–20 cm durante 20–30 segundos (sin superar ~45 °C)."
+      ]
+    },
+    {
+      "id": "comparativa-herramientas-retirar-cristal-templado",
+      "heading": "Herramientas válidas frente a métodos que dañan el panel original",
+      "level": 2,
+      "paragraphs": [
+        "No todas las herramientas caseras reaccionan igual al entrar en contacto con el adhesivo del cristal templado. Aunque un objeto fino parece facilitar el primer milímetro de palanca, la rigidez del material determina si resbala sobre la pantalla o la araña.",
+        "En la tabla inferior comparamos las opciones más usadas para levantar una mica o lámina templada rota, junto con su grosor de referencia, el nivel de riesgo sobre la capa oleofóbica y cuándo conviene emplearlas."
+      ],
+      "table": {
+        "caption": "Seguridad de herramientas para despegar un cristal templado roto en tablet",
+        "headers": [
+          "Herramienta",
+          "Espesor típico",
+          "Riesgo de rayado",
+          "Uso recomendado",
+          "Veredicto"
+        ],
+        "rows": [
+          [
+            "Cinta de 50 mm + púa plástica",
+            "0.4–0.8 mm (púa)",
+            "Muy bajo",
+            "Iniciar esquina sana y consolidar grietas",
+            "Método principal recomendado"
+          ],
+          [
+            "Tarjeta bancaria vieja (PVC)",
+            "0.76 mm",
+            "Bajo (si está limpia)",
+            "Avanzar despacio por la línea de adhesivo",
+            "Válida tras comprobar borde sin rebabas"
+          ],
+          [
+            "Hilo dental sin sabor",
+            "~0.15–0.20 mm",
+            "Muy bajo",
+            "Cortar pegamento muy adherido por debajo",
+            "Excelente apoyo en pantallas grandes"
+          ],
+          [
+            "Uña sin guantes",
+            "~0.5–0.7 mm",
+            "Nulo en cristal; alto en piel",
+            "Solo láminas con grieta única lejos del borde",
+            "Peligrosa si el borde está astillado"
+          ],
+          [
+            "Cúter, bisturí o espátula metálica",
+            "0.3–0.5 mm (acero)",
+            "Crítico",
+            "Ninguno sobre pantallas con capa oleofóbica",
+            "Prohibida: raya el vidrio y el bisel"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-despegar-cristal-templado-sin-fragmentos",
+      "heading": "Paso a paso para despegar la lámina rota en un ángulo seguro",
+      "level": 2,
+      "paragraphs": [
+        "Pega las tiras de cinta ancha de 48–50 mm cubriendo toda la zona rota con un solapamiento de 5 a 10 mm entre bandas, presionando suavemente con los dedos (sin apretar fuerte sobre zonas hundidas) para que todos los trozos queden adheridos a una sola hoja flexible. Elige para empezar la esquina que presente menos fracturas y esté alejada de la cámara frontal o los sensores de reconocimiento facial.",
+        "Introduce la púa o tarjeta plástica apenas 3 a 5 mm bajo esa esquina hasta notar que cede el borde del adhesivo. En lugar de tirar hacia arriba a 90° —lo que partiría la lámina en más trozos—, desliza la tarjeta en paralelo a la pantalla o mantén la elevación por debajo de 20°–25° mientras avanzas despacio por el contorno. Si una zona central se resiste, pasa hilo dental por debajo realizando un movimiento de sierra suave mientras sostienes la cinta tensa."
+      ]
+    },
+    {
+      "id": "limpieza-final-y-colocacion-nuevo-protector-sin-errores",
+      "heading": "Limpieza posterior y cómo evitar fallos al poner el nuevo protector",
+      "level": 2,
+      "paragraphs": [
+        "Una vez retirada la lámina envuelta en cinta, no frotes de inmediato con un paño presionando fuerte: primero sacude con cuidado o pasa un adhesivo atrapapolvo para levantar cualquier microastilla invisible de menos de 1 mm que haya quedado sobre el panel. Si pasas un trapo directamente, arrastrarías ese granito de vidrio duro contra la pantalla desnuda.",
+        "Cuando compruebes con una linterna inclinada que no queda polvo de vidrio ni restos de pegamento, limpia con una toallita ligeramente humedecida en alcohol isopropílico al 70 % —sin empapar las rejillas de altavoces ni micrófonos— y seca con microfibra. Antes de comprar el reemplazo, verifica el código de modelo exacto de tu tablet (por ejemplo A2836 en iPad Pro 11 M4, A2902 en iPad Air 11, A2696 en iPad 10 o SM-X710 en Galaxy Tab S9) para que la bandeja tipo Spigen Glas.tR EZ Fit o ESR UltraFit ajuste al milímetro."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve aplicar calor con secador para despegar un cristal templado muy pegado?",
+      "answer": "Sí, pero con moderación. Pasar aire tibio a 15–20 cm durante 20 a 30 segundos ablanda la capa de adhesivo de silicona sin pasar de unos 45 °C. Evita pistolas de calor industriales o acercar la boquilla al marco, ya que podrías dañar los sellos internos del panel o la batería."
+    },
+    {
+      "question": "¿Puedo quitar un protector templado roto usando las uñas sin cinta encima?",
+      "answer": "No es buena idea si la lámina tiene múltiples grietas. Sin cinta adhesiva previa de 48–50 mm que sujete los trozos, las esquirlas de vidrio pueden clavarse en la yema del dedo o caer sobre la pantalla y rayarla al pasar la mano."
+    },
+    {
+      "question": "¿Cambia el método de retirada entre un iPad Pro (A2836) y una Samsung Galaxy Tab S9 (SM-X710)?",
+      "answer": "El procedimiento con cinta, púa plástica de 0.4–0.8 mm y ángulo bajo menor de 25° es idéntico en ambos modelos. La única diferencia práctica está en respetar siempre los recortes de cámara frontal y sensores y elegir después un cristal con el código exacto (A2836 frente a SM-X710) al instalar el nuevo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-protectores-pantalla-textura-papel-ipad-tablets",
+    "mejores-lapices-digitales-ipad-y-tablets-amazon",
+    "metapen-y-staedtler-noris-digital-guia",
+    "paperlike-y-bellemond-guia-dibujo-digital"
+  ]
+}

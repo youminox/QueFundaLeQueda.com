@@ -1,0 +1,205 @@
+{
+  "id": 237,
+  "slug": "evitar-rayar-pantalla-con-tapa-teclado-mochila",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fundas-xiaomi-pad",
+  "title": "Cómo Evitar que las Teclas Marquen la Pantalla",
+  "metaDescription": "Guía práctica sobre teclado raya pantalla tablet. Respuesta directa con medidas exactas en milímetros, códigos de modelo y consejos para evitar errores.",
+  "primaryKeyword": "teclado raya pantalla tablet",
+  "secondaryKeywords": [
+    "teclado raya pantalla tablet guia",
+    "teclado raya pantalla tablet medidas",
+    "compatibilidad teclado raya pantalla tablet",
+    "evitar errores fundas xiaomi pad"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "Xiaomi Pad 7 / 7 Pro, Xiaomi Pad 6, Xiaomi Pad 6S Pro y Redmi Pad Pro",
+    "modelCodes": "2410CRP4CG (Pad 7) · 24091RPADG (Pad 7 Pro) · 23043RP34G (Pad 6) · 24018RPACG (Pad 6S Pro) · 2405CRPFDG (Redmi Pad Pro)",
+    "screenSize": "11.0\" / 11.2\" / 12.1\" / 12.4\"",
+    "dimensionsMm": "251.2×173.4×6.18 mm (Pad 7) · 253.4×187.9×16.3 mm (con Focus Keyboard) · 280.0×181.9×7.52 mm (Redmi Pad Pro)",
+    "keyAlert": "Una funda teclado deja entre 0.5 y 1.5 mm de holgura al cerrar; dentro de la mochila, un paño de 0.4 mm y una sleeve acolchada evitan marcas permanentes."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-15",
+  "publishedAt": "2027-04-15",
+  "updatedAt": "2027-04-15",
+  "readTime": "6 min de lectura",
+  "wordCount": 1214,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando un teclado raya la pantalla de una tablet ocurre porque la tapa flexa dentro de la mochila y presiona los bordes de las teclas —con polvo y grasa— contra el cristal. Para evitarlo en modelos como la Xiaomi Pad 7 o Pad 6S Pro, intercala un paño de microfibra de 0.4 mm antes de cerrar y transporta el equipo en una funda acolchada sleeve independiente.",
+  "products": [
+    {
+      "name": "UPPERCASE GhostBlanket Paño Microfibra Delgado 0.4 mm",
+      "badge": "Barrera ultrafina antiteclas",
+      "bestFor": "Usuarios de Xiaomi Pad o Redmi Pad con funda teclado que viajan a diario con mochila",
+      "compatibility": "Universal para tablets de 11\" a 13\" (Xiaomi Pad 6, Pad 7 / 7 Pro, Pad 6S Pro y Redmi Pad Pro)",
+      "material": "Microfibra de alta densidad de 0.4 mm con corte láser",
+      "weight": "14 g",
+      "priceRange": "12–16 € / $13–$18",
+      "keySpecs": [
+        "Grosor de 0.4 mm que no fuerza bisagras magnéticas",
+        "Bloquea transferencia de sebo y polvo desde las teclas",
+        "Sirve para limpiar huellas sin líquidos"
+      ],
+      "pros": [
+        "Encaja dentro del cierre de 16.3 mm del Focus Keyboard",
+        "Lavable y reutilizable sin deshilacharse",
+        "No añade rigidez frente al cristal"
+      ],
+      "cons": [
+        "Hay que colocarlo manualmente al cerrar",
+        "No protege de golpes laterales"
+      ],
+      "analysis": "Con solo 0.4 mm de grosor, este paño crea una capa blanda entre las teclas de 1.3 mm de recorrido y el recubrimiento oleofóbico, evitando cuadrículas o microarañazos.",
+      "queryES": "UPPERCASE GhostBlanket pano microfibra delgado teclado",
+      "queryUS": "UPPERCASE GhostBlanket microfiber keyboard cloth 13"
+    },
+    {
+      "name": "Tomtoc 360° Protective Sleeve 11\" / 13\"",
+      "badge": "Protección rígida para mochila",
+      "bestFor": "Quienes guardan la tablet con teclado junto a libros, cargadores o botellas",
+      "compatibility": "Talla 11\" (256.5 × 193 × 16 mm) para Pad 6/7; talla 12.9\"–13\" para Pad 6S Pro y Redmi Pad Pro",
+      "material": "Poliéster hidrófugo, espuma densa y refuerzos CornerArmor",
+      "weight": "225–290 g",
+      "priceRange": "24–34 € / $25–$36",
+      "keySpecs": [
+        "Interior aterciopelado sin costuras abrasivas",
+        "Esquinas CornerArmor contra presión vertical",
+        "Bolsillo frontal para cargador y stylus"
+      ],
+      "pros": [
+        "Reparte la presión de libros para que la tapa no flexe",
+        "Exterior resistente a salpicaduras",
+        "Cremallera con solapa antiarañazos"
+      ],
+      "cons": [
+        "La de 11\" va justa con el Focus Pen acoplado",
+        "Añade volumen frente a la funda sola"
+      ],
+      "analysis": "La Tomtoc Sleeve absorbe cargas laterales en mochilas llenas e impide que la tapa teclado se combe contra la pantalla; con lápiz puesto en Pad 7, conviene la talla de 13 pulgadas.",
+      "queryES": "Tomtoc 360 Protective Sleeve tablet 11 13 pulgadas",
+      "queryUS": "Tomtoc 360 Protective Tablet Sleeve 11 13 inch"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-teclado-raya-la-pantalla-de-la-tablet",
+      "heading": "Por qué las teclas acaban marcando o rayando el cristal en la mochila",
+      "level": 2,
+      "paragraphs": [
+        "El problema de que el teclado raya la pantalla de una tablet rara vez proviene del plástico liso de las teclas por sí solo. El deterioro aparece cuando se combinan tres factores: una holgura de cierre mínima, presión externa dentro de la mochila y polvo mineral atrapado entre ambas caras.",
+        "Al guardar la tablet apretada contra libros o un cargador, la tapa cede uno o dos milímetros en el centro. Ese roce continuo hace que los bordes de las teclas —con grasa de los dedos y micropartículas— desgasten el recubrimiento oleofóbico hasta dejar una cuadrícula permanente."
+      ],
+      "bullets": [
+        "Marcas de grasa: rectángulos traslúcidos que salen al limpiar en seco.",
+        "Desgaste oleofóbico: zonas mates en forma de teclas que retienen huellas.",
+        "Microarañazos reales: surcos producidos por granos de sílice o arena."
+      ]
+    },
+    {
+      "id": "medidas-reales-y-holgura-en-xiaomi-pad",
+      "heading": "Medidas en milímetros y holgura real de los teclados Xiaomi y Redmi",
+      "level": 2,
+      "paragraphs": [
+        "En esta guía sobre teclado raya pantalla tablet, las medidas explican por qué ciertos conjuntos sufren más. La Xiaomi Pad 7 (2410CRP4CG) y 7 Pro (24091RPADG) miden 251.22 × 173.42 × 6.18 mm; con el Xiaomi Pad 7 Focus Keyboard cerrado, el bloque alcanza 253.41 × 187.87 × 16.3 mm.",
+        "Sus teclas de 15 × 15 mm tienen 1.3 mm de recorrido, igual que los teclados de Xiaomi Pad 6S Pro (24018RPACG) y Redmi Pad Pro (2405CRPFDG). En todos estos modelos, la distancia libre entre teclas y cristal apenas ronda entre 0.5 y 1.5 mm."
+      ],
+      "table": {
+        "caption": "Medidas exactas, riesgo en mochila y talla de sleeve en Xiaomi y Redmi Pad",
+        "headers": [
+          "Tablet y código",
+          "Medidas chasis (mm)",
+          "Teclado cerrado",
+          "Riesgo en mochila",
+          "Sleeve Tomtoc ideal"
+        ],
+        "rows": [
+          [
+            "Xiaomi Pad 6 (23043RP34G)",
+            "253.95 × 165.18 × 6.51",
+            "Teclado pogo (~14–15 mm)",
+            "Alto con cristal de 0.4 mm",
+            "11\" (256.5 × 193 × 16 mm)"
+          ],
+          [
+            "Xiaomi Pad 7 / 7 Pro (2410CRP4CG / 24091RPADG)",
+            "251.22 × 173.42 × 6.18",
+            "Focus Keyboard (16.3 mm)",
+            "Medio-alto en el centro",
+            "11\" sola / 13\" con lápiz"
+          ],
+          [
+            "Xiaomi Pad 6S Pro (24018RPACG)",
+            "278.70 × 191.58 × 6.26",
+            "Touchpad Keyboard (~15.5 mm)",
+            "Muy alto por gran superficie",
+            "12.9\" / 13\" (319 × 260 × 19.8 mm)"
+          ],
+          [
+            "Redmi Pad Pro (2405CRPFDG)",
+            "280.00 × 181.85 × 7.52",
+            "Keyboard Bluetooth (~17 mm)",
+            "Alto por grosor total",
+            "12.9\" / 13\" (319 × 260 × 19.8 mm)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "errores-con-protectores-de-pantalla-y-teclados",
+      "heading": "El error del cristal templado grueso y otros fallos en fundas Xiaomi Pad",
+      "level": 2,
+      "paragraphs": [
+        "Para evitar errores en fundas Xiaomi Pad muchos usuarios colocan un cristal templado de 0.4 o 0.5 mm pensando que blindan el panel. Sin embargo, ese medio milímetro extra reduce la cámara de aire y puede impedir que los imanes del Focus Keyboard cierren planos.",
+        "Cuando la tapa no asienta bien, el borde presiona la barra espaciadora contra la mica. Si usas protector de pantalla junto a una funda teclado, elige vidrio fino de 0.25–0.30 mm o una lámina PET mate de unos 0.15 mm."
+      ],
+      "callout": {
+        "label": "Ojo con el lápiz magnético",
+        "text": "Llevar el Xiaomi Focus Pen imantado al canto dentro de una mochila apretada actúa como cuña: abre un hueco lateral por donde entra polvo y torsiona la tapa sobre el panel."
+      }
+    },
+    {
+      "id": "soluciones-practicas-pano-microfibra-y-sleeve",
+      "heading": "Protocolo eficaz: paño de microfibra ultrafino más sleeve acolchada",
+      "level": 2,
+      "paragraphs": [
+        "La medida más rentable para que las teclas no marquen la pantalla consiste en colocar un paño de microfibra de 0.4 mm (como el UPPERCASE GhostBlanket) sobre teclado y touchpad antes de plegar la funda. Su tejido blando absorbe la grasa y reparte la presión puntual.",
+        "Además, guarda la tablet cerrada en una Tomtoc 360° Protective Sleeve. La Xiaomi Pad 6 encaja en la talla de 11 pulgadas; para la Pad 7 con Focus Keyboard de 16.3 mm y lápiz acoplado —o para Pad 6S Pro y Redmi Pad Pro—, elige directamente la de 12.9 o 13 pulgadas."
+      ]
+    },
+    {
+      "id": "como-limpiar-marcas-existentes-sin-empeorarlas",
+      "heading": "Qué hacer si ya notas marcas de teclas en la pantalla",
+      "level": 2,
+      "paragraphs": [
+        "Apaga la pantalla, pasa una microfibra seca y mira a contraluz. Si las líneas desaparecen al frotar suavemente, solo era grasa transferida desde las teclas y basta limpiarlas cada semana e incorporar el paño separador.",
+        "Si la marca vuelve enseguida o notas relieve con la uña, el tratamiento oleofóbico ya se desgastó. Instalar entonces un cristal templado de 0.30 mm con adhesivo completo disimula los microsurcos y evita que el roce siga avanzando."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El teclado oficial de la Xiaomi Pad 7 puede rayar la pantalla sin protector?",
+      "answer": "Sobre una mesa no la raya, pero en una mochila llena con la Xiaomi Pad 7 (251.22 × 173.42 mm) y el Focus Keyboard, el polvo presionado entre teclas y cristal provoca microarañazos. Un paño de 0.4 mm elimina ese riesgo."
+    },
+    {
+      "question": "¿Qué grosor máximo de cristal templado admite una funda con teclado?",
+      "answer": "Conviene no superar los 0.30 mm en cristal templado o usar una lámina PET de 0.15 mm. Los vidrios de 0.5 mm reducen la holgura de cierre y restan fuerza al imán de la tapa."
+    },
+    {
+      "question": "¿Cabe la Xiaomi Pad 7 con Focus Keyboard en una sleeve de 11 pulgadas?",
+      "answer": "Entra muy justa porque cerrada mide 253.41 × 187.87 × 16.3 mm y muchas sleeves de 11\" tienen 16 mm de fondo interno. Si además acoplas el Xiaomi Focus Pen, pasa a una de 12.9 o 13 pulgadas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-xiaomi-pad-7-y-7-pro",
+    "mejores-fundas-redmi-pad-pro-y-redmi-pad-se",
+    "mejores-fundas-otterbox-y-supcase-comparativa",
+    "funda-trasera-acrilica-vs-tpu-xiaomi-pad"
+  ]
+}

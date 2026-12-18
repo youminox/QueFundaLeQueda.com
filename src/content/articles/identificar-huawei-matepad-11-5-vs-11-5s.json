@@ -1,0 +1,211 @@
+{
+  "id": 59,
+  "slug": "identificar-huawei-matepad-11-5-vs-11-5s",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fundas-lenovo-huawei",
+  "title": "Huawei MatePad 11.5 vs 11.5S: Diferencias Clave",
+  "metaDescription": "Guía práctica sobre diferencia matepad 11.5 y 11.5s. Respuesta directa con medidas exactas en milímetros, códigos de modelo y consejos para evitar errores.",
+  "primaryKeyword": "diferencia matepad 11.5 y 11.5s",
+  "secondaryKeywords": [
+    "diferencia matepad 11.5 y 11.5s guia",
+    "diferencia matepad 11.5 y 11.5s medidas",
+    "compatibilidad diferencia matepad 11.5 y 11.5s",
+    "evitar errores fundas lenovo huawei"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "Huawei MatePad 11.5 (2023) vs Huawei MatePad 11.5S (2024)",
+    "modelCodes": "BTK-W00 / BTK-W09 / BTK-AL09 (11.5) vs TGR-W00 / TGR-W09 (11.5S)",
+    "screenSize": "11.5\" (formato 3:2 en ambas)",
+    "dimensionsMm": "260.88 × 176.82 × 6.85 mm (11.5) vs 261.0 × 177.26 × 6.2 mm (11.5S)",
+    "keyAlert": "Sus fundas rígidas y teclados oficiales NO son intercambiables: cambia el grosor (6,85 frente a 6,2 mm), el acoplamiento del M-Pencil y la tecnología NearLink."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-25",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "readTime": "7 min de lectura",
+  "wordCount": 1457,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia entre MatePad 11.5 y 11.5S está en su generación, grosor y accesorios: la MatePad 11.5 (2023, código BTK-W09) mide 260,88 × 176,82 × 6,85 mm, monta pantalla 2.2K de 120 Hz y Snapdragon 7 Gen 1; la MatePad 11.5S (2024, código TGR-W09) mide 261,0 × 177,26 × 6,2 mm, sube a 2.8K de 144 Hz, usa procesador Kirin y conecta teclado y M-Pencil 3ª Gen por NearLink. No comparten fundas rígidas.",
+  "products": [
+    {
+      "name": "Huawei Smart Magnetic Keyboard",
+      "badge": "Teclado oficial específico",
+      "bestFor": "Estudiantes y profesionales que escriben a diario y buscan acople magnético limpio",
+      "compatibility": "Edición dedicada para MatePad 11.5 (BTK-W00/W09) o para MatePad 11.5S (TGR-W00/W09)",
+      "material": "Poliuretano texturizado con bisagra magnética y soporte trasero",
+      "weight": "380 g",
+      "priceRange": "99–149 € / $109–$149",
+      "keySpecs": [
+        "Versión 11.5S con conexión inalámbrica NearLink de baja latencia",
+        "Carga directa mediante pines pogo magnéticos al acoplarse a la tableta",
+        "Teclado desmontable para separar la pantalla al dibujar"
+      ],
+      "pros": [
+        "Ajuste exacto al grosor y matriz de imanes de cada generación",
+        "Recorrido cómodo de teclas para redactar apuntes o documentos",
+        "Funciona separado sobre la mesa sin cables"
+      ],
+      "cons": [
+        "El teclado de la BTK (2023) y el de la TGR (11.5S) no sirven el uno para el otro",
+        "Protege menos las esquinas que un estuche envolvente de TPU"
+      ],
+      "analysis": "El Huawei Smart Magnetic Keyboard es el accesorio que más confusiones genera al comprar suelto. Aunque ambos se ven casi idénticos en foto, la variante para MatePad 11.5S (referencia TGR-KB11) utiliza NearLink y pines alineados al chasis de 6,2 mm, mientras la edición BTK encaja en los 6,85 mm de 2023.",
+      "queryES": "Huawei Smart Magnetic Keyboard MatePad 11.5S español",
+      "queryUS": "Huawei Smart Magnetic Keyboard MatePad 11.5S"
+    },
+    {
+      "name": "Dux Ducis 11.5S",
+      "badge": "Estuche libro recomendado",
+      "bestFor": "Usuarios de MatePad 11.5S PaperMatte que quieren protección ligera con sujeción de lápiz",
+      "compatibility": "Huawei MatePad 11.5S y 11.5S PaperMatte (TGR-W00 / TGR-W09)",
+      "material": "Cuero sintético PU exterior, forro de microfibra y carcasa rígida PC/TPU",
+      "weight": "245 g",
+      "priceRange": "16–24 € / $18–$26",
+      "keySpecs": [
+        "Tapa tríptica con dos inclinaciones para lectura y escritura",
+        "Borde libre para acoplar y cargar el M-Pencil 3ª Gen",
+        "Encendido y reposo automático al abrir o cerrar la cubierta"
+      ],
+      "pros": [
+        "Respeta los 6,2 mm de perfil delgado sin holguras",
+        "Recortes precisos para los cuatro altavoces y la cámara de 13 MP",
+        "Precio muy contenido frente a fundas oficiales"
+      ],
+      "cons": [
+        "No sirve para la MatePad 11.5 original (BTK-W09) ni para la versión 2025",
+        "Sin teclado integrado para redacción larga"
+      ],
+      "analysis": "La funda Dux Ducis 11.5S (serie Domo) resuelve el problema más habitual de las carcasas genéricas: deja despejado el lateral magnético donde carga el M-Pencil de tercera generación y abraza con firmeza los 177,26 mm de ancho de la TGR-W09 sin presionar la lámina PaperMatte.",
+      "queryES": "Dux Ducis funda Huawei MatePad 11.5S",
+      "queryUS": "Dux Ducis case Huawei MatePad 11.5S"
+    }
+  ],
+  "sections": [
+    {
+      "id": "codigos-de-modelo-para-identificar-tu-matepad",
+      "heading": "Cómo identificar tu Huawei MatePad 11.5 o 11.5S por código de modelo",
+      "level": 2,
+      "paragraphs": [
+        "Antes de pedir una carcasa o un cristal templado, el dato definitivo está en Ajustes > Acerca de la tableta > Modelo o en la pegatina trasera de la caja. Si ves BTK-W00, BTK-W09 o la variante LTE BTK-AL09, tienes la Huawei MatePad 11.5 lanzada en 2023 (en versión estándar o PaperMatte).",
+        "Si el código empieza por TGR (habitualmente TGR-W09 en España y Latinoamérica, o TGR-W00), corresponde a la Huawei MatePad 11.5S de 2024. Entender esta diferencia entre MatePad 11.5 y 11.5S te ahorra devoluciones, ya que muchos vendedores de Amazon mezclan ambos nombres en un mismo título."
+      ],
+      "table": {
+        "caption": "Comparativa técnica y física: Huawei MatePad 11.5 (2023) vs MatePad 11.5S (2024) y revisión 2025",
+        "headers": [
+          "Característica",
+          "MatePad 11.5 (2023)",
+          "MatePad 11.5S (2024)",
+          "MatePad 11.5 (2025)"
+        ],
+        "rows": [
+          [
+            "Código de modelo",
+            "BTK-W00 / BTK-W09 / BTK-AL09",
+            "TGR-W00 / TGR-W09",
+            "TXZ-W09"
+          ],
+          [
+            "Medidas (alto × ancho × grosor)",
+            "260,88 × 176,82 × 6,85 mm",
+            "261,0 × 177,26 × 6,2 mm",
+            "262,6 × 177,5 × 6,1 mm"
+          ],
+          [
+            "Peso oficial",
+            "~499 g",
+            "~510 g",
+            "~515 g"
+          ],
+          [
+            "Pantalla (3:2)",
+            "11,5\" 2200 × 1440 (120 Hz)",
+            "11,5\" 2800 × 1840 (144 Hz)",
+            "11,5\" 2456 × 1600 (120 Hz)"
+          ],
+          [
+            "Procesador y conectividad lápiz",
+            "Snapdragon 7 Gen 1 · M-Pencil 2ª Gen",
+            "Kirin 9000WL · M-Pencil 3ª Gen (NearLink)",
+            "Kirin T82B · M-Pencil 3ª Gen"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diferencias-de-medidas-en-milimetros-y-grosor",
+      "heading": "Medidas exactas en milímetros: por qué 0,65 mm rompen la compatibilidad",
+      "level": 2,
+      "paragraphs": [
+        "Quien busca la diferencia entre MatePad 11.5 y 11.5S por medidas suele pensar que comparten molde porque ambas montan una pantalla de 11,5 pulgadas en proporción 3:2. Sin embargo, el chasis metálico unibody de la MatePad 11.5 original marca 260,88 mm de alto, 176,82 mm de ancho y 6,85 mm de perfil.",
+        "La MatePad 11.5S estira ligeramente la superficie hasta 261,0 × 177,26 mm y adelgaza el cuerpo a 6,2 mm. Esos 0,65 mm menos de grosor y casi medio milímetro extra de anchura hacen que una carcasa rígida de policarbonato para BTK quede floja en la 11.5S, o que un estuche rígido de 11.5S no cierre las esquinas en el modelo de 2023."
+      ],
+      "bullets": [
+        "En fundas de policarbonato rígido: incompatibilidad total en las cuatro esquinas.",
+        "En cristales templados: las láminas frontales suelen coincidir en diagonal 3:2, aunque conviene verificar el recorte del sensor frontal.",
+        "En fundas acolchadas tipo sleeve: sí son reutilizables siempre que respetes un margen interior mínimo de 275 × 190 mm."
+      ]
+    },
+    {
+      "id": "rasgos-fisicos-camara-altavoces-y-stylus",
+      "heading": "Cómo distinguirlas a simple vista: pantalla, módulo de cámara y lápiz",
+      "level": 2,
+      "paragraphs": [
+        "Si no tienes acceso a los ajustes del sistema porque vas a comprar una tablet de segunda mano o regalarle una funda a alguien, hay tres pistas físicas rápidas. La MatePad 11.5 (2023) exhibe una pastilla de cámara rectangular estrecha y requiere el M-Pencil de segunda generación (con un adaptador USB-C externo para emparejar en ciertos paquetes, o sin carga magnética directa en el marco).",
+        "En cambio, la MatePad 11.5S integra carga magnética lateral directa y conexión NearLink para el M-Pencil de tercera generación, además de altavoces cuádruples de gran amplitud y un panel 2.8K más nítido con versión PaperMatte de segunda generación. Al tacto también se nota inmediatamente más fina en los cantos."
+      ],
+      "callout": {
+        "label": "Ojo con el modelo MatePad 11.5 (2025)",
+        "text": "Huawei lanzó también la MatePad 11.5 (2025) bajo el código TXZ-W09, con 262,6 × 177,5 × 6,1 mm y batería de 10.100 mAh. Tampoco comparte carcasas ajustadas con la BTK de 2023 ni con la TGR 11.5S."
+      }
+    },
+    {
+      "id": "compatibilidad-teclados-pines-pogo-y-nearlink",
+      "heading": "Teclados magnéticos y pines pogo: por qué no sirven entre generaciones",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más costosos al evaluar la compatibilidad entre MatePad 11.5 y 11.5S es asumir que el Huawei Smart Magnetic Keyboard es universal dentro de la gama de 11,5 pulgadas. La MatePad 11.5 (BTK) utiliza el teclado DDB-KB00 con enlace Bluetooth y carga por pines en el borde inferior.",
+        "La MatePad 11.5S (TGR) estrena una variante de teclado dedicada que combina pines pogo de alimentación con comunicación NearLink de latencia ultrabaja e imanes reposicionados para sus 6,2 mm de grosor. Si acoplas el teclado de una generación en la otra, la sujeción magnética falla y los contactos metálicos no alinean."
+      ],
+      "bullets": [
+        "Código BTK-W09: busca exclusivamente fundas que indiquen «MatePad 11.5 2023» o «BTK».",
+        "Código TGR-W09: elige fundas y teclados etiquetados específicamente como «MatePad 11.5S» o «TGR».",
+        "Evita anuncios que pongan «MatePad 11 / 11.5 / 11.5S» juntos para carcasas rígidas."
+      ]
+    },
+    {
+      "id": "consejos-para-evitar-errores-al-comprar-funda",
+      "heading": "Cómo elegir funda o teclado en Amazon sin equivocarte de molde",
+      "level": 2,
+      "paragraphs": [
+        "Para evitar errores en fundas de Lenovo y Huawei, comprueba siempre dos detalles antes de pagar: el código de tres letras (BTK, TGR o TXZ) en la ficha del producto y la presencia de un hueco lateral para el lápiz. Si usas el M-Pencil 3ª Gen en una 11.5S, una funda libro cerrada por los cuatro costados impedirá que se acople y cargue.",
+        "Si necesitas escribir informes o apuntes universitarios, la apuesta más fiable es el Huawei Smart Magnetic Keyboard correspondiente a tu código exacto. Si prefieres protección ligera para leer y dibujar sobre la pantalla mate, un estuche libro como el Dux Ducis 11.5S te dará respaldo en microfibra, tapa tríptica y el lateral despejado por menos de 25 euros."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve una funda de Huawei MatePad 11.5 (2023) para la MatePad 11.5S?",
+      "answer": "No para fundas ajustadas de policarbonato o TPU ni para el teclado magnético oficial. La MatePad 11.5 (BTK-W09) tiene 6,85 mm de grosor y 176,82 mm de ancho, mientras la 11.5S (TGR-W09) baja a 6,2 mm y ensancha a 177,26 mm, además de cambiar la posición de imanes y cámara."
+    },
+    {
+      "question": "¿Cómo saber rápido si mi tablet es MatePad 11.5 o MatePad 11.5S?",
+      "answer": "Abre Ajustes > Acerca de la tableta y revisa el campo Modelo. Si aparece BTK-W09, BTK-W00 o BTK-AL09, es la MatePad 11.5 de 2023. Si marca TGR-W09 o TGR-W00, tienes la MatePad 11.5S. También puedes confirmar la tasa de refresco en Pantalla: 120 Hz en la 11.5 frente a 144 Hz en la 11.5S."
+    },
+    {
+      "question": "¿El protector de pantalla PaperMatte o cristal templado es el mismo en ambas?",
+      "answer": "Las dimensiones del panel frontal de 11,5 pulgadas en formato 3:2 son prácticamente equivalentes, pero conviene comprar el cristal templado etiquetado para tu modelo exacto para no tapar sensores de brillo o cámara frontal. Si tu edición ya es PaperMatte mate antirreflejos, no se recomienda poner cristal brillante encima."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-lenovo-tab-m11",
+    "mejores-fundas-huawei-matepad-11-5-papermatte",
+    "mejores-fundas-lenovo-tab-p12",
+    "seymac-stock-rugged-360-analisis"
+  ]
+}

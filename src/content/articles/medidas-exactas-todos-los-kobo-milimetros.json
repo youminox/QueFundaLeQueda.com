@@ -1,0 +1,290 @@
+{
+  "id": 134,
+  "slug": "medidas-exactas-todos-los-kobo-milimetros",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fundas-kobo-ereaders",
+  "title": "Tabla de Medidas de Todos los Kobo en Milímetros",
+  "metaDescription": "Guía práctica sobre medidas kobo clara libra sage. Respuesta directa con medidas exactas en milímetros, códigos de modelo y consejos para evitar errores.",
+  "primaryKeyword": "medidas kobo clara libra sage",
+  "secondaryKeywords": [
+    "medidas kobo clara libra sage guia",
+    "medidas kobo clara libra sage medidas",
+    "compatibilidad medidas kobo clara libra sage",
+    "evitar errores fundas kobo ereaders"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "Kobo Clara BW/Colour/2E/HD, Nia, Libra Colour/2/H2O, Sage, Forma, Aura One y Elipsa 2E",
+    "modelCodes": "N365, N367, N506, N249, N306, N428, N418, N873, N778, N782, N709, N605",
+    "screenSize": "6\" / 6.8\" / 7\" / 7.8\" / 8\" / 10.3\"",
+    "dimensionsMm": "112 × 160 × 9,2 mm (Clara) · 144,6 × 161 × 8,3 mm (Libra Colour) · 160,5 × 181,4 × 7,6 mm (Sage)",
+    "keyAlert": "Compartir diagonal de pantalla no garantiza que la funda sirva: medio milímetro de grosor extra o el salto de Micro-USB a USB-C invalidan las carcasas rígidas entre generaciones."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-10",
+  "publishedAt": "2027-02-10",
+  "updatedAt": "2027-02-10",
+  "readTime": "9 min de lectura",
+  "wordCount": 1807,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las medidas kobo clara libra sage en milímetros cambian drásticamente aunque sus pantallas parezcan próximas: los Kobo Clara BW y Colour miden 112 × 160 × 9,2 mm (6\"), el Kobo Libra Colour mide 144,6 × 161 × 8,3 mm (7\") y el Kobo Sage alcanza los 160,5 × 181,4 × 7,6 mm (8\"). Comprueba siempre estas tres cotas y el código N trasero antes de elegir funda.",
+  "products": [
+    {
+      "name": "MoKo Sleeve 6-7",
+      "badge": "Bolsa Universal Acolchada",
+      "bestFor": "Transportar cualquier Kobo de 6 o 7 pulgadas (con o sin carcasa fina puesta) dentro de mochilas",
+      "compatibility": "Kobo Clara BW/Colour/2E/HD, Kobo Nia y Kobo Libra Colour/2 (hasta ~165 × 148 mm holgados)",
+      "material": "Exterior de tela poliéster resistente a salpicaduras con interior de felpa suave",
+      "weight": "~105 g",
+      "priceRange": "11–16 € / $10–$16",
+      "keySpecs": [
+        "Compartimento acolchado con cierre de cremallera o solapa magnética",
+        "Bolsillo delantero plano para cable USB-C o paño de limpieza",
+        "Margen interior holgado válido para varios modelos de 6 y 7 pulgadas"
+      ],
+      "pros": [
+        "No queda obsoleta si cambias de un Kobo Clara antiguo a un Libra Colour",
+        "Protege frente a llaves o bolígrafos sin añadir peso al leer en mano"
+      ],
+      "cons": [
+        "Queda algo ancha para un Kobo Clara de 112 mm de ancho y no sirve para el Kobo Sage de 8\""
+      ],
+      "analysis": "La MoKo Sleeve 6-7 es una solución práctica si buscas evitar errores con moldes rígidos o si lees con el eReader desnudo en casa. Sus medidas interiores admiten sin forzar tanto un Kobo Clara de 112 × 160 mm como un Kobo Libra Colour de 144,6 × 161 mm, aunque resulta estrecha para el Kobo Sage (160,5 mm de ancho).",
+      "queryES": "MoKo funda sleeve 6 7 pulgadas eReader",
+      "queryUS": "MoKo 6-7 inch eReader sleeve pouch"
+    },
+    {
+      "name": "Kobo SleepCover",
+      "badge": "Ajuste Milimétrico Oficial",
+      "bestFor": "Quienes desean encaje exacto por código N, encendido magnético automático y protección ligera diaria",
+      "compatibility": "Moldes dedicados por modelo: Clara BW/Colour (N365/N367), Libra Colour (N428) y Sage (N778)",
+      "material": "Cuero vegano reciclado, microfibra interior y carcasa rígida o acoplamiento magnético (Sage)",
+      "weight": "103–159 g según versión",
+      "priceRange": "29–45 € / $29–$40",
+      "keySpecs": [
+        "Activación y suspensión magnética instantánea al abrir o cerrar la tapa",
+        "Recortes milimétricos para botón trasero, LED y puerto USB-C",
+        "Versiones tipo origami con soporte o espacio para Kobo Stylus 2"
+      ],
+      "pros": [
+        "Encaje perfecto sin holguras adaptado al grosor exacto de cada chasis",
+        "Mantiene accesible la zona de botones en Libra Colour y Sage"
+      ],
+      "cons": [
+        "Cada generación exige su propia referencia y no se recicla entre modelos"
+      ],
+      "analysis": "La Kobo SleepCover oficial evidencia por qué importan tanto los milímetros en esta marca: la edición de Clara BW y Colour (112 × 160 × 9,2 mm) no encaja en el Clara 2E (8,66 mm de grosor), y la del Libra Colour (8,3 mm) no sirve para el Libra 2 (9,0 mm). Elegir por código N asegura cero holguras.",
+      "queryES": "Kobo SleepCover funda oficial Clara Libra Sage",
+      "queryUS": "Kobo SleepCover official case Clara Libra Sage"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-maestra-medidas-kobo-milimetros",
+      "heading": "Tabla maestra de medidas de todos los Kobo en milímetros y códigos N",
+      "level": 2,
+      "paragraphs": [
+        "Cuando buscas medidas kobo clara libra sage para comprar una funda rígida, un cristal templado o una bolsa de transporte, fiarte solo de las pulgadas de pantalla lleva casi seguro a una devolución. Rakuten Kobo ha cambiado con frecuencia el grosor del chasis, el radio de las esquinas y la posición del botón trasero entre generaciones que comparten exactamente la misma diagonal.",
+        "En la siguiente tabla comparativa tienes reunidos todos los modelos Kobo actuales y anteriores más habituales en tiendas de segunda mano y hogares, con sus dimensiones exteriores reales (ancho × alto × grosor en milímetros), su peso oficial, su código regulatorio N y el tipo de conector de carga."
+      ],
+      "table": {
+        "caption": "Dimensiones exactas en milímetros, peso y código N de todos los modelos Kobo",
+        "headers": [
+          "Modelo Kobo",
+          "Código N",
+          "Pantalla",
+          "Medidas (Ancho × Alto × Grosor)",
+          "Peso y puerto"
+        ],
+        "rows": [
+          [
+            "Kobo Clara BW",
+            "N365",
+            "6\"",
+            "112 × 160 × 9,2 mm",
+            "174 g · USB-C"
+          ],
+          [
+            "Kobo Clara Colour",
+            "N367",
+            "6\"",
+            "112 × 160 × 9,2 mm",
+            "174 g · USB-C"
+          ],
+          [
+            "Kobo Clara 2E",
+            "N506",
+            "6\"",
+            "112,05 × 159,02 × 8,66 mm",
+            "171 g · USB-C"
+          ],
+          [
+            "Kobo Clara HD",
+            "N249",
+            "6\"",
+            "110 × 159,6 × 8,35 mm",
+            "166 g · Micro-USB"
+          ],
+          [
+            "Kobo Nia",
+            "N306",
+            "6\"",
+            "112,4 × 159,3 × 9,2 mm",
+            "172 g · Micro-USB"
+          ],
+          [
+            "Kobo Aura Edition 2",
+            "N236",
+            "6\"",
+            "113 × 159 × 8,5 mm",
+            "180 g · Micro-USB"
+          ],
+          [
+            "Kobo Glo HD",
+            "N437",
+            "6\"",
+            "115 × 157 × 9,2 mm",
+            "180 g · Micro-USB"
+          ],
+          [
+            "Kobo Aura H2O Ed. 2",
+            "N867",
+            "6,8\"",
+            "129 × 172 × 8,8 mm",
+            "207 g · Micro-USB"
+          ],
+          [
+            "Kobo Libra Colour",
+            "N428",
+            "7\"",
+            "144,6 × 161 × 8,3 mm",
+            "199,5 g · USB-C"
+          ],
+          [
+            "Kobo Libra 2",
+            "N418",
+            "7\"",
+            "144,6 × 161,6 × 9,0 mm",
+            "215 g · USB-C"
+          ],
+          [
+            "Kobo Libra H2O",
+            "N873",
+            "7\"",
+            "144 × 159 × 7,8 mm",
+            "192 g · Micro-USB"
+          ],
+          [
+            "Kobo Aura One",
+            "N709",
+            "7,8\"",
+            "138,5 × 195,1 × 6,9 mm",
+            "230 g · Micro-USB"
+          ],
+          [
+            "Kobo Forma",
+            "N782",
+            "8\"",
+            "160 × 177,7 × 8,5 mm",
+            "197 g · Micro-USB"
+          ],
+          [
+            "Kobo Sage",
+            "N778",
+            "8\"",
+            "160,5 × 181,4 × 7,6 mm",
+            "240,8 g · USB-C"
+          ],
+          [
+            "Kobo Elipsa 2E",
+            "N605",
+            "10,3\"",
+            "193 × 227 × 7,5 mm",
+            "390 g · USB-C"
+          ],
+          [
+            "Kobo Elipsa",
+            "N604",
+            "10,3\"",
+            "193 × 227,5 × 7,6 mm",
+            "383 g · USB-C"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "gama-clara-6-pulgadas-diferencias-milimetricas",
+      "heading": "Familia Kobo Clara (6 pulgadas): cuándo coinciden medidas y cuándo no",
+      "level": 2,
+      "paragraphs": [
+        "La única pareja de la gama reciente que comparte molde exacto de carcasa son el Kobo Clara BW (N365) y el Kobo Clara Colour (N367). Ambos miden exactamente 112 × 160 × 9,2 mm, pesan 174 gramos y sitúan el puerto USB-C y el botón de encendido en el mismo lugar, por lo que cualquier funda rígida, carcasa transparente de TPU o protector de pantalla vale indistintamente para los dos.",
+        "El problema surge con sus antecesores de 6 pulgadas. El Kobo Clara 2E (N506) es 0,54 mm más delgado y casi un milímetro más corto (112,05 × 159,02 × 8,66 mm), mientras que el Kobo Clara HD (N249) baja hasta 110 mm de ancho y usa Micro-USB inferior. Si intentas meter un Clara Colour dentro de una carcasa rígida para Clara 2E o Clara HD, las esquinas quedarán forzadas o el marco no cerrará."
+      ],
+      "bullets": [
+        "Clara BW (N365) y Clara Colour (N367) comparten exactamente el 100 % de fundas y protectores.",
+        "Clara 2E (N506) requiere su propia funda de 8,66 mm de grosor aunque la pantalla mida también 6\".",
+        "Kobo Nia (N306) coincide casi en altura y grosor (9,2 mm), pero tiene puerto Micro-USB y botón distinto."
+      ]
+    },
+    {
+      "id": "kobo-libra-y-sage-anchura-asimetrica-botones",
+      "heading": "Kobo Libra Colour, Libra 2, H2O y Sage: el impacto del lateral asimétrico",
+      "level": 2,
+      "paragraphs": [
+        "En los modelos ergonómicos con botones físicos de paso de página, la anchura manda más que la altura al buscar una funda o bolsa compatible. Mientras que un lector clásico de 6 pulgadas ronda los 112 mm de ancho, el Kobo Libra Colour (N428) alcanza 144,6 × 161 × 8,3 mm; es decir, es apenas un milímetro más alto que un Clara, pero más de 32 mm más ancho debido al lomo de agarre lateral.",
+        "Tampoco hay compatibilidad de fundas ajustadas entre generaciones Libra. El Libra 2 (N418) mide 144,6 × 161,6 × 9,0 mm, 0,7 mm más grueso y ligeramente distinto en curvatura y puerto respecto al Libra Colour, y el Libra H2O (N873) baja a 144 × 159 × 7,8 mm. Por encima, el Kobo Sage (N778) sube hasta 160,5 × 181,4 × 7,6 mm y supera casi todas las fundas universales etiquetadas como «6-7 pulgadas»."
+      ],
+      "callout": {
+        "label": "Ojo con los sleeves de 7 pulgadas para Kobo Sage",
+        "text": "Una bolsa acolchada estándar de 6-7 pulgadas suele tener un ancho útil interior de unos 145–150 mm. Un Kobo Libra Colour (144,6 mm) entra justo, pero un Kobo Sage (160,5 mm) o un Kobo Forma (160 mm) necesitan obligatoriamente una funda sleeve de 8 pulgadas."
+      }
+    },
+    {
+      "id": "como-comprobar-codigo-n-y-medir-con-funda",
+      "heading": "Cómo identificar tu código N y calcular el margen si ya usas carcasa",
+      "level": 2,
+      "paragraphs": [
+        "Antes de medir con una regla, confirma el identificador oficial del equipo. Con el lector encendido ve a Más > Configuración > Información del dispositivo para ver el nombre comercial exacto. Si tiene la batería agotada o la carcasa está sucia, da la vuelta al Kobo y mira la serigrafía inferior trasera: verás un código que empieza por «N» (como N367, N428 o N778) justo junto a las marcas regulatorias.",
+        "Si piensas comprar una funda tipo sobre o sleeve acolchado para meter el Kobo con una funda libro o carcasa transparente ya puesta, no uses las cifras desnudas de la tabla. Suma entre 4 y 6 mm adicionales al ancho y al alto, y entre 5 y 8 mm al grosor si llevas tapa delantera tipo SleepCover o portabolígrafo lateral para el Kobo Stylus."
+      ],
+      "bullets": [
+        "Carcasa transparente TPU trasera: añade unos 2–3 mm al ancho, alto y grosor total.",
+        "Funda libro con tapa y soporte: suma entre 5 y 8 mm al grosor respecto a la ficha oficial.",
+        "Kobo Libra Colour o Sage con funda porta-lápiz: añade hasta 12 mm extra de ancho lateral."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-al-elegir-funda-kobo",
+      "heading": "Errores habituales al comprar fundas guiándose solo por las pulgadas",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más repetido en Amazon es pedir una funda genérica de «6 pulgadas» pensada para Kindle Paperwhite o Kindle Básico creyendo que servirá en un Kobo Clara. Un Kindle Paperwhite de 6,8 o 7 pulgadas mide alrededor de 174–176 mm de alto, mientras que un Kobo Clara mide 160 mm: en una carcasa universal con gomas elásticas bailará arriba y abajo, y en una funda rígida quedará completamente inutilizable.",
+        "El segundo error frecuente ocurre entre el Kobo Aura One (7,8\"), el Kobo Forma (8\") y el Kobo Sage (8\"). Aunque en tamaño diagonal parecen equivalentes, el Aura One tiene un cuerpo estrecho y alargado de 138,5 × 195,1 mm sin botones laterales, mientras que Sage y Forma superan los 160 mm de ancho. Revisar siempre las tres cotas en milímetros te evita devoluciones innecesarias."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué diferencia de medidas hay entre Kobo Clara BW, Clara Colour y Clara 2E?",
+      "answer": "El Kobo Clara BW (N365) y el Kobo Clara Colour (N367) tienen medidas idénticas de 112 × 160 × 9,2 mm y comparten todas las fundas. En cambio, el Kobo Clara 2E (N506) mide 112,05 × 159,02 × 8,66 mm; es más fino y casi un milímetro más corto, por lo que no comparte carcasas rígidas con los modelos de 2024."
+    },
+    {
+      "question": "¿Cuánto mide el Kobo Libra Colour frente al Kobo Libra 2 y al Kobo Sage?",
+      "answer": "El Kobo Libra Colour (N428) mide 144,6 × 161 × 8,3 mm, el Kobo Libra 2 (N418) mide 144,6 × 161,6 × 9,0 mm y el Kobo Sage (N778) sube hasta 160,5 × 181,4 × 7,6 mm. Ninguno de los tres intercambia fundas rígidas oficiales entre sí debido a las variaciones de grosor, posición de puertos e imanes."
+    },
+    {
+      "question": "¿Qué tamaño de funda bolsa (sleeve) necesito para un Kobo Libra Colour o un Sage?",
+      "answer": "Para un Kobo Libra Colour (144,6 × 161 mm) basta una funda acolchada etiquetada como 6–7 pulgadas si va desnudo, o de 7–8 pulgadas si ya lleva SleepCover puesta. Para un Kobo Sage (160,5 × 181,4 mm) debes comprar directamente una sleeve de 8 pulgadas para que cierre sin forzar la cremallera."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-kobo-clara-colour-y-bw",
+    "mejores-fundas-kobo-libra-colour",
+    "kwmobile-funda-ereader-kobo-analisis",
+    "moko-funda-transparente-tpu-kindle-kobo"
+  ]
+}

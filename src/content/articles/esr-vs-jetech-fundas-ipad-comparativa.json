@@ -1,0 +1,286 @@
+{
+  "id": 177,
+  "slug": "esr-vs-jetech-fundas-ipad-comparativa",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "fundas-ipad",
+  "title": "ESR vs JETech: Comparativa de Fundas para iPad",
+  "metaDescription": "Comparativa directa ESR vs JETech: Comparativa de Fundas para iPad. Analizamos ajuste, materiales, protección, peso y precio real para elegir la mejor.",
+  "primaryKeyword": "esr vs jetech fundas ipad",
+  "secondaryKeywords": [
+    "esr vs jetech fundas ipad amazon",
+    "esr vs jetech fundas ipad opiniones",
+    "comparativa esr vs jetech fundas ipad",
+    "compatibilidad fundas ipad"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "iPad 10/11 (A16), iPad Air 11\" y 13\" (M2/M3), iPad Pro 11\" y 13\" (M4) e iPad mini 6/7",
+    "modelCodes": "A2696, A3354, A2902, A3266, A2836, A2925, A2567, A2993",
+    "screenSize": "8.3\" / 10.9\" / 11\" / 13\"",
+    "dimensionsMm": "248.6 × 179.5 × 7.0 mm (iPad 10/11) · 247.6 × 178.5 × 6.1 mm (Air 11\") · 249.7 × 177.5 × 5.3 mm (Pro 11\" M4)",
+    "keyAlert": "Aunque ESR y JETech ofrecen fundas parecidas, sus moldes no se intercambian entre iPad 10/11 (7.0 mm) y iPad Air 11\" (6.1 mm)."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-09",
+  "publishedAt": "2027-03-09",
+  "updatedAt": "2027-03-09",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En la comparativa esr vs jetech fundas ipad, ESR destaca por su fijación magnética firme, solapa envolvente para Apple Pencil y tacto similar al Smart Folio oficial. JETech gana en precio y versatilidad con carcasas de TPU y policarbonato transparente, incluida su funda giratoria 360°. Si priorizas ligereza y carga magnética limpia, elige ESR; si buscas proteger esquinas gastando menos, elige JETech.",
+  "comparisonTable": {
+    "caption": "Comparativa directa entre las fundas más populares de ESR y JETech",
+    "headers": [
+      "Modelo",
+      "Compatibilidad",
+      "Material",
+      "Punto fuerte",
+      "Perfil ideal"
+    ],
+    "rows": [
+      [
+        "ESR Rebound Magnetic",
+        "Air 11\"/13\", Pro M4, iPad 10/11 y mini 6/7",
+        "Poliuretano mate y microfibra",
+        "Acople magnético sin marcos y solapa para Apple Pencil",
+        "Lectura manual y uso ligero"
+      ],
+      [
+        "JETech Trifold",
+        "Desde iPad 7/8/9 hasta Pro M4 y Air M3",
+        "Cuero PU y trasera PC/TPU",
+        "Bajo precio con protección de las cuatro esquinas",
+        "Presupuesto ajustado"
+      ],
+      [
+        "ESR Ascend Trifold",
+        "iPad 10/11, Air 11\"/13\" y Pro 11\"/13\" M4",
+        "PU, marco TPU y espalda PC",
+        "Equilibrio entre cuna protectora y tapa rígida",
+        "Estudiantes y mochilas"
+      ],
+      [
+        "JETech Giratoria 360",
+        "iPad 7/8/9, 10/11, Air y Pro 11\"/12.9\"",
+        "Cuero PU y pivote rígido PC",
+        "Apoyo en vertical y horizontal con goma de cierre",
+        "Videollamadas y lectura vertical"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ESR Rebound Magnetic",
+      "badge": "Ganadora Magnética",
+      "bestFor": "Quienes quitan la funda a menudo y llevan Apple Pencil con sujeción segura",
+      "compatibility": "iPad Pro M4 (A2836, A2925), Air M2/M3 (A2902, A3266), iPad 10/11 (A2696, A3354) y mini 6/7",
+      "material": "Poliuretano mate con placa imantada interna y forro de microfibra",
+      "weight": "220–340 g",
+      "priceRange": "19–29 € / $20–$32",
+      "keySpecs": [
+        "Imanes traseros sin carcasa de plástico lateral",
+        "Solapa magnética envolvente para Apple Pencil",
+        "Atril tríptico estable en dos ángulos"
+      ],
+      "pros": [
+        "Conserva el grosor original de 5.3 a 6.1 mm del iPad",
+        "La solapa impide que el lápiz caiga en la mochila",
+        "Imanes de reposo y sujeción más firmes que la media"
+      ],
+      "cons": [
+        "Deja los cantos de aluminio expuestos ante caídas",
+        "Algo más cara que una tríptico básica"
+      ],
+      "analysis": "La ESR Rebound Magnetic es la alternativa más fiel al Smart Folio de Apple por menos de un tercio de su precio. Al evitar el marco perimetral de TPU, respeta el grosor de 5.3 mm del iPad Pro M4 o los 6.1 mm del iPad Air 11\" sin ensanchar el equipo ni tapar botones. Su gran acierto frente a estuches magnéticos básicos es la lengüeta lateral imantada: abraza el Apple Pencil Pro o de 2.ª generación mientras carga por inducción y evita que salga despedido dentro de la mochila. El poliuretano exterior resiste bien huellas y roces, mientras la microfibra interna protege la pantalla. Eso sí, al dejar el aluminio lateral al aire conviene evitarla en caídas frecuentes o trabajo de pie.",
+      "queryES": "ESR Rebound Magnetic funda iPad",
+      "queryUS": "ESR Rebound Magnetic case iPad"
+    },
+    {
+      "name": "JETech Trifold",
+      "badge": "Mejor Precio-Protección",
+      "bestFor": "Usuarios con presupuesto ajustado que buscan protección perimetral sencilla",
+      "compatibility": "Moldes dedicados para iPad 7/8/9, iPad 10/11 (A2696/A3354), Air 4/5/M2/M3, Pro M4 y mini 6/7",
+      "material": "Tapa de cuero sintético PU, marco de TPU y espalda rígida de policarbonato",
+      "weight": "185–270 g",
+      "priceRange": "11–18 € / $12–$19",
+      "keySpecs": [
+        "Trasera transparente de policarbonato antirrayas",
+        "Bordes de TPU flexible con esquinas protegidas",
+        "Lateral afinado o ranura para carga del Apple Pencil"
+      ],
+      "pros": [
+        "Precio muy económico con recortes precisos",
+        "Protege las cuatro esquinas con poco peso extra",
+        "Disponible incluso para generaciones veteranas"
+      ],
+      "cons": [
+        "Imanes de tapa más discretos que en ESR",
+        "El plástico trasero transparente marca microarañazos con el tiempo"
+      ],
+      "analysis": "La JETech Trifold clásica es la compra más pragmática de Amazon para cubrir todo el perímetro del iPad sin gastar de más. Frente a una tapa puramente magnética, encaja el chasis dentro de un marco de TPU flexible con respaldo de policarbonato transparente que protege las cuatro esquinas y eleva un milímetro el borde alrededor del módulo de cámara. En las versiones para iPad Air M2/M3 y Pro M4, rebaja la pared lateral para que el Apple Pencil cargue por inducción sin interferencias. Sus imanes frontales tienen algo menos de fuerza que los de ESR al formar el triángulo de apoyo y la trasera transparente marca microarañazos con el tiempo, pero por debajo de 18 euros cumple muy bien.",
+      "queryES": "JETech funda trifold iPad",
+      "queryUS": "JETech slim trifold case iPad"
+    },
+    {
+      "name": "ESR Ascend Trifold",
+      "badge": "Más Equilibrada",
+      "bestFor": "Estudiantes y profesionales que necesitan protección de esquinas y soporte rígido para escribir",
+      "compatibility": "iPad 10/11 (A2696, A3354), iPad Air 11\"/13\" (A2902, A3266) e iPad Pro M4 (A2836, A2925)",
+      "material": "Tapa de poliuretano, marco flexible de TPU y espalda rígida mate",
+      "weight": "265–380 g",
+      "priceRange": "18–26 € / $18–$27",
+      "keySpecs": [
+        "Carcasa envolvente con biseles elevados en pantalla y lentes",
+        "Solapa magnética lateral compatible con Pencil Pro, 2 y USB-C",
+        "Tapa plegable rígida para tomar apuntes inclinados"
+      ],
+      "pros": [
+        "Acabado mate que disimula mejor huellas y rozaduras",
+        "Soporte triangular más firme al apoyar la muñeca",
+        "Buena cobertura de botones sin tapar Touch ID"
+      ],
+      "cons": [
+        "Pesa entre 45 y 80 g más que la Rebound Magnetic",
+        "Ensancha unos 2 mm los laterales del chasis"
+      ],
+      "analysis": "La ESR Ascend Trifold une la protección perimetral de una cuna de TPU y policarbonato con la solidez de tapa y cierre magnético de ESR. En escritorio se siente más firme que la JETech Trifold: los imanes bloquean el triángulo de apoyo con menos juego cuando apoyas la muñeca para tomar apuntes con el Apple Pencil. Su respaldo mate o esmerilado disimula mejor huellas y rozaduras que el plástico brillante transparente y la solapa lateral mantiene sujeto el Pencil Pro, 2 o USB-C en trayectos diarios. Suma unos gramos extra y alrededor de 2 mm en los laterales frente a la Rebound Magnetic, pero sigue cabiendo sin problemas en cualquier bolso o funda acolchada.",
+      "queryES": "ESR Ascend Trifold funda iPad",
+      "queryUS": "ESR Ascend Trifold case iPad"
+    },
+    {
+      "name": "JETech Giratoria 360",
+      "badge": "Mejor en Vertical",
+      "bestFor": "Lectura de partituras, documentos largos y videollamadas en formato vertical",
+      "compatibility": "iPad 7/8/9, iPad 10/11, Air 4/5/M2/M3 y Pro 11\"/12.9\"",
+      "material": "Cuero sintético PU, carcasa rígida de policarbonato y anillo giratorio",
+      "weight": "290–435 g",
+      "priceRange": "15–22 € / $16–$23",
+      "keySpecs": [
+        "Pivote trasero giratorio de 360° con tres surcos de apoyo",
+        "Banda elástica exterior para cerrar la tapa con seguridad",
+        "Presilla o ranura integrada para transportar el lápiz"
+      ],
+      "pros": [
+        "Sostiene el iPad en vertical sin atriles externos",
+        "Ranuras antideslizantes muy estables sobre mesa",
+        "La goma evita aperturas accidentales en el bolso"
+      ],
+      "cons": [
+        "Más gruesa y pesada por el disco giratorio",
+        "Abertura circular trasera que deja aluminio visto"
+      ],
+      "analysis": "La JETech Giratoria 360 resuelve una necesidad que las fundas tríptico de ESR no cubren: apoyar el iPad de forma estable tanto en horizontal como en vertical. Su placa giratoria trasera permite rotar la pantalla 90 grados y encajarla en tres surcos profundos de la tapa interior, ideal para leer partituras, revisar documentos PDF largos o hacer videollamadas en retrato sin usar atriles externos. Añade una goma elástica exterior que evita aperturas accidentales en mochilas llenas y presilla para el lápiz. Como contrapartida, el mecanismo circular eleva el grosor hasta 16 mm y supera los 430 gramos en modelos de 13 pulgadas, resultando menos cómoda para dibujar inclinado.",
+      "queryES": "JETech funda giratoria 360 iPad",
+      "queryUS": "JETech 360 rotating case iPad"
+    }
+  ],
+  "sections": [
+    {
+      "id": "materiales-grosor-y-ajuste-real",
+      "heading": "Materiales, grosor y ajuste: en qué se diferencian realmente",
+      "level": 2,
+      "paragraphs": [
+        "ESR cuida más el poliuretano exterior, monta núcleos internos rígidos en sus tapas y calibra imanes más fuertes para que el atril no ceda. JETech apuesta por carcasas clásicas de TPU y policarbonato transparente con un precio muy ajustado.",
+        "La ESR Rebound Magnetic suma apenas 3.5 mm y deja los cantos libres; las JETech Trifold y ESR Ascend envuelven el perímetro añadiendo unos 2 mm por lado, y la JETech Giratoria 360 alcanza entre 14 y 16 mm."
+      ]
+    },
+    {
+      "id": "proteccion-caidas-y-apple-pencil",
+      "heading": "Protección de esquinas y sujeción del Apple Pencil",
+      "level": 2,
+      "paragraphs": [
+        "Si transportas el iPad en mochila junto a libros y cargadores, los bordes descubiertos de la Rebound Magnetic quedan vulnerables ante golpes en esquina. Tanto ESR Ascend como JETech Trifold amortiguan los cuatro cantos con TPU y protegen la cámara.",
+        "En sujeción del lápiz gana ESR gracias a su solapa magnética envolvente sobre el Apple Pencil en carga, frente a las ranuras abiertas más expuestas de JETech."
+      ],
+      "callout": {
+        "label": "Ojo con cristales templados gruesos",
+        "text": "Las fundas con marco de TPU ceñido pueden levantar protectores de pantalla que no sean «case-friendly»."
+      }
+    },
+    {
+      "id": "compatibilidad-por-codigo-a-y-medidas",
+      "heading": "Compatibilidad por código A y milímetros entre generaciones",
+      "level": 2,
+      "paragraphs": [
+        "El iPad 10 (A2696) y el iPad 11 A16 (A3354) miden 248.6 × 179.5 × 7.0 mm y comparten molde, pero son incompatibles con el iPad Air 11\" M2/M3 (247.6 × 178.5 × 6.1 mm).",
+        "También cambia la matriz magnética en el iPad Pro 11\" M4 (5.3 mm) respecto al Pro M1/M2 (5.9 mm). Confirma siempre tu código A antes de pedir."
+      ],
+      "table": {
+        "caption": "Códigos A y compatibilidad en fundas ESR y JETech",
+        "headers": [
+          "Modelo",
+          "Códigos A",
+          "Medidas (mm)",
+          "Compatibilidad"
+        ],
+        "rows": [
+          [
+            "iPad 10 / 11 (A16)",
+            "A2696, A3354",
+            "248.6 × 179.5 × 7.0",
+            "Comparten entre sí"
+          ],
+          [
+            "iPad Air 11\" M2 / M3",
+            "A2902, A3266",
+            "247.6 × 178.5 × 6.1",
+            "Versión propia por imanes"
+          ],
+          [
+            "iPad Pro 11\" M4",
+            "A2836, A2837",
+            "249.7 × 177.5 × 5.3",
+            "Exclusiva (no vale M1/M2)"
+          ],
+          [
+            "iPad mini 6 / 7",
+            "A2567, A2993",
+            "195.4 × 134.8 × 6.3",
+            "Comparten ambas marcas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "precio-real-y-veredicto-final",
+      "heading": "Precio real en Amazon y veredicto según tu perfil",
+      "level": 2,
+      "paragraphs": [
+        "En Amazon, JETech cuesta entre 11 y 22 euros frente a los 18 a 32 euros de ESR. Ese sobrecoste paga imanes más firmes, tapa más rígida y solapa segura para el lápiz.",
+        "Elige ESR Rebound Magnetic para ligereza, ESR Ascend Trifold para equilibrio en mochila, JETech Trifold para ahorrar y JETech Giratoria 360 si necesitas soporte vertical."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre ESR y JETech sin equivocarte",
+    "paragraphs": [
+      "Empieza definiendo dónde usas el iPad cada día. Si trabajas casi siempre en casa o estudio y valoras la ligereza al leer con una sola mano, la ESR Rebound Magnetic ofrece el acople más limpio y te permite retirar la tablet en un segundo para colocarla en un teclado o soporte. Si en cambio el equipo viaja a diario en mochila universitaria o lo utilizan niños, prioriza una cuna envolvente de TPU como la ESR Ascend Trifold o la JETech Trifold para amortiguar golpes en esquina.",
+      "El segundo filtro clave es el uso del lápiz y la orientación de pantalla. Con Apple Pencil Pro o de 2.ª generación, la lengüeta magnética envolvente de ESR aporta tranquilidad al caminar porque impide que el lápiz se suelte del canto derecho al rozar con libros. Si haces videollamadas en retrato, cocinas siguiendo recetas o lees partituras sobre mesa, ninguna cubierta tríptico iguala la estabilidad vertical de la JETech Giratoria 360.",
+      "Por último, comprueba siempre el código de modelo en Ajustes > General > Información o grabado en la parte trasera antes de añadir al carrito en Amazon. Un milímetro de diferencia entre iPad 10/11, Air M2/M3 y Pro M4 basta para tapar altavoces, desalinear los imanes de reposo o bloquear el lector Touch ID."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál protege mejor contra golpes, ESR o JETech?",
+      "answer": "Las fundas con marco envolvente de TPU como la ESR Ascend Trifold y la JETech Trifold protegen mucho mejor las esquinas que la ESR Rebound Magnetic, cuyos cantos quedan al aire. Si el equipo sale a diario en mochila, elige siempre cuna perimetral de TPU."
+    },
+    {
+      "question": "¿Ambas marcas permiten cargar el Apple Pencil con la funda puesta?",
+      "answer": "Sí, en modelos compatibles con carga lateral (Air 4/5/M2/M3, Pro M1-M4 y mini 6/7). ESR destaca por su solapa que asegura el lápiz mientras carga; JETech deja un canal o pared fina para no frenar el acoplamiento magnético."
+    },
+    {
+      "question": "¿Amarillean las traseras transparentes de JETech o ESR?",
+      "answer": "El policarbonato rígido posterior apenas cambia de color, pero los bordes blandos de TPU transparente suelen oscurecerse tras varios meses de uso. Si te preocupa el aspecto a largo plazo, elige versiones con marco negro o trasera mate esmerilada."
+    }
+  ],
+  "relatedSlugs": [
+    "carga-magnetica-apple-pencil-con-funda-puesta",
+    "diferencia-funda-ipad-10-vs-ipad-air-10-9",
+    "comparten-funda-ipad-7-8-y-9-generacion",
+    "sirve-funda-ipad-mini-6-para-ipad-mini-7"
+  ],
+  "wordCount": 1840,
+  "readTime": "9 min de lectura"
+}

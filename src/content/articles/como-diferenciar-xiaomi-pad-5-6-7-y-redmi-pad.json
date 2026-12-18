@@ -1,0 +1,224 @@
+{
+  "id": 38,
+  "slug": "como-diferenciar-xiaomi-pad-5-6-7-y-redmi-pad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fundas-xiaomi-pad",
+  "title": "Cómo Diferenciar Xiaomi Pad 5, 6, 7 y Redmi Pad",
+  "metaDescription": "Guía práctica sobre diferenciar xiaomi pad 5 6 7 redmi. Respuesta directa con medidas exactas en milímetros, códigos de modelo y consejos para evitar.",
+  "primaryKeyword": "diferenciar xiaomi pad 5 6 7 redmi",
+  "secondaryKeywords": [
+    "diferenciar xiaomi pad 5 6 7 redmi guia",
+    "diferenciar xiaomi pad 5 6 7 redmi medidas",
+    "compatibilidad diferenciar xiaomi pad 5 6 7 redmi",
+    "evitar errores fundas xiaomi pad"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "Xiaomi Pad 5, Pad 6, Pad 7 / 7 Pro, Redmi Pad, Redmi Pad SE y Redmi Pad Pro",
+    "modelCodes": "21051182G (Pad 5) / 23043RP34G (Pad 6) / 2410CRP4CG (Pad 7) / 22081283G (Redmi Pad) / 23073RPBFG (SE) / 2405CRPFDG (Pro)",
+    "screenSize": "10.61\" / 11.0\" / 11.2\" / 12.1\"",
+    "dimensionsMm": "254.7×166.3 (Pad 5) | 254.0×165.2 (Pad 6) | 251.2×173.4 (Pad 7) | 255.5×167.1 (SE)",
+    "keyAlert": "Ninguna generación comparte carcasa entre sí: cambian la proporción 16:10 frente a 3:2, el módulo de cámara y los pines pogo."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-18",
+  "publishedAt": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 1200,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para diferenciar Xiaomi Pad 5, 6, 7 y Redmi Pad sin errores, revisa el código de modelo en Ajustes > Sobre la tablet o en la caja (21051182G, 23043RP34G, 2410CRP4CG o serie Redmi 2208/2307/2405). También las delata el módulo de cámara trasero, los pines pogo y el conector jack de 3.5 mm.",
+  "products": [
+    {
+      "name": "Xiaomi Pad 7 Cover (Funda Magnética Oficial)",
+      "badge": "Ajuste magnético oficial",
+      "bestFor": "Usuarios de Xiaomi Pad 7 o Pad 7 Pro que buscan perfil limpio y soporte en dos ángulos",
+      "compatibility": "Xiaomi Pad 7 (2410CRP4CG) y Xiaomi Pad 7 Pro (24091RPADG)",
+      "material": "Poliuretano suave al tacto con forro interior de microfibra",
+      "weight": "316 g",
+      "priceRange": "25–35 € / $28–$38",
+      "keySpecs": [
+        "Fijación magnética trasera sin marco lateral",
+        "Plegado triangular para lectura o escritura",
+        "Activación y reposo automático al abrir la tapa"
+      ],
+      "pros": [
+        "Alineación milimétrica con cámara cuadrada y proporción 3:2",
+        "Permite acoplar el Xiaomi Focus Pen sin estorbos",
+        "Acabado uniforme sin holguras"
+      ],
+      "cons": [
+        "Deja los cantos expuestos frente a caídas fuertes",
+        "No encaja en Pad 5, Pad 6 ni Redmi Pad"
+      ],
+      "analysis": "La Xiaomi Pad 7 Cover aprovecha los imanes del chasis de 251.22 × 173.42 mm y rodea el módulo cuadrado, evitando fallos con el Focus Pen.",
+      "queryES": "Xiaomi Pad 7 Cover funda magnetica oficial",
+      "queryUS": "Xiaomi Pad 7 official magnetic cover case"
+    },
+    {
+      "name": "Dux Ducis Domo Series Xiaomi Pad",
+      "badge": "Estuche libro con portalápiz",
+      "bestFor": "Quienes prefieren bordes cubiertos, ranura para stylus y buena relación calidad-precio",
+      "compatibility": "Disponible en moldes dedicados para Pad 5, Pad 6, Pad 7, Redmi Pad SE y Redmi Pad Pro",
+      "material": "Cuero sintético PU exterior, microfibra y carcasa trasera de TPU/PC",
+      "weight": "230–290 g según tamaño",
+      "priceRange": "13–20 € / $14–$22",
+      "keySpecs": [
+        "Tapa plegable tríptico para soporte horizontal",
+        "Alojamiento lateral integrado para lápiz óptico",
+        "Encendido y suspensión automática por sensor Hall"
+      ],
+      "pros": [
+        "Protege las cuatro esquinas ante golpes cotidianos",
+        "Recortes específicos según la variante seleccionada",
+        "Precio contenido y peso equilibrado"
+      ],
+      "cons": [
+        "Debes escoger la talla exacta en el selector de Amazon",
+        "Añade más grosor que una cubierta magnética pura"
+      ],
+      "analysis": "Dux Ducis Domo fabrica moldes propios para cada generación de Xiaomi y Redmi; basta confirmar tu código en el menú de compra.",
+      "queryES": "Dux Ducis Domo funda Xiaomi Pad Redmi Pad",
+      "queryUS": "Dux Ducis Domo case Xiaomi Pad Redmi Pad"
+    }
+  ],
+  "sections": [
+    {
+      "id": "codigos-de-modelo-para-identificar-tu-tablet",
+      "heading": "Cómo identificar tu modelo exacto por código interno o caja",
+      "level": 2,
+      "paragraphs": [
+        "El método más rápido para diferenciar Xiaomi Pad 5, 6, 7 y Redmi Pad consiste en revisar el código alfanumérico de la caja o entrar en Ajustes > Sobre la tablet > Modelo. Las versiones globales vendidas en España y Latinoamérica terminan en «G».",
+        "Confundir una Xiaomi Pad 6 de 11 pulgadas con una Redmi Pad SE del mismo tamaño es la causa más común de devoluciones de fundas. Aunque parezcan iguales, unos pocos milímetros bastan para bloquear botones o tapar altavoces."
+      ],
+      "table": {
+        "caption": "Códigos de modelo, dimensiones en milímetros y rasgos clave de la familia Xiaomi y Redmi Pad",
+        "headers": [
+          "Modelo",
+          "Código global",
+          "Pantalla y proporción",
+          "Medidas (mm)",
+          "Rasgo físico distintivo"
+        ],
+        "rows": [
+          [
+            "Xiaomi Pad 5 (2021)",
+            "21051182G",
+            "11.0\" (16:10)",
+            "254.69 × 166.25 × 6.85",
+            "Isla trasera alargada y pines en el canto"
+          ],
+          [
+            "Xiaomi Pad 6 (2023)",
+            "23043RP34G",
+            "11.0\" (16:10)",
+            "253.95 × 165.18 × 6.51",
+            "Isla rectangular redondeada y 3 pines traseros"
+          ],
+          [
+            "Xiaomi Pad 7 / 7 Pro",
+            "2410CRP4CG / 24091RPADG",
+            "11.2\" (3:2)",
+            "251.22 × 173.42 × 6.18",
+            "Módulo cuadrado y chasis más ancho (3:2)"
+          ],
+          [
+            "Redmi Pad (2022)",
+            "22081283G",
+            "10.61\" (5:3)",
+            "250.38 × 157.98 × 7.05",
+            "Cuerpo más compacto, sin jack ni pines pogo"
+          ],
+          [
+            "Redmi Pad SE (2023)",
+            "23073RPBFG",
+            "11.0\" (16:10)",
+            "255.53 × 167.08 × 7.36",
+            "Cámara pequeña ovalada, jack 3.5 mm y microSD"
+          ],
+          [
+            "Redmi Pad Pro (2024)",
+            "2405CRPFDG",
+            "12.1\" (16:10)",
+            "280.00 × 181.85 × 7.52",
+            "Dos anillos traseros grandes y jack 3.5 mm"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diferencias-visuales-en-el-modulo-de-camara",
+      "heading": "Diferencias visuales por detrás: módulo de cámara y acabados",
+      "level": 2,
+      "paragraphs": [
+        "Si no tienes la caja a mano, dale la vuelta a la tablet y mira la esquina superior izquierda. La Xiaomi Pad 5 lleva una cápsula vertical alargada; la Pad 6 adopta una isla rectangular algo más ancha, y la Pad 7 cambia a un bloque cuadrado muy definido.",
+        "En la gama Redmi también hay pistas claras: la Redmi Pad original monta un rectángulo sencillo, la Redmi Pad SE reduce la lente a un óvalo discreto casi al ras y la Redmi Pad Pro destaca con dos anillos circulares grandes para sensor y flash."
+      ],
+      "bullets": [
+        "Módulo cuadrado: Xiaomi Pad 7 o Pad 7 Pro.",
+        "Doble anillo circular: Redmi Pad Pro (12.1\").",
+        "Lente discreta con jack de auriculares: Redmi Pad SE (11\")."
+      ]
+    },
+    {
+      "id": "pines-pogo-jack-y-ranura-microsd",
+      "heading": "Pines pogo, puerto de auriculares y ranura microSD como delatores",
+      "level": 2,
+      "paragraphs": [
+        "Examinar los bordes evita confundir una Redmi Pad SE con una Xiaomi Pad 5 o 6 de 11 pulgadas. Ninguna Xiaomi Pad de las series 5, 6 o 7 trae puerto jack de 3.5 mm ni bandeja microSD.",
+        "En cambio, la Redmi Pad SE y la Redmi Pad Pro sí conservan jack de auriculares y ranura microSD. Además, la Xiaomi Pad 5 coloca sus pines de teclado en el canto inferior, mientras que las Pad 6, Pad 7 y Redmi Pad Pro los llevan en la espalda."
+      ],
+      "callout": {
+        "label": "Ojo con los modelos de tamaño especial",
+        "text": "Existen también la Redmi Pad SE 8.7 (211.58 × 125.48 mm) y la Xiaomi Pad 6S Pro 12.4 (278.70 × 191.58 mm); comprueba la diagonal antes de pedir una funda."
+      }
+    },
+    {
+      "id": "impacto-en-medidas-y-compatibilidad-de-fundas",
+      "heading": "Por qué las medidas impiden intercambiar fundas y protectores",
+      "level": 2,
+      "paragraphs": [
+        "Quien busca compatibilidad para diferenciar xiaomi pad 5 6 7 redmi suele asumir que dos tablets de «11 pulgadas» usan el mismo molde. No es así: la Xiaomi Pad 7 pasa a formato 3:2, quedando 2.73 mm más corta y 8.24 mm más ancha que la Pad 6.",
+        "Incluso entre la Pad 5 y la Pad 6 —ambas 16:10— cambia el grosor (6.85 frente a 6.51 mm), la botonera superior y la posición de altavoces. Tampoco las micas o cristales templados se comparten entre modelos."
+      ],
+      "bullets": [
+        "Único par intercambiable: Xiaomi Pad 7 y 7 Pro (251.22 × 173.42 × 6.18 mm).",
+        "No compartidas: Pad 5, Pad 6, Redmi Pad, Redmi Pad SE y Redmi Pad Pro.",
+        "Bolsas tipo sleeve: única opción reutilizable con margen interior."
+      ]
+    },
+    {
+      "id": "consejos-para-comprar-funda-sin-devoluciones",
+      "heading": "Cómo elegir tu estuche en Amazon sin equivocarte de generación",
+      "level": 2,
+      "paragraphs": [
+        "Para evitar errores en fundas xiaomi pad al comprar en línea, desconfía de anuncios que mezclan «Xiaomi Pad / Redmi Pad 11 pulgadas» en el mismo título. Si buscas delgadez magnética para la serie reciente, la Xiaomi Pad 7 Cover encaja sin añadir bordes.",
+        "Si prefieres esquinas protegidas y ranura para stylus, la Dux Ducis Domo funciona muy bien eligiendo el código exacto de tu equipo en el selector. Revisa siempre la tabla de arriba antes de pagar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿La funda de la Xiaomi Pad 7 sirve para la Xiaomi Pad 7 Pro?",
+      "answer": "Sí. Tanto la Xiaomi Pad 7 (2410CRP4CG) como la Pad 7 Pro (24091RPADG) comparten exactamente 251.22 × 173.42 × 6.18 mm, idéntico módulo de cámara cuadrado, botonera y ubicación de pines pogo."
+    },
+    {
+      "question": "¿Puedo usar una funda de Xiaomi Pad 6 en una Redmi Pad SE?",
+      "answer": "No. Aunque ambas son de 11 pulgadas 16:10, la Redmi Pad SE mide 255.53 × 167.08 × 7.36 mm frente a los 253.95 × 165.18 × 6.51 mm de la Pad 6, y cambian cámara, botones y jack de 3.5 mm."
+    },
+    {
+      "question": "¿Cómo sé si mi tablet es una Redmi Pad original o una Redmi Pad SE?",
+      "answer": "La Redmi Pad original (22081283G) tiene pantalla de 10.61 pulgadas, mide 250.38 × 157.98 mm y carece de puerto de auriculares. La Redmi Pad SE (23073RPBFG) sube a 11 pulgadas (255.53 × 167.08 mm) e incorpora conector jack de 3.5 mm."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-xiaomi-pad-7-y-7-pro",
+    "mejores-fundas-redmi-pad-pro-y-redmi-pad-se",
+    "xiaomi-pad-7-keyboard-oficial-analisis",
+    "sirve-funda-xiaomi-pad-6-para-xiaomi-pad-7"
+  ]
+}

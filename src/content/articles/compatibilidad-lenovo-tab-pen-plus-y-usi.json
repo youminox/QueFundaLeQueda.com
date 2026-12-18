@@ -1,0 +1,214 @@
+{
+  "id": 203,
+  "slug": "compatibilidad-lenovo-tab-pen-plus-y-usi",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fundas-lenovo-huawei",
+  "title": "Lenovo Tab Pen Plus vs Precision Pen 2 y USI",
+  "metaDescription": "Guía práctica sobre lenovo tab pen plus compatibilidad. Respuesta directa con medidas exactas en milímetros, códigos de modelo y consejos para evitar.",
+  "primaryKeyword": "lenovo tab pen plus compatibilidad",
+  "secondaryKeywords": [
+    "lenovo tab pen plus compatibilidad guia",
+    "lenovo tab pen plus compatibilidad medidas",
+    "compatibilidad lenovo tab pen plus compatibilidad",
+    "evitar errores fundas lenovo huawei"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "Lenovo Tab M11 (TB330FU), Tab K11, Tab P12 (TB370FU), Tab Plus y Tab M10 5G vs Tab P11 Gen 2 (TB350FU), Tab M10 Plus 3ª Gen (TB125FU/TB128FU) y Chromebooks IdeaPad Duet",
+    "modelCodes": "AP500U / AP501U (Tab Pen Plus) · ZG38C04470 (Precision Pen 2) · AP400U (Tab Pen) · USI Pen 2",
+    "screenSize": "10.61\" / 11.0\" / 11.5\" / 12.7\" / 13.3\"",
+    "dimensionsMm": "158 × 9,13 mm (Tab Pen Plus) · 150 × 9,65 mm (Precision Pen 2) · 137,3–157,6 × 9,5 mm (USI Pen 2)",
+    "keyAlert": "No comparten protocolo: Tab Pen Plus usa LPP 2.0 + Bluetooth, Precision Pen 2 usa WGP/AES 2.0/MPP 2.0 y los IdeaPad Duet exigen USI 1.0/2.0. Sus diámetros de 9,1 a 9,7 mm también condicionan la funda."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-25",
+  "publishedAt": "2027-03-25",
+  "updatedAt": "2027-03-25",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La lenovo tab pen plus compatibilidad (referencias AP500U y AP501U) se limita a tablets Lenovo Android con protocolo LPP 2.0 y Bluetooth, como Tab M11 (TB330FU), Tab K11, Tab P12 (TB370FU), Tab Plus y Tab M10 5G. No funciona en modelos anteriores como Tab P11 Gen 2 (TB350FU) o M10 Plus 3ª Gen (TB125FU), que exigen Precision Pen 2 (WGP/AES 2.0), ni en Chromebooks IdeaPad Duet basados en USI.",
+  "products": [
+    {
+      "name": "Lenovo Tab Pen Plus (AP500U / AP501U)",
+      "badge": "Oficial LPP 2.0",
+      "bestFor": "Usuarios de Lenovo Tab M11 (TB330FU), Tab K11, Tab P12 (TB370FU) o Tab Plus que quieren inclinación y carga USB-C",
+      "compatibility": "Lenovo Tab M11 (TB330FU), Tab K11 / K11 Plus, Tab P12 (TB370FU, no Pro), Tab Plus y Tab M10 5G",
+      "material": "Cuerpo cilíndrico ligero acabado mate con botón lateral único y punta reemplazable",
+      "weight": "14 g (158 × 9,13 mm)",
+      "priceRange": "35–55 € / $38–$59",
+      "keySpecs": [
+        "4.096 niveles de presión, detección de inclinación y rechazo de palma",
+        "Batería de 80 mAh recargable por USB-C con hasta 35 horas de autonomía",
+        "Emparejamiento Bluetooth con alerta antipérdida y control remoto de presentaciones"
+      ],
+      "pros": [
+        "Carga rápida USB-C sin depender de pilas AAAA difíciles de encontrar",
+        "Cuerpo muy ligero de 14 g cómodo para apuntes largos"
+      ],
+      "cons": [
+        "Incompatible con Tab P11 Gen 2, M10 Plus 3ª Gen y Chromebooks USI",
+        "Solo integra un botón físico frente a los dos del Precision Pen 2"
+      ],
+      "analysis": "El Lenovo Tab Pen Plus (AP500U/AP501U) es el lápiz indicado si tu tablet pertenece a la generación LPP 2.0 lanzada desde 2023. Su cuerpo de 158 × 9,13 mm y 14 gramos encaja en la mayoría de fundas con canal lateral de la Tab M11 y Tab P12, y su puerto USB-C evita cargar con pilas AAAA.",
+      "queryES": "Lenovo Tab Pen Plus AP500U AP501U",
+      "queryUS": "Lenovo Tab Pen Plus AP500U AP501U"
+    },
+    {
+      "name": "Metapen M2 (Lápiz Activo MPP 2.0)",
+      "badge": "Solo equipos MPP 2.0",
+      "bestFor": "Portátiles convertibles Windows como Lenovo ThinkPad Yoga / IdeaPad Flex con MPP 2.0 o Microsoft Surface (NO tablets Android)",
+      "compatibility": "Equipos Windows con protocolo Microsoft Pen Protocol (MPP 2.0); incompatible con Lenovo Tab M11, Tab P12 y Chromebooks USI",
+      "material": "Aleación de aluminio anodizado con doble botón lateral y borrador superior",
+      "weight": "16 g",
+      "priceRange": "28–38 € / $29–$39",
+      "keySpecs": [
+        "Protocolo exclusivo MPP 2.0 con 4.096 niveles de presión e inclinación",
+        "Carga USB-C rápida con autonomía cercana a 100 horas",
+        "Fijación magnética diseñada para marcos compatibles Surface"
+      ],
+      "pros": [
+        "Excelente relación calidad-precio en convertibles Windows que usen MPP 2.0",
+        "Botón superior con función de goma de borrar directa"
+      ],
+      "cons": [
+        "No responde en absoluto en tablets Android Lenovo Tab M11, P11 ni P12",
+        "Su cuerpo con cara plana imantada no siempre encaja en ranuras redondas Lenovo"
+      ],
+      "analysis": "El Metapen M2 aparece con frecuencia en búsquedas de Amazon junto a lápices Lenovo, pero conviene evitar confusiones: habla únicamente el protocolo MPP 2.0 de Microsoft. Funciona en ciertos 2 en 1 Windows de Lenovo con pantalla MPP, pero la pantalla de una Tab M11 o Tab P12 ni siquiera detectará el puntero.",
+      "queryES": "Metapen M2 lapiz MPP 2.0",
+      "queryUS": "Metapen M2 stylus MPP 2.0"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-todos-los-lapices-lenovo-son-compatibles",
+      "heading": "Por qué no todos los lápices Lenovo funcionan en todas sus tablets",
+      "level": 2,
+      "paragraphs": [
+        "Quien busca información sobre lenovo tab pen plus compatibilidad suele descubrir que compartir marca en la caja no garantiza que el stylus escriba en pantalla. Cada lápiz activo dialoga con el digitalizador del panel mediante una frecuencia concreta; si el protocolo del lápiz y el chip táctil no coinciden, la pantalla ignora el trazo.",
+        "En Lenovo conviven cuatro familias distintas: LPP 2.0 en tablets Android recientes (Tab Pen Plus AP500U/AP501U y Tab Pen AP400U), el trío WGP/AES 2.0/MPP 2.0 de generaciones previas (Precision Pen 2 ZG38C04470) y el estándar USI 1.0/2.0 reservado para Chromebooks IdeaPad Duet."
+      ],
+      "bullets": [
+        "LPP 2.0 + Bluetooth: Tab M11 (TB330FU), Tab K11, Tab P12 (TB370FU) y Tab Plus.",
+        "WGP / AES 2.0: Tab P11 (TB-J606F), Tab P11 Gen 2 (TB350FU) y M10 Plus 3ª Gen (TB125FU/TB128FU).",
+        "USI 1.0 / 2.0: exclusivo de ChromeOS en IdeaPad Duet, Duet 3 y Duet 5."
+      ]
+    },
+    {
+      "id": "tabla-comparativa-protocolos-y-medidas-stylus-lenovo",
+      "heading": "Tabla maestra: protocolos, medidas en milímetros y compatibilidad exacta",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar un recambio o elegir una funda con portalápiz, cruza el código de tu tablet con la referencia del stylus y sus medidas. Medio milímetro de diferencia basta para impedir cerrar una presilla rígida o hacer que el lápiz resbale.",
+        "Esta tabla reúne los datos oficiales de tamaño, alimentación y compatibilidad para distinguir el Lenovo Tab Pen Plus frente al Tab Pen básico, Precision Pen 2, USI Pen 2 y un lápiz MPP 2.0 como el Metapen M2."
+      ],
+      "table": {
+        "caption": "Comparativa técnica de Lenovo Tab Pen Plus, Precision Pen 2, USI Pen 2 y Metapen M2",
+        "headers": [
+          "Lápiz y código",
+          "Protocolo",
+          "Medidas y peso",
+          "Alimentación",
+          "Tablets compatibles principales"
+        ],
+        "rows": [
+          [
+            "Lenovo Tab Pen Plus (AP500U / AP501U)",
+            "LPP 2.0 + Bluetooth",
+            "158 × 9,13 mm · ~14 g",
+            "USB-C (80 mAh, ~35 h)",
+            "Tab M11 (TB330FU), Tab K11, Tab P12 (TB370FU), Tab Plus"
+          ],
+          [
+            "Lenovo Tab Pen (AP400U)",
+            "LPP 2.0 básico",
+            "~158 × 9,2 mm · ~16 g",
+            "Pila AAAA",
+            "Tab M11 (TB330FU / TB330XU), Tab K11 LTE"
+          ],
+          [
+            "Lenovo Precision Pen 2 (ZG38C04470)",
+            "WGP / AES 2.0 / MPP 2.0",
+            "150 × 9,65 mm · 15–19 g",
+            "USB-C (60 mAh, ~200 h)",
+            "Tab P11 Gen 2 (TB350FU), M10 Plus 3ª Gen (TB125FU/TB128FU)"
+          ],
+          [
+            "Lenovo USI Pen 2",
+            "USI 2.0",
+            "137,3–157,6 × 9,5 mm · ~16,5 g",
+            "1× pila AAAA",
+            "IdeaPad Duet Chromebook, Duet 3 y Duet 5"
+          ],
+          [
+            "Metapen M2",
+            "MPP 2.0 exclusivo",
+            "149 × 9,0 mm · ~16 g",
+            "USB-C (~100 h)",
+            "Convertibles Windows MPP (ThinkPad Yoga) y Surface; NO Android Tab"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "lenovo-tab-pen-plus-frente-a-precision-pen-2",
+      "heading": "Lenovo Tab Pen Plus vs Precision Pen 2: diferencias reales de uso",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos ofrecen 4.096 niveles de presión, inclinación y carga USB-C, el Precision Pen 2 (ZG38C04470) y el Tab Pen Plus (AP500U/AP501U) no son intercambiables en las tablets actuales. El Precision Pen 2 soporta WGP, AES 2.0 y MPP 2.0, alcanza hasta 200 horas de autonomía e integra dos botones físicos.",
+        "El Tab Pen Plus adopta LPP 2.0 con Bluetooth para emparejamiento rápido, alerta antipérdida y control de diapositivas. Pesa unos 14 gramos frente a los 15–19 gramos del Precision Pen 2, mide 158 mm frente a 150 mm y ofrece unas 35 horas por carga."
+      ],
+      "callout": {
+        "label": "Ojo con Tab P12 y Tab P12 Pro",
+        "text": "La Lenovo Tab P12 estándar (TB370FU de 12,7\") usa el Tab Pen Plus (AP500U/AP501U), mientras que la Tab P12 Pro (TB-Q706F) exigía el Precision Pen 3. Confirma siempre el código TB antes de comprar."
+      }
+    },
+    {
+      "id": "usi-pen-y-la-trampa-de-los-lapices-mpp-en-amazon",
+      "heading": "Qué lugar ocupa USI y el error común con lápices MPP como Metapen M2",
+      "level": 2,
+      "paragraphs": [
+        "El estándar USI (Universal Stylus Initiative) permite compartir lápiz entre Chromebooks compatibles. Si tienes una Lenovo IdeaPad Duet 3 o Duet 5 con ChromeOS, necesitas un lápiz USI 1.0 o USI 2.0 como el Lenovo USI Pen 2; un Tab Pen Plus no escribirá sobre su panel.",
+        "Algo similar pasa con lápices MPP 2.0 populares en Amazon como el Metapen M2. Como el Precision Pen 2 menciona MPP 2.0, muchos creen que sirve en tablets Android Lenovo recientes, pero la Tab M11 (TB330FU) y la Tab P12 (TB370FU) solo aceptan LPP 2.0."
+      ]
+    },
+    {
+      "id": "como-afectan-las-medidas-al-elegir-funda-con-portalapiz",
+      "heading": "Cómo influyen los milímetros del stylus al elegir funda y evitar devoluciones",
+      "level": 2,
+      "paragraphs": [
+        "Con 158 mm de largo y 9,13 mm de diámetro, el Tab Pen Plus cabe bien en canales laterales de fundas diseñadas para Tab M11 (255,3 mm) o Tab P12 (293,4 mm), pero puede forzar presillas estrechas pensadas para lápices cortos de 137 mm.",
+        "Al comparar estuches en Amazon —tanto para Lenovo Tab como para alternativas Huawei MatePad—, verifica que el hueco interior acepte al menos 9,5 mm de grosor y que la tapa magnética no pulse el botón lateral."
+      ],
+      "bullets": [
+        "El canal de TPU debe admitir 158 mm de largo y ~9,2–9,7 mm de diámetro.",
+        "En Tab M11, Tab Pen (AP400U) y Tab Pen Plus (AP500U) comparten el mismo tamaño de ranura."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El Lenovo Tab Pen Plus (AP500U) sirve para la Lenovo Tab M11 (TB330FU)?",
+      "answer": "Sí. Aunque muchas Lenovo Tab M11 incluyen de serie el Lenovo Tab Pen básico (AP400U con pila AAAA), el chasis TB330FU es compatible oficialmente con el protocolo LPP 2.0 del Lenovo Tab Pen Plus (AP500U y AP501U), sumando carga rápida por USB-C, inclinación y emparejamiento Bluetooth."
+    },
+    {
+      "question": "¿Puedo usar un lápiz USI 2.0 en una Lenovo Tab P12 o Tab M11?",
+      "answer": "No. Las tablets Android como Lenovo Tab M11 (TB330FU) y Tab P12 (TB370FU) utilizan el protocolo propietario LPP 2.0 de Lenovo, no el estándar universal USI de ChromeOS. Los lápices USI 1.0 y USI 2.0 quedan reservados para Chromebooks como la gama Lenovo IdeaPad Duet."
+    },
+    {
+      "question": "¿Funciona el Metapen M2 en una tablet Android Lenovo en lugar del Precision Pen 2?",
+      "answer": "No en tablets Android como Tab M11, Tab P11 Gen 2 o Tab P12. El Metapen M2 utiliza exclusivamente Microsoft Pen Protocol (MPP 2.0), pensado para equipos Windows como Surface o ciertos portátiles Lenovo Yoga/Flex 2 en 1, pero no es reconocido por los digitalizadores Android de Lenovo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-lenovo-tab-m11",
+    "mejores-fundas-huawei-matepad-11-5-papermatte",
+    "moko-vs-fintie-fundas-tablets-comparativa",
+    "mejores-fundas-economicas-menos-de-20-euros"
+  ],
+  "wordCount": 1435,
+  "readTime": "7 min de lectura"
+}

@@ -1,0 +1,204 @@
+{
+  "id": 128,
+  "slug": "montar-setup-lectura-cama-kindle-brazo-pasapaginas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "teclados-y-soportes",
+  "title": "Cómo Montar tu Setup de Lectura en la Cama",
+  "metaDescription": "Guía práctica sobre setup lectura cama kindle. Respuesta directa con medidas exactas en milímetros, códigos de modelo y consejos para evitar errores.",
+  "primaryKeyword": "setup lectura cama kindle",
+  "secondaryKeywords": [
+    "setup lectura cama kindle guia",
+    "setup lectura cama kindle medidas",
+    "compatibilidad setup lectura cama kindle",
+    "evitar errores teclados y soportes"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "Kindle Paperwhite 11.ª/12.ª gen, Kindle Colorsoft, Kindle Básico 11.ª gen y Kobo",
+    "modelCodes": "SA568B, M2L3EK, SA59CP, RS23CV / C2V2L3",
+    "screenSize": "6\" a 7\"",
+    "dimensionsMm": "Brazo ~914 mm · Mordaza 0–70 mm · Pinza 120–215 mm · Clip RF ≤13.5 mm",
+    "keyAlert": "El Kindle Básico (108.6 mm de ancho) es más estrecho que el mínimo de muchas pinzas (120 mm); sujétalo por su lado largo (157.8 mm) o con funda rígida."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-06",
+  "publishedAt": "2027-02-06",
+  "updatedAt": "2027-02-06",
+  "readTime": "6 min de lectura",
+  "wordCount": 1181,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para montar un setup de lectura manos libres en la cama combina dos accesorios compatibles en milímetros: un brazo cuello de cisne con mordaza acorde a tu cabecero (0–70 mm en el Lamicall Gooseneck) y un pasapáginas por radiofrecuencia como el SYUKUYU RF, que admite hasta 13.5 mm de grosor sin requerir Bluetooth. Ajusta los márgenes del Kindle para que el clip no tape texto.",
+  "products": [
+    {
+      "name": "SYUKUYU RF Page Turner",
+      "badge": "Pasapáginas RF Sin Bluetooth",
+      "bestFor": "Pasar páginas bajo las mantas en cualquier Kindle con pantalla capacitiva",
+      "compatibility": "Kindle Paperwhite 11.ª/12.ª gen (M2L3EK, SA568B), Colorsoft (SA59CP), Básico (RS23CV/C2V2L3) y Kobo",
+      "material": "Policarbonato ligero con contacto de silicona conductiva",
+      "weight": "Pinza ~32 mm · grosor máximo admitido 13.5 mm",
+      "priceRange": "18–26 € / $19–$27",
+      "keySpecs": [
+        "Radiofrecuencia RF sin necesidad de Bluetooth",
+        "Carga por USB-C y apertura de clip hasta 13.5 mm"
+      ],
+      "pros": [
+        "Funciona al instante en Kindle (sin bloqueos de Bluetooth)",
+        "Botón silencioso cómodo bajo el edredón"
+      ],
+      "cons": [
+        "Un solo clip únicamente avanza página",
+        "Fundas mayores de 13.5 mm requieren abrir la tapa"
+      ],
+      "analysis": "El SYUKUYU RF supera la restricción de Kindle frente a mandos Bluetooth mediante un receptor físico por radiofrecuencia. Su mordaza de 13.5 mm encaja sobre cualquier Paperwhite con carcasa trasera fina y permite pasar páginas con un clic silencioso.",
+      "queryES": "SYUKUYU RF pasapaginas remoto Kindle Paperwhite",
+      "queryUS": "SYUKUYU RF Remote Control Page Turner Kindle"
+    },
+    {
+      "name": "Lamicall Gooseneck",
+      "badge": "Brazo Flexible 914 mm",
+      "bestFor": "Suspender el Kindle sobre la almohada sin fatiga de muñecas ni cuello",
+      "compatibility": "Dispositivos de 4.7\" a 11\" (pinza ~120–215 mm y grosor hasta 15 mm)",
+      "material": "Aleación de aluminio y magnesio con mordaza acolchada",
+      "weight": "Largo ~914 mm (36\") · mordaza de mueble 0–70 mm",
+      "priceRange": "20–28 € / $22–$29",
+      "keySpecs": [
+        "Mordaza regulable de 0 a 70 mm para cabeceros o mesitas",
+        "Pinza giratoria 360° de 120 a 215 mm"
+      ],
+      "pros": [
+        "Sostiene sin ceder los 205–214 g de un Paperwhite",
+        "Gomas protectoras que evitan arañar madera o metal"
+      ],
+      "cons": [
+        "El Kindle Básico (108.6 mm) exige sujetarlo en horizontal",
+        "No abre en cabeceros tapizados de más de 70 mm"
+      ],
+      "analysis": "Con unos 914 mm de cuello de cisne, el Lamicall Gooseneck mantiene estables los 205–219 g de un Paperwhite o Colorsoft. Solo debes verificar dos cotas: mueble de hasta 70 mm y lector de al menos 120 mm entre garras.",
+      "queryES": "Lamicall soporte brazo cuello cisne tablet cama Kindle",
+      "queryUS": "Lamicall Gooseneck Tablet Holder bed Kindle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-necesitas-clip-rf-y-no-mando-bluetooth",
+      "heading": "Por qué un Kindle exige pasapáginas RF y no un anillo Bluetooth",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al montar un setup de lectura en la cama es comprar un anillo Bluetooth pensado para móviles o iPad. Aunque el Kindle incluye radio Bluetooth, Amazon la limita a auriculares para audiolibros y bloquea controles externos de paso de página.",
+        "Por eso necesitas un disparador por radiofrecuencia (RF) con clip capacitivo como el SYUKUYU. El receptor se engancha al marco del lector y simula el toque de un dedo cada vez que pulsas el mando a distancia, funcionando incluso tapado bajo las mantas."
+      ],
+      "bullets": [
+        "Compatible con todos los Kindle táctiles modernos sin emparejamiento ni apps.",
+        "Un único clip ejecuta una sola acción (avanzar o retroceder según el lado)."
+      ]
+    },
+    {
+      "id": "medidas-exactas-modelos-kindle-y-encaje-pinza",
+      "heading": "Medidas exactas de cada Kindle frente al brazo y al clip pasapáginas",
+      "level": 2,
+      "paragraphs": [
+        "Los Kindle Paperwhite de 11.ª generación (M2L3EK, 174.2 × 124.6 × 8.1 mm) y 12.ª generación (SA568B, 176.7 × 127.6 × 7.8 mm), además del Colorsoft (SA59CP, 176.7 × 127.6 × 7.83 mm), superan los 120 mm mínimos de la pinza Lamicall en vertical.",
+        "En cambio, el Kindle Básico de 11.ª generación (RS23CV / C2V2L3) mide 157.8 × 108.6 × 8.0 mm. Sus 108.6 mm de ancho quedan por debajo del mínimo de 120 mm; basta girar el cabezal 90 grados para agarrarlo por su alto de 157.8 mm."
+      ],
+      "table": {
+        "caption": "Compatibilidad dimensional entre Kindle, brazo Lamicall (120–215 mm) y clip SYUKUYU (≤13.5 mm)",
+        "headers": [
+          "Modelo y código",
+          "Medidas (mm)",
+          "Peso",
+          "Encaje en pinza 120–215 mm",
+          "Margen para clip ≤13.5 mm"
+        ],
+        "rows": [
+          [
+            "Kindle Paperwhite 12.ª gen (SA568B)",
+            "176.7 × 127.6 × 7.8 mm",
+            "214 g",
+            "Directo en vertical y horizontal",
+            "Hasta 5.7 mm de funda"
+          ],
+          [
+            "Kindle Paperwhite 11.ª gen (M2L3EK)",
+            "174.2 × 124.6 × 8.1 mm",
+            "205 g",
+            "Directo en vertical y horizontal",
+            "Hasta 5.4 mm de funda"
+          ],
+          [
+            "Kindle Colorsoft (SA59CP)",
+            "176.7 × 127.6 × 7.83 mm",
+            "219 g",
+            "Directo en vertical y horizontal",
+            "Hasta 5.6 mm de funda"
+          ],
+          [
+            "Kindle Básico 11.ª gen (RS23CV / C2V2L3)",
+            "157.8 × 108.6 × 8.0 mm",
+            "158 g",
+            "Agarrar por alto (157.8 mm)",
+            "Hasta 5.5 mm de funda"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "anclaje-del-brazo-cabecero-y-ergonomia-cuello-cisne",
+      "heading": "Dónde anclar la mordaza y cómo doblar el brazo para evitar rebotes",
+      "level": 2,
+      "paragraphs": [
+        "Mide siempre el grosor de tu cabecero antes de comprar. La mordaza del Lamicall Gooseneck abre de 0 a 70 mm: ajusta bien en madera, somier metálico o mesitas de noche, pero no abraza cabeceros acolchados de 90 a 120 mm.",
+        "Evita estirar los 914 mm del cuello de cisne en línea recta o rebotará en cada cambio de página. Dóblalo formando una «S» suave cerca de la base, ubica la pantalla a 40–50 cm de los ojos y ligeramente inclinada hacia abajo para relajar las cervicales."
+      ],
+      "callout": {
+        "label": "Alternativa para cabecero grueso",
+        "text": "Si tu cabecero supera los 70 mm, fija la mordaza al borde lateral de la mesita de noche o al bastidor de la cama y arquea el brazo hacia la almohada."
+      }
+    },
+    {
+      "id": "ajuste-de-margenes-funda-y-colocacion-del-clip",
+      "heading": "Cómo colocar el clip pasapáginas y ajustar márgenes sin tapar texto",
+      "level": 2,
+      "paragraphs": [
+        "La almohadilla conductiva del clip invade entre 7 y 10 mm desde el borde exterior hacia la pantalla activa. Con márgenes estrechos en un Paperwhite de marco fino, tapará las últimas letras de cada línea.",
+        "Abre Aa > Disposición > Márgenes dentro de cualquier libro y selecciona el margen medio o amplio para liberar esa franja. Comprueba además que Kindle más funda trasera no superen los 13.5 mm; una carcasa TPU de 1.5 mm funciona mejor que una tapa plegada gruesa."
+      ],
+      "bullets": [
+        "Fija el clip en el tercio inferior derecho, separado de las garras del brazo.",
+        "Evita que el imán de cierre de una funda tipo libro roce el respaldo del clip."
+      ]
+    },
+    {
+      "id": "errores-comunes-en-setup-lectura-nocturna",
+      "heading": "Errores típicos que arruinan la comodidad del setup en la cama",
+      "level": 2,
+      "paragraphs": [
+        "Instalar la base justo detrás de la cabeza obliga a doblar el brazo en ángulo cerrado y sobrecarga la rosca inferior. Anclarlo 25 o 30 cm hacia un lateral reparte mejor la palanca y permite apartar el Kindle de un toque antes de dormir.",
+        "También conviene vigilar que las mordazas de la pinza no presionen el botón de encendido ni tapen el puerto USB-C inferior. Dejar el conector libre te permite recargar el lector sin desmontar el soporte."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El pasapáginas SYUKUYU RF funciona con cualquier Kindle sin Wi-Fi ni Bluetooth?",
+      "answer": "Sí. Este sistema usa radiofrecuencia propia entre el mando de mano y el receptor sujeto a la pantalla. No requiere Wi-Fi, Bluetooth ni ajustes en el Kindle, por lo que funciona en Básico, Paperwhite, Colorsoft, Oasis y Kobo."
+    },
+    {
+      "question": "¿Puedo usar el setup con una funda tipo libro puesta en el Kindle?",
+      "answer": "Depende del grosor total. El clip RF admite hasta 13.5 mm y la pinza Lamicall unos 15 mm. Con carcasa trasera fina (10–11 mm totales) ajusta sin problema; con tapa gruesa doblada detrás superarás el límite y tocará abrirla."
+    },
+    {
+      "question": "¿Sirve el brazo Lamicall Gooseneck para un Kindle Scribe o una tablet grande?",
+      "answer": "El modelo estándar cubre de 4.7\" a 11\" (máximo ~215 mm entre garras). Mientras un Paperwhite (205–214 g) queda firme, un Kindle Scribe de 10.2\" (433 g) o un iPad de 13\" provocan cabeceo constante; para ellos conviene un brazo articulado rígido con resortes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-con-teclado-ipad-calidad-precio",
+    "mejores-fundas-acolchadas-sleeves-y-soportes-tablet",
+    "lamicall-soporte-aluminio-gooseneck-analisis",
+    "logitech-keys-to-go-2-analisis-opiniones"
+  ]
+}

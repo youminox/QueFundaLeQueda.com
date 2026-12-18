@@ -1,0 +1,210 @@
+{
+  "id": 80,
+  "slug": "diferencia-smart-connector-vs-teclado-bluetooth",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "teclados-y-soportes",
+  "title": "Smart Connector vs Bluetooth en Fundas Teclado",
+  "metaDescription": "Guía práctica sobre smart connector vs bluetooth teclado. Respuesta directa con medidas exactas en milímetros, códigos de modelo y consejos para evitar.",
+  "primaryKeyword": "smart connector vs bluetooth teclado",
+  "secondaryKeywords": [
+    "smart connector vs bluetooth teclado guia",
+    "smart connector vs bluetooth teclado medidas",
+    "compatibilidad smart connector vs bluetooth teclado",
+    "evitar errores teclados y soportes"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "iPad Pro M4, iPad Air M2/M3, iPad 10/11 A16, Galaxy Tab S9/S10 y Xiaomi Pad 6/7",
+    "modelCodes": "A2836, A2925, A2902, A3266, A2696, A3354 / SM-X710, SM-X820 / 25010RP30G",
+    "screenSize": "10.9\" a 14.6\"",
+    "dimensionsMm": "3 pines magnéticos planos (~1.5–2 mm de paso); iPad Pro M4 5.3/5.1 mm vs Air 6.1 mm",
+    "keyAlert": "Una funda con Smart Connector de iPad Air/Pro lleva los pines detrás y no funciona jamás en un iPad 10/11 A16, que los ubica en el lateral."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-07",
+  "publishedAt": "2027-01-07",
+  "updatedAt": "2027-01-07",
+  "readTime": "6 min de lectura",
+  "wordCount": 1172,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Smart Connector (o los Pogo Pins en Samsung y Xiaomi) transmite energía y datos por contacto magnético: prescinde de batería propia, no requiere emparejamiento y responde sin retardo. Un teclado Bluetooth lleva batería USB-C de 500–800 mAh, suma 150–300 g y puede perder el primer toque al despertar, pero cuesta menos y funciona separado de la tablet.",
+  "products": [
+    {
+      "name": "Logitech Combo Touch",
+      "badge": "Smart Connector Desmontable",
+      "bestFor": "Escribir sin cargar el teclado y desmontarlo al instante para dibujar o leer",
+      "compatibility": "iPad 10/11 A16 (A2696, A3354), Air 11\"/13\" M2-M3 (A2902, A3266) y Pro M4 (A2836, A2925)",
+      "material": "Tejido técnico o acabado suave y carcasa TPU/PC",
+      "weight": "474 g (Pro 11\" M4) / 495 g (Air 11\") / 572 g (iPad 10/A16)",
+      "priceRange": "139–249 € / $149–$259",
+      "keySpecs": [
+        "Alimentación y datos por los 3 pines del Smart Connector",
+        "Sin batería interna ni carga independiente"
+      ],
+      "pros": [
+        "Conexión instantánea sin Bluetooth",
+        "Trackpad preciso y bordes protegidos"
+      ],
+      "cons": [
+        "No funciona separado de los pines",
+        "Exige SKU exacto por generación"
+      ],
+      "analysis": "Logitech Combo Touch aprovecha el Smart Connector oficial para ofrecer respuesta inmediata, retroiluminación automática y cero recargas, protegiendo las cuatro esquinas cuando separas el teclado.",
+      "queryES": "Logitech Combo Touch iPad teclado Smart Connector",
+      "queryUS": "Logitech Combo Touch iPad keyboard case Smart Connector"
+    },
+    {
+      "name": "ESR Rebound Keyboard",
+      "badge": "Bluetooth + Soporte 360°",
+      "bestFor": "Soporte flotante vertical y horizontal a mitad de precio frente a Apple",
+      "compatibility": "iPad Air 11\"/13\" (M2/M3 y Air 4/5) e iPad Pro 11\"/12.9\"/13\" (M1–M4 A2836, A2925)",
+      "material": "Cuero vegano, carcasa magnética de PC/TPU y brazo metálico",
+      "weight": "~760–850 g (11\") / ~1,020–1,080 g (13\")",
+      "priceRange": "115–155 € / $119–$159",
+      "keySpecs": [
+        "Bluetooth de bajo consumo con batería de 500–800 mAh",
+        "Carga USB-C independiente y giro 360°"
+      ],
+      "pros": [
+        "Funciona separado del soporte",
+        "Sujeción magnética también en vertical"
+      ],
+      "cons": [
+        "Mayor peso por la batería y bisagra",
+        "Breve retardo al despertar del reposo"
+      ],
+      "analysis": "El ESR Rebound Magnetic Keyboard 360 muestra la ventaja del Bluetooth: permite girar el iPad en vertical o separar el teclado sin perder conexión, sumando batería propia y unos 250–350 g extra.",
+      "queryES": "ESR Rebound Magnetic Keyboard 360 iPad español",
+      "queryUS": "ESR Rebound Magnetic Keyboard 360 iPad"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-smart-connector-y-pogo-pin-frente-a-bluetooth",
+      "heading": "Cómo transmiten energía y datos los pines magnéticos frente al Bluetooth",
+      "level": 2,
+      "paragraphs": [
+        "El Smart Connector de Apple —igual que los pines Pogo de tres contactos en Galaxy Tab S9 (SM-X710), Tab S10+ (SM-X820) y Xiaomi Pad 6 o 7— es una conexión eléctrica directa. Al acoplarse por imanes, tres contactos planos transmiten masa, datos y alimentación desde la propia tablet.",
+        "Una funda teclado Bluetooth elimina esos contactos físicos y monta una radio inalámbrica (Bluetooth 5.1 o 5.2) con batería interna de 500 a 800 mAh y puerto USB-C propio, enviando cada pulsación en la banda de 2.4 GHz."
+      ],
+      "bullets": [
+        "Smart Connector / Pogo Pin: sin emparejamiento y transmisión directa por pines.",
+        "Bluetooth: requiere vinculación previa y carga USB-C cada pocas semanas."
+      ]
+    },
+    {
+      "id": "comparativa-tecnica-smart-connector-vs-bluetooth",
+      "heading": "Latencia, consumo de batería y grosor: comparativa técnica directa",
+      "level": 2,
+      "paragraphs": [
+        "En el uso diario, la diferencia más notable está al despertar tras una pausa. Un teclado conectado por pines responde en cero milisegundos incluso tras diez minutos sin teclear, mientras que muchos modelos Bluetooth entran en reposo profundo y omiten la primera pulsación al reactivarse.",
+        "Sobre el consumo, el Smart Connector apenas resta entre un 1 % y un 2 % de batería por hora sin retroiluminación y cae a cero al cerrar la tapa. Aun así, el Bluetooth evita cualquier consumo directo sobre la tablet."
+      ],
+      "table": {
+        "caption": "Smart Connector / Pogo Pin frente a fundas teclado Bluetooth en uso real",
+        "headers": [
+          "Criterio técnico",
+          "Smart Connector / Pogo Pin",
+          "Funda teclado Bluetooth",
+          "Teclado Bluetooth aparte"
+        ],
+        "rows": [
+          [
+            "Latencia y despertar",
+            "Instantáneo (0 ms de reconexión)",
+            "5–25 ms; retardo breve tras reposo",
+            "5–25 ms; multidispositivo"
+          ],
+          [
+            "Batería propia",
+            "No lleva (toma ~1–2 %/h de la tablet)",
+            "Sí (500–800 mAh vía USB-C)",
+            "Sí (batería USB-C o pilas AAA)"
+          ],
+          [
+            "Peso típico (11\")",
+            "470–610 g (ej. Combo Touch 495 g)",
+            "680–850 g (ej. ESR 360 ~760 g)",
+            "200–450 g solo teclado"
+          ],
+          [
+            "Uso separado del cuerpo",
+            "No (requiere contacto de pines)",
+            "Sí, hasta ~10 metros",
+            "Sí, hasta ~10 metros"
+          ],
+          [
+            "Compatibilidad futura",
+            "Ligada al chasis y posición de pines",
+            "Ligada al molde de funda; teclado universal",
+            "Universal en iPad, Android y PC"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ubicacion-de-los-pines-y-compatibilidad-exacta-por-modelo",
+      "heading": "Dónde van los pines según tu tablet: el detalle que rompe la compatibilidad",
+      "level": 2,
+      "paragraphs": [
+        "Un error habitual es asumir que todas las fundas con Smart Connector sirven entre iPad parecidos. En los iPad Air 11\"/13\" M2 y M3 (A2902, A3266, A2898, A3268) y los iPad Pro M4 (A2836, A2925), los tres pines van detrás; además, el Pro M4 mide 5.3 mm (11\") o 5.1 mm (13\") de grosor frente a 6.1 mm del Air.",
+        "En cambio, el iPad 10 (A2696) y el iPad 11 A16 (A3354) llevan el Smart Connector en el canto lateral izquierdo (borde inferior en horizontal). Por eso, un teclado de Air o Pro nunca funciona en un iPad básico."
+      ],
+      "callout": {
+        "label": "Ojo con la posición de los 3 pines",
+        "text": "Antes de comprar una funda con pines magnéticos (Apple, Logitech, Samsung Book Cover o Xiaomi), comprueba si los tres puntos metálicos de tu tablet están en el canto lateral o en la trasera."
+      }
+    },
+    {
+      "id": "peso-ergonomia-y-versatilidad-sobre-mesa-o-regazo",
+      "heading": "Diferencias reales de peso, separación magnética y uso en escritorio",
+      "level": 2,
+      "paragraphs": [
+        "Sin batería interna ni antena, las fundas con Smart Connector ahorran entre 150 y 300 g frente a modelos Bluetooth articulados. Una Logitech Combo Touch para iPad Pro 11\" M4 pesa 474 g, mientras que la ESR Rebound 360 alcanza 760–850 g.",
+        "A cambio, el Bluetooth aporta libertad postural: permite girar la tablet en vertical (como en la ESR 360) o colocarla en un atril elevado con el teclado separado sobre la mesa."
+      ],
+      "bullets": [
+        "Pines con pie articulado: firme en escritorio amplio, más largo sobre las rodillas.",
+        "Bluetooth en voladizo: más pesado, pero muy compacto en mesas pequeñas.",
+        "Folio + teclado aparte: la combinación más ligera para uso ocasional."
+      ]
+    },
+    {
+      "id": "cuando-conviene-pagar-smart-connector-y-cuando-elegir-bluetooth",
+      "heading": "Cuándo compensa pagar por Smart Connector y cuándo es mejor un teclado Bluetooth",
+      "level": 2,
+      "paragraphs": [
+        "Merece la pena invertir en Smart Connector (o Pogo Pin oficial en Samsung y Xiaomi) si usas la tablet como portátil ligero y no quieres otro cable de carga. La respuesta instantánea del trackpad y la ausencia de desconexiones justifican su precio.",
+        "En cambio, un teclado Bluetooth conviene si buscas gastar menos de 130 €, girar la pantalla en vertical con teclado puesto o aprovechar el mismo teclado en varios dispositivos. Comprueba siempre en Amazon que incluya tecla Ñ física en español."
+      ],
+      "callout": {
+        "label": "Consejo de compra",
+        "text": "Si compras teclado Bluetooth para funda, exige distribución española (ISO-ES) y carga USB-C; para varios equipos, busca cambio multidispositivo."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Una funda con Smart Connector consume mucha batería del iPad?",
+      "answer": "No. Sin retroiluminación encendida, un teclado con Smart Connector consume en torno a un 1 % o 2 % de batería por hora de escritura continua. Con la retroiluminación al máximo el consumo sube algo más, pero se corta automáticamente en cuanto cierras la tapa o se apaga la pantalla."
+    },
+    {
+      "question": "¿Puedo usar el teclado de la Logitech Combo Touch separado del iPad?",
+      "answer": "No, porque no tiene batería ni chip Bluetooth. En cuanto desacoplas magnéticamente el teclado de los tres pines inferiores del Smart Connector, deja de recibir energía y señal, pasando automáticamente al teclado en pantalla de iPadOS."
+    },
+    {
+      "question": "¿Los teclados Bluetooth con trackpad van tan fluidos como los de Smart Connector?",
+      "answer": "En la escritura normal apenas hay diferencia tras activarse, pero en el trackpad suele notarse más fluidez y menor latencia de gestos en los modelos con Smart Connector (como Apple Magic Keyboard o Logitech Combo Touch), además de evitar cortes al despertar del reposo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-con-teclado-ipad-calidad-precio",
+    "mejores-fundas-acolchadas-sleeves-y-soportes-tablet",
+    "esr-rebound-magnetic-keyboard-360-analisis",
+    "mejores-soportes-aluminio-y-brazos-tablet"
+  ]
+}

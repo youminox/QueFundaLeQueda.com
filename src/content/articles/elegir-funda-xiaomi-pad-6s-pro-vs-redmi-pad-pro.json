@@ -1,0 +1,212 @@
+{
+  "id": 210,
+  "slug": "elegir-funda-xiaomi-pad-6s-pro-vs-redmi-pad-pro",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fundas-xiaomi-pad",
+  "title": "Xiaomi Pad 6S Pro vs Redmi Pad Pro: Chasis",
+  "metaDescription": "Guía práctica sobre diferencia xiaomi pad 6s pro redmi pro. Respuesta directa con medidas exactas en milímetros, códigos de modelo y consejos para.",
+  "primaryKeyword": "diferencia xiaomi pad 6s pro redmi pro",
+  "secondaryKeywords": [
+    "diferencia xiaomi pad 6s pro redmi pro guia",
+    "diferencia xiaomi pad 6s pro redmi pro medidas",
+    "compatibilidad diferencia xiaomi pad 6s pro redmi pro",
+    "evitar errores fundas xiaomi pad"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "Xiaomi Pad 6S Pro 12.4 y Redmi Pad Pro 12.1 (Wi-Fi / 5G / POCO Pad)",
+    "modelCodes": "24018RPACG (Pad 6S Pro) / 2405CRPFDG, 2405CRPFDL, 24074RPD2G (Redmi Pad Pro)",
+    "screenSize": "12.4\" (3:2) frente a 12.1\" (16:10)",
+    "dimensionsMm": "278.70 × 191.58 × 6.26 mm (6S Pro) vs 280.00 × 181.85 × 7.52 mm (Redmi Pro)",
+    "keyAlert": "No comparten fundas, teclados ni cristales templados: cambian casi 10 mm de ancho, el módulo de cámara, los pines Pogo y el jack de 3.5 mm."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-29",
+  "publishedAt": "2027-03-29",
+  "updatedAt": "2027-03-29",
+  "readTime": "8 min de lectura",
+  "wordCount": 1473,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Xiaomi Pad 6S Pro y la Redmi Pad Pro no comparten fundas, teclados ni protectores de pantalla. Aunque ambas superan las 12 pulgadas, la Pad 6S Pro (24018RPACG) usa pantalla 3:2 de 12.4\" y mide 278.70 × 191.58 × 6.26 mm con módulo cuadrado y pines Pogo; la Redmi Pad Pro (2405CRPFDG) lleva panel 16:10 de 12.1\" y mide 280.00 × 181.85 × 7.52 mm con doble anillo trasero y jack de 3.5 mm.",
+  "products": [
+    {
+      "name": "Xiaomi Pad 6S Pro Keyboard (Touchpad Oficial)",
+      "badge": "Teclado Pogo Pin 12.4\"",
+      "bestFor": "Propietarios de Xiaomi Pad 6S Pro (24018RPACG) que buscan trackpad, retroiluminación y conexión directa sin batería",
+      "compatibility": "Exclusivo para Xiaomi Pad 6S Pro 12.4 (24018RPACG); no encaja en Redmi Pad Pro",
+      "material": "Poliuretano exterior de alta resistencia, bisagra articulada (110°–165°) y teclas tipo tijera",
+      "weight": "535 g aprox.",
+      "priceRange": "129–159 € / $135–$165",
+      "keySpecs": [
+        "Conexión magnética directa mediante 3 pines Pogo traseros sin Bluetooth",
+        "Panel táctil integrado compatible con gestos y 78/79 teclas retroiluminadas",
+        "Se alimenta desde la tablet sin requerir carga por cable aparte"
+      ],
+      "pros": [
+        "Ajuste exacto al chasis 3:2 de 191.58 mm y al módulo cuadrado de cámara",
+        "Tecla de acceso directo y retroiluminación regulable para trabajar de noche"
+      ],
+      "cons": [
+        "No protege las esquinas frente a caídas al ir sujeto por imanes",
+        "Totalmente incompatible con la Redmi Pad Pro"
+      ],
+      "analysis": "El Xiaomi Pad 6S Pro Touchpad Keyboard aprovecha los tres pines Pogo traseros de la tablet de 12.4 pulgadas para ofrecer escritura inmediata sin latencia, trackpad amplio y teclas retroiluminadas sin batería interna. Su bisagra inclinable estabiliza el chasis 3:2 al redactar, pero resulta incompatible con la Redmi Pad Pro.",
+      "queryES": "Xiaomi Pad 6S Pro Touchpad Keyboard teclado oficial",
+      "queryUS": "Xiaomi Pad 6S Pro Touchpad Keyboard official case"
+    },
+    {
+      "name": "Redmi Pad Pro Keyboard",
+      "badge": "Teclado Oficial 12.1\"",
+      "bestFor": "Usuarios de Redmi Pad Pro (Wi-Fi/5G) o POCO Pad 12.1 que desean una funda teclado ligera y económica",
+      "compatibility": "Exclusivo para Redmi Pad Pro 12.1 (2405CRPFDG / 24074RPD2G) y POCO Pad (2405CPCFBG)",
+      "material": "Cuero sintético PU negro mate con respaldo rígido y presilla desmontable para lápiz",
+      "weight": "450 g aprox.",
+      "priceRange": "69–95 € / $75–$99",
+      "keySpecs": [
+        "Enlace inalámbrico Bluetooth 5.2 (la tablet carece de pines Pogo)",
+        "Batería integrada recargable por USB-C con gran autonomía diaria",
+        "64/65 teclas de 1.3 mm de recorrido y soporte trasero estable"
+      ],
+      "pros": [
+        "Cuesta casi la mitad que el teclado de la gama 6S Pro",
+        "Encaja al milímetro en el chasis 16:10 de 280.00 × 181.85 mm"
+      ],
+      "cons": [
+        "No incorpora trackpad ni retroiluminación en las teclas",
+        "Hay que recargarlo periódicamente por puerto USB-C"
+      ],
+      "analysis": "Como la Redmi Pad Pro prescinde de pines Pogo en el chasis, el Redmi Pad Pro Keyboard se enlaza por Bluetooth 5.2 e integra su propia batería recargable por USB-C. Encaja al milímetro también en la POCO Pad 12.1 de idénticas medidas, pero jamás en la Pad 6S Pro.",
+      "queryES": "Redmi Pad Pro Keyboard teclado oficial Xiaomi",
+      "queryUS": "Redmi Pad Pro Keyboard official case Xiaomi"
+    }
+  ],
+  "sections": [
+    {
+      "id": "medidas-chasis-y-proporcion-pantalla",
+      "heading": "Medidas en milímetros y diferencia entre pantalla 3:2 y 16:10",
+      "level": 2,
+      "paragraphs": [
+        "A primera vista en tienda online, la diferencia entre Xiaomi Pad 6S Pro y Redmi Pad Pro parece reducirse a 0.3 pulgadas de diagonal (12.4\" frente a 12.1\"). Sin embargo, al pasar a la ficha física descubres dos tabletas con proporciones opuestas que vuelven imposible intercambiar carcasas rígidas o fundas tipo libro.",
+        "La Xiaomi Pad 6S Pro adopta un formato 3:2 más alto en horizontal, lo que la hace casi un centímetro más ancha (191.58 mm frente a 181.85 mm) y bastante más fina (6.26 mm frente a 7.52 mm). Cualquier molde de TPU para una de ellas queda corto de anchura o baila por completo en grosor sobre la otra."
+      ],
+      "table": {
+        "caption": "Comparativa física de chasis, códigos de modelo y accesorios entre Xiaomi Pad 6S Pro y Redmi Pad Pro",
+        "headers": [
+          "Característica",
+          "Xiaomi Pad 6S Pro 12.4",
+          "Redmi Pad Pro 12.1"
+        ],
+        "rows": [
+          [
+            "Códigos de modelo",
+            "24018RPACG",
+            "2405CRPFDG / 2405CRPFDL / 24074RPD2G"
+          ],
+          [
+            "Pantalla y formato",
+            "12.4 pulgadas (proporción 3:2)",
+            "12.1 pulgadas (proporción 16:10)"
+          ],
+          [
+            "Alto × Ancho × Grosor",
+            "278.70 × 191.58 × 6.26 mm",
+            "280.00 × 181.85 × 7.52 mm"
+          ],
+          [
+            "Peso oficial",
+            "590 g",
+            "571 g"
+          ],
+          [
+            "Módulo de cámara trasero",
+            "Isla cuadrada (50 MP + 2 MP + flash)",
+            "Doble anillo circular vertical (8 MP + flash)"
+          ],
+          [
+            "Pines Pogo y teclado",
+            "Sí (3 pines traseros, Touchpad Keyboard)",
+            "No (teclado oficial por Bluetooth 5.2)"
+          ],
+          [
+            "Audio y conector jack",
+            "6 altavoces · sin jack 3.5 mm",
+            "4 altavoces · con jack de 3.5 mm"
+          ],
+          [
+            "Lápiz compatible",
+            "Xiaomi Focus Pen (carga magnética lateral)",
+            "Redmi Smart Pen (carga USB-C)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "codigos-modelo-para-no-equivocarse",
+      "heading": "Cómo revisar el código interno y evitar títulos confusos en Amazon",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente al buscar accesorios ocurre cuando los vendedores titulan las publicaciones como «Funda Xiaomi Pad 12 pulgadas» sin especificar si pertenece a la serie Xiaomi o a la submarca Redmi. Para salir de dudas en diez segundos, entra en Ajustes > Sobre la tablet > Modelo o mira la etiqueta trasera de la caja.",
+        "Si ves la referencia 24018RPACG, tienes una Xiaomi Pad 6S Pro 12.4 y solo te valen fundas diseñadas en exclusiva para ese código. Si aparece 2405CRPFDG, 2405CRPFDL o 24074RPD2G (versión 5G), estás ante una Redmi Pad Pro 12.1, cuyo único chasis gemelo compatible en fundas es la POCO Pad 12.1 (2405CPCFBG)."
+      ],
+      "callout": {
+        "label": "Ojo con la POCO Pad 12.1",
+        "text": "Aunque la Redmi Pad Pro y la Xiaomi Pad 6S Pro son totalmente incompatibles entre sí, la Redmi Pad Pro sí comparte el 100 % de sus fundas y cristales templados con la POCO Pad 12.1, porque ambas miden 280.00 × 181.85 × 7.52 mm."
+      }
+    },
+    {
+      "id": "modulo-camaras-altavoces-jack-y-botones",
+      "heading": "Módulo de cámara, altavoces, lector de huellas y conector jack",
+      "level": 2,
+      "paragraphs": [
+        "Incluso si una funda blanda cediera por los laterales, la parte trasera delataría al instante la incompatibilidad. La Xiaomi Pad 6S Pro monta una isla cuadrada voluminosa heredada de la gama alta móvil con sensor de 50 MP y lente de profundidad, mientras la Redmi Pad Pro integra dos aros circulares separados en vertical que alojan una cámara única de 8 MP y el flash LED.",
+        "Los recortes perimetrales tampoco coinciden. La Pad 6S Pro distribuye seis altavoces, integra lector de huellas físico en el botón de encendido y elimina la toma de auriculares; la Redmi Pad Pro monta cuatro altavoces, carece de sensor de huellas lateral y sí incluye un puerto jack de 3.5 mm en la esquina que quedaría bloqueado por una funda ajena."
+      ]
+    },
+    {
+      "id": "teclados-pines-pogo-frente-a-bluetooth",
+      "heading": "Teclados oficiales: pines Pogo traseros frente a Bluetooth 5.2",
+      "level": 2,
+      "paragraphs": [
+        "Otra diferencia decisiva aparece al querer convertir la tablet en portátil ligero. La Xiaomi Pad 6S Pro incorpora tres pines Pogo metálicos en su espalda que alimentan y conectan al instante el Xiaomi Pad 6S Pro Touchpad Keyboard, ofreciendo además bisagra regulable hasta 165°, retroiluminación inteligente y panel táctil multitáctil sin necesitar batería propia.",
+        "Por el contrario, la Redmi Pad Pro prescinde por completo de conectores Pogo en el chasis. Su teclado oficial —el Redmi Pad Pro Keyboard— se enlaza mediante Bluetooth 5.2 y depende de una batería interna recargable por USB-C, sin retroiluminación ni trackpad. Cualquier intento de acoplar el teclado de una en la otra falla tanto por imanes como por sistema de conexión."
+      ],
+      "bullets": [
+        "Xiaomi Pad 6S Pro: conexión física por 3 pines Pogo, cero latencia y sin batería en el teclado.",
+        "Redmi Pad Pro: conexión inalámbrica Bluetooth 5.2 y carga independiente por cable USB-C."
+      ]
+    },
+    {
+      "id": "lapices-opticos-y-protectores-de-pantalla",
+      "heading": "Compatibilidad de lápices ópticos y cristales templados",
+      "level": 2,
+      "paragraphs": [
+        "La elección de funda también condiciona cómo guardas el lápiz táctil. La Xiaomi Pad 6S Pro utiliza el Xiaomi Focus Pen, que se imanta y recarga inalámbricamente sobre el marco superior de la tableta; por eso muchas carcasas para 6S Pro dejan un canal lateral abierto o una solapa magnética superior que no interrumpa la carga inductiva.",
+        "La Redmi Pad Pro funciona con el Redmi Smart Pen, un lápiz Bluetooth que se carga mediante puerto USB-C propio y no se recarga pegado al borde de aluminio, por lo que conviene buscar estuches con presilla elástica o hueco cerrado. Tampoco compres el mismo cristal templado: el panel 3:2 de 12.4\" de la 6S Pro es mucho más alto en horizontal que el 16:10 de 12.1\" de la Redmi Pad Pro."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve una funda de Redmi Pad Pro para la Xiaomi Pad 6S Pro?",
+      "answer": "No. Aunque ambas rondan las 12 pulgadas, la Xiaomi Pad 6S Pro mide 278.70 × 191.58 × 6.26 mm (formato 3:2) y la Redmi Pad Pro mide 280.00 × 181.85 × 7.52 mm (16:10). Los casi 10 milímetros de diferencia en ancho y el distinto módulo de cámara impiden que encajen."
+    },
+    {
+      "question": "¿Puedo usar el teclado con trackpad de la Xiaomi Pad 6S Pro en la Redmi Pad Pro?",
+      "answer": "No es compatible. El teclado oficial de la Xiaomi Pad 6S Pro funciona exclusivamente mediante los tres pines Pogo situados en la trasera del chasis de 12.4 pulgadas. La Redmi Pad Pro no incluye pines Pogo y requiere un teclado Bluetooth como el Redmi Pad Pro Keyboard oficial."
+    },
+    {
+      "question": "¿Con qué otro modelo sí comparte funda la Redmi Pad Pro?",
+      "answer": "La Redmi Pad Pro (códigos 2405CRPFDG, 2405CRPFDL y 24074RPD2G en versión 5G) comparte exactamente el mismo chasis, cámaras, altavoces y botones que la POCO Pad 12.1 (2405CPCFBG). Todas las fundas libro, carcasas rugosas, teclados y protectores de pantalla entre ambas son intercambiables al 100 %."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-xiaomi-pad-7-y-7-pro",
+    "mejores-fundas-redmi-pad-pro-y-redmi-pad-se",
+    "xiaomi-keyboard-oficial-vs-nillkin-bumper-combo",
+    "fundas-rugerizadas-correa-mano-360-trabajo"
+  ]
+}

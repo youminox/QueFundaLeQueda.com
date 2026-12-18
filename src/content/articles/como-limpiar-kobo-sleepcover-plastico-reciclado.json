@@ -1,0 +1,214 @@
+{
+  "id": 70,
+  "slug": "como-limpiar-kobo-sleepcover-plastico-reciclado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fundas-kobo-ereaders",
+  "title": "Cómo Limpiar la Kobo SleepCover sin Despegarla",
+  "metaDescription": "Guía práctica sobre como limpiar funda kobo sleepcover. Respuesta directa con medidas exactas en milímetros, códigos de modelo y consejos para evitar.",
+  "primaryKeyword": "como limpiar funda kobo sleepcover",
+  "secondaryKeywords": [
+    "como limpiar funda kobo sleepcover guia",
+    "como limpiar funda kobo sleepcover medidas",
+    "compatibilidad como limpiar funda kobo sleepcover",
+    "evitar errores fundas kobo ereaders"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "Kobo SleepCover para Clara Colour/BW, Clara 2E, Libra Colour, Libra 2 y Elipsa 2E",
+    "modelCodes": "N367, N365, N506, N428, N418, N605",
+    "screenSize": "6\" / 7\" / 10.3\"",
+    "dimensionsMm": "112 × 160 × 9,2 mm (Clara) / 144,6 × 161 × 8,3 mm (Libra Colour) / 193 × 227 × 7,5 mm (Elipsa 2E)",
+    "keyAlert": "Nunca uses alcohol, lejía ni sumerjas la Kobo SleepCover: los disolventes aflojan el adhesivo del plástico reciclado y despegan la microfibra."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-01",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para saber como limpiar una funda Kobo SleepCover sin despegarla, saca primero el eReader, pasa un paño de microfibra seco y limpia después con otro paño apenas humedecido en agua tibia (o una gota de jabón neutro muy diluido en manchas puntuales). Nunca la sumerjas ni apliques alcohol isopropílico, acetona o toallitas desinfectantes: esos químicos decoloran el plástico reciclado y disuelven el pegamento que une la microfibra interior al núcleo rígido.",
+  "products": [
+    {
+      "name": "Kobo SleepCover Oficial (Plástico Reciclado / Cuero Vegano)",
+      "badge": "Funda Original Kobo",
+      "bestFor": "Proteger tu eReader Kobo con encendido automático y materiales reciclados de ajuste exacto",
+      "compatibility": "Moldes dedicados por código N: Clara Colour/BW (N367/N365), Clara 2E (N506), Libra Colour (N428) y Elipsa 2E (N605)",
+      "material": "Plástico reciclado posconsumo y oceánico (hasta 97% en cuna Clara 2E), poliuretano vegano y microfibra",
+      "weight": "100–146 g según tamaño",
+      "priceRange": "29–50 € / $29–$49",
+      "keySpecs": [
+        "Encendido y suspensión automática Sleep/Wake integrada",
+        "Bandeja rígida moldeada con plástico reciclado",
+        "Versiones Basic o plegables tipo atril de dos posiciones"
+      ],
+      "pros": [
+        "Encaje exacto en botones traseros y puerto USB-C",
+        "Ligera y fácil de mantener solo con paño húmedo"
+      ],
+      "cons": [
+        "Sensible al alcohol y a la humedad excesiva en los cantos",
+        "Las versiones en tonos claros marcan antes el roce diario"
+      ],
+      "analysis": "Las SleepCover modernas combinan carcasas moldeadas de plástico reciclado oceánico con recubrimientos veganos suaves y forro interior de microfibra. Mantenerlas limpias únicamente con agua tibia y un paño suave conserva el color original, protege el imán Sleep/Wake y evita que se levanten los pliegues del soporte.",
+      "queryES": "Kobo SleepCover funda oficial reciclada",
+      "queryUS": "Kobo SleepCover official recycled case"
+    },
+    {
+      "name": "Paño de Microfibra Sin Pelusa (Pack Mantenimiento)",
+      "badge": "Herramienta Segura",
+      "bestFor": "Limpiar la cubierta vegana, el plástico reciclado y la pantalla del Kobo sin rayarlos",
+      "compatibility": "Apto para todas las Kobo SleepCover (N367, N365, N506, N428, N418, N605) y pantallas E Ink",
+      "material": "Microfibra ultrafina de tejido cerrado sin costuras abrasivas",
+      "weight": "15–25 g",
+      "priceRange": "7–12 € / $7–$11",
+      "keySpecs": [
+        "Atrapa grasa y polvo sin soltar fibras sobre la pantalla",
+        "No raya el acabado mate de las bandejas recicladas",
+        "Lavable y reutilizable sin dejar residuos químicos"
+      ],
+      "pros": [
+        "Evita la abrasión del papel de cocina o estropajos",
+        "Sirve tanto en seco como ligeramente humedecido"
+      ],
+      "cons": [
+        "Requiere lavado periódico para no arrastrar grasa vieja",
+        "No elimina tinta seca profunda sin jabón suave"
+      ],
+      "analysis": "Usar un paño de microfibra limpio y sin pelusa en lugar de servilletas o papel de cocina marca la diferencia en el mantenimiento diario. Las fibras de celulosa rayan el poliuretano mate con el tiempo, mientras que la microfibra bien escurrida limpia sin empapar las juntas pegadas.",
+      "queryES": "paño microfibra sin pelusa pantallas fundas",
+      "queryUS": "lint free microfiber cleaning cloth electronics"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-despegan-las-kobo-sleepcover-al-limpiarlas",
+      "heading": "Por qué se despegan las Kobo SleepCover cuando se limpian mal",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al buscar como limpiar una funda Kobo SleepCover es tratarla como si fuera una carcasa de goma maciza. Aunque la bandeja trasera de modelos recientes como la de Kobo Clara 2E o Libra Colour utiliza plástico reciclado rígido, la tapa delantera se construye laminando una capa externa textil o de cuero vegano sobre un núcleo estructural plano y un forro interior de microfibra.",
+        "Cuando aplicas alcohol isopropílico, limpiacristales o empapas los bordes bajo el grifo, el líquido penetra por la costura sellada de las esquinas y debilita el adhesivo termofusible interno. El resultado aparece días después en forma de burbujas en la tapa, levantamiento del forro frente a la pantalla o descamación del poliuretano mate."
+      ],
+      "bullets": [
+        "El agua estancada en las bisagras ablanda el refuerzo interior de la cubierta plegable.",
+        "El alcohol y los sprays desinfectantes resecan el cuero vegano y destiñen los colores claros.",
+        "El calor directo de radiadores o secadores de pelo deforma el plástico reciclado y suelta el pegamento."
+      ]
+    },
+    {
+      "id": "protocolo-paso-a-paso-para-limpiar-sin-despegar",
+      "heading": "Protocolo paso a paso para limpiar tu SleepCover sin despegar las capas",
+      "level": 2,
+      "paragraphs": [
+        "Antes de tocar la funda con humedad, retira siempre tu Kobo de la cuna rígida para proteger el puerto USB-C y evitar que quede humedad atrapada contra el plástico del lector. Sacude cualquier resto de arena o migas en las esquinas con un pincel suave o un paño de microfibra completamente seco.",
+        "Después, humedece ligeramente otro paño de microfibra con agua tibia del grifo y escúrrelo hasta que no gotee ni suelte agua al apretarlo. Pasa el tejido con movimientos circulares suaves sobre el exterior y el forro interior de microfibra sin insistir en los cantos sellados. Si hay grasa de crema solar o manos, añade una sola gota de jabón neutro o champú de bebé en medio vaso de agua, aclara pasando otro paño humedecido solo con agua limpia y deja secar la funda abierta al aire."
+      ],
+      "callout": {
+        "label": "Regla del paño escurrido",
+        "text": "Si al apoyar el paño sobre la funda queda un charco visible o brillo de agua acumulada, lleva demasiada humedad. Escúrrelo al máximo antes de pasarlo por los pliegues del soporte."
+      }
+    },
+    {
+      "id": "materiales-medidas-y-modelos-kobo-sleepcover",
+      "heading": "Materiales, códigos N y medidas exactas de las SleepCover compatibles",
+      "level": 2,
+      "paragraphs": [
+        "No todas las fundas oficiales de Rakuten Kobo reaccionan igual ante las manchas porque han ido incorporando distintos porcentajes de plástico reciclado posconsumo, polímeros recuperados del océano y microfibra reciclada. Identificar el código N grabado en la trasera de tu eReader te ayuda a saber qué acabado estás limpiando y por qué conviene evitar confusiones con otras generaciones.",
+        "Por ejemplo, aunque Clara 2E (N506) y Clara Colour (N367) comparten pantalla de 6 pulgadas, sus dimensiones varían en grosor (8,66 mm frente a 9,2 mm) y posición de la cuna. Si necesitas secar la funda tras limpiarla, nunca fuerces un molde de otra generación dentro mientras seca porque podrías ensanchar las esquinas de plástico reciclado."
+      ],
+      "table": {
+        "caption": "Modelos Kobo con SleepCover reciclada, códigos N, medidas en mm y cuidado recomendado",
+        "headers": [
+          "Modelo Kobo",
+          "Código N",
+          "Medidas (mm)",
+          "Material principal SleepCover",
+          "Cuidado clave"
+        ],
+        "rows": [
+          [
+            "Kobo Clara 2E (6\")",
+            "N506",
+            "112,05 × 159,02 × 8,66",
+            "97% plástico reciclado (10% oceánico) y 40% microfibra reciclada",
+            "Paño húmedo con agua; no mojar las costuras laterales"
+          ],
+          [
+            "Kobo Clara BW / Colour (6\")",
+            "N365 / N367",
+            "112 × 160 × 9,2",
+            "Plástico reciclado oceánico, cubierta vegana y microfibra",
+            "Evitar alcohol en colores claros como Misty Green o Candy Pink"
+          ],
+          [
+            "Kobo Libra 2 (7\")",
+            "N418",
+            "144,6 × 161,6 × 9,0",
+            "Poliuretano texturizado, carcasa rígida y forro microfibra",
+            "Secar abierta por los pliegues origami antes de cerrar"
+          ],
+          [
+            "Kobo Libra Colour (7\")",
+            "N428",
+            "144,6 × 161 × 8,3",
+            "Plástico reciclado en chasis y acabado vegano (SleepCover / Notebook)",
+            "No presionar la zona magnética del lápiz Stylus 2 al frotar"
+          ],
+          [
+            "Kobo Elipsa 2E (10,3\")",
+            "N605",
+            "193 × 227 × 7,5",
+            "Plástico reciclado con ranura magnética para Stylus 2",
+            "Limpiar el canal del lápiz en seco para no dejar pelusa"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-quitar-manchas-dificiles-grasa-y-tinta",
+      "heading": "Cómo tratar manchas de grasa, protector solar o tinta en la cubierta",
+      "level": 2,
+      "paragraphs": [
+        "En playa o piscina es muy común que el acabado mate del cuero vegano absorba restos de crema solar o grasa natural de los dedos. En estos casos el agua sola no disuelve el aceite: prepara un cuenco con agua templada y una gota mínima de lavavajillas suave o champú infantil, frota en círculos sin apretar y retira cualquier resto jabonoso con un segundo paño humedecido solo en agua.",
+        "Con manchas de bolígrafo o tinta fresca debes actuar con extrema prudencia. Nunca recurras a acetona, quitaesmaltes ni alcohol puro porque disuelven el pigmento de la propia funda antes que la tinta; prueba únicamente con toques muy suaves de agua jabonosa templada y acepta que una marca profunda de tinta permanente puede dejar sombra en el poliuretano poroso."
+      ],
+      "bullets": [
+        "Roce en la bandeja de plástico reciclado: limpia con microfibra húmeda y jabón suave; evita esponjas abrasivas que pulen y dejan brillos.",
+        "Grasa en el forro interior: pasa microfibra casi seca con agua jabonosa y deja la tapa abierta boca arriba al menos dos horas."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-que-estropean-las-fundas-kobo",
+      "heading": "Errores frecuentes al cuidar fundas Kobo y cómo prolongar su vida útil",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los fallos menos evidentes ocurre justo después de limpiar la funda: volver a encajar el Kobo cuando el forro de microfibra todavía conserva algo de humedad. Esa pequeña condensación queda atrapada entre el borde plástico reciclado y la pantalla, favoreciendo manchas en los cantos del papel electrónico o marcas permanentes en el bisel.",
+        "También conviene revisar dónde guardas el lector entre lecturas. Dejar la SleepCover sobre el salpicadero del coche o pegada a una ventana al sol en verano reblandece el adhesivo interno incluso sin haberla mojado nunca. Con una limpieza en seco semanal y un paño ligeramente húmedo cada mes evitarás tener que comprar un recambio antes de tiempo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede meter una funda Kobo SleepCover en la lavadora o bajo el grifo?",
+      "answer": "No. Sumergir la SleepCover bajo el grifo o meterla en la lavadora empapa el núcleo rígido interior, oxida o debilita los imanes de activación Sleep/Wake y despega tanto el forro de microfibra como la cubierta exterior vegana. Limpia siempre en superficie con un paño de microfibra bien escurrido."
+    },
+    {
+      "question": "¿Puedo desinfectar mi Kobo SleepCover con alcohol o toallitas hidroalcohólicas?",
+      "answer": "No es recomendable bajo ningún concepto. Rakuten Kobo advierte explícitamente contra el uso de alcohol isopropílico, lejía, limpiadores abrasivos o toallitas desinfectantes en sus accesorios, ya que resecan el poliuretano vegano, provocan decoloración en los acabados de plástico reciclado y deterioran el adhesivo interno de los bordes."
+    },
+    {
+      "question": "¿Sirve el mismo método de limpieza para fundas compatibles de Kobo como TUDIA o Fintie?",
+      "answer": "Sí, el mismo protocolo con paño de microfibra apenas húmedo y jabón neutro muy diluido sirve para tapas plegables de poliuretano de otras marcas. La única ventaja de las traseras transparentes de TPU puro es que puedes retirarlas por completo y lavar esa pieza plástica con agua y jabón si no lleva tela ni cartón pegado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-kobo-clara-colour-y-bw",
+    "mejores-fundas-kobo-libra-colour",
+    "mejores-fundas-kobo-libra-2-y-elipsa-2e",
+    "kobo-libra-colour-notebook-sleepcover-analisis"
+  ],
+  "wordCount": 1549,
+  "readTime": "8 min de lectura"
+}

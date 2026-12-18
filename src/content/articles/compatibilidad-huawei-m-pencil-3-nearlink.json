@@ -1,0 +1,225 @@
+{
+  "id": 155,
+  "slug": "compatibilidad-huawei-m-pencil-3-nearlink",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fundas-lenovo-huawei",
+  "title": "Compatibilidad del Huawei M-Pencil 3 NearLink",
+  "metaDescription": "Guía práctica sobre huawei m pencil 3 compatibilidad. Respuesta directa con medidas exactas en milímetros, códigos de modelo y consejos para evitar.",
+  "primaryKeyword": "huawei m pencil 3 compatibilidad",
+  "secondaryKeywords": [
+    "huawei m pencil 3 compatibilidad guia",
+    "huawei m pencil 3 compatibilidad medidas",
+    "compatibilidad huawei m pencil 3 compatibilidad",
+    "evitar errores fundas lenovo huawei"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "Huawei MatePad Pro 13.2\", MatePad Pro 11\" (2022/2024), MatePad 12 X, MatePad Air, MatePad 11.5\"S (TGR), MatePad 11.5\" (BTK con cargador) y MatePad 11 (2023)",
+    "modelCodes": "CD54-S / CD54-S-L (lápiz) · TGR-W09, BTK-W09, PCE-W29, DBY2-W09, BRN-W00",
+    "screenSize": "10.4\" / 11.0\" / 11.5\" / 12.0\" / 13.2\"",
+    "dimensionsMm": "160.0 × 8.9 mm (~16 g) el stylus; incompatible con MatePad SE 11\" (AGS6-W09)",
+    "keyAlert": "Solo los modelos con bobina NearLink cargan el lápiz por imán; la MatePad 11.5\" estándar (BTK) exige cargador externo y una funda gruesa bloquea la carga."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-23",
+  "publishedAt": "2027-02-23",
+  "updatedAt": "2027-02-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1271,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Huawei M-Pencil 3 (código CD54-S) con NearLink es compatible de forma nativa —con acople y carga magnética directa— en las MatePad Pro 13.2\", Pro 11\" (2022/2024), 12 X, Air, MatePad 11 (2023) y MatePad 11.5\"S (TGR). En la MatePad 11.5\" base (BTK) y 10.4\" (2022) exige cargador USB independiente, y no funciona en la MatePad SE 11\".",
+  "products": [
+    {
+      "name": "Huawei M-Pencil 3 (CD54-S NearLink)",
+      "badge": "Lápiz Oficial NearLink",
+      "bestFor": "Estudiantes e ilustradores con MatePad compatible que buscan baja latencia y más de 10.000 niveles de presión",
+      "compatibility": "MatePad Pro 13.2\", Pro 11\", 12 X, Air, 11.5\"S (TGR), 11.5\" (BTK con cargador) y MatePad 11 (HarmonyOS 3.0+)",
+      "material": "Cuerpo hexagonal redondeado mate con punta intercambiable",
+      "weight": "~16 g (160.0 × 8.9 mm)",
+      "priceRange": "89–109 € / $95–$119",
+      "keySpecs": [
+        "Protocolo NearLink con más de 10.000 niveles de presión",
+        "Doble toque táctil 360° para cambiar entre trazo y borrador",
+        "Carga magnética inalámbrica o por cargador USB externo"
+      ],
+      "pros": [
+        "Respuesta inmediata sobre pantallas brillantes o PaperMatte",
+        "Agarre hexagonal de 8.9 mm que evita que ruede",
+        "Menor interferencia que el Bluetooth tradicional"
+      ],
+      "cons": [
+        "Cargador externo no incluido en el paquete estándar",
+        "Incompatible con MatePad SE 11\" y tablets de otras marcas"
+      ],
+      "analysis": "El Huawei M-Pencil 3 (CD54-S) reduce drásticamente la latencia frente al Bluetooth clásico mediante NearLink y alcanza más de 10.000 niveles de presión. Antes de comprarlo en Amazon, confirma si tu tablet es una MatePad 11.5\"S (carga directa) o una 11.5\" estándar (BTK), que exige la edición Package con cargador USB.",
+      "queryES": "Huawei M-Pencil 3 generacion NearLink CD54-S",
+      "queryUS": "Huawei M-Pencil 3rd generation NearLink"
+    },
+    {
+      "name": "Huawei Smart Keyboard (Smart Magnetic Keyboard)",
+      "badge": "Funda Teclado Oficial",
+      "bestFor": "Quienes usan el M-Pencil 3 a diario y buscan protección ligera sin bloquear la zona de carga magnética",
+      "compatibility": "Molde específico por tablet: TGR-KB11 (11.5\"S), KA12-KB11 (12 X) y PCE-KB01/KB11 (Pro 13.2\")",
+      "material": "Poliuretano texturizado con bisagra magnética desmontable",
+      "weight": "340–480 g según tamaño",
+      "priceRange": "99–149 € / $109–$159",
+      "keySpecs": [
+        "Diseño magnético abierto que despeja el canto superior",
+        "Conexión NearLink o por pines pogo según generación",
+        "Atril trasero abatible para escritura o dibujo"
+      ],
+      "pros": [
+        "Permite acoplar y cargar el M-Pencil 3 sin quitar la funda",
+        "Teclado desmontable para aligerar al tomar apuntes",
+        "Ajuste exacto sin tapar micrófonos ni altavoces"
+      ],
+      "cons": [
+        "Cada código de MatePad exige su referencia exacta",
+        "Menor absorción lateral que una carcasa de TPU gruesa"
+      ],
+      "analysis": "El Huawei Smart Keyboard mantiene despejado el canto superior donde imanta el M-Pencil 3, evitando cortes de carga por grosor excesivo del borde. Comprueba siempre tu código exacto de modelo (por ejemplo, TGR-KB11 para 11.5\"S o PCE-KB01 para Pro 13.2\"), ya que las medidas y los pines cambian entre generaciones.",
+      "queryES": "Huawei Smart Keyboard MatePad funda teclado oficial",
+      "queryUS": "Huawei Smart Magnetic Keyboard MatePad"
+    }
+  ],
+  "sections": [
+    {
+      "id": "medidas-exactas-y-tecnologia-nearlink",
+      "heading": "Medidas exactas del Huawei M-Pencil 3 y qué cambia con NearLink",
+      "level": 2,
+      "paragraphs": [
+        "Al analizar huawei m pencil 3 compatibilidad, conviene revisar primero las cotas del accesorio. Bajo las referencias CD54-S y CD54-S-L, mide 160.0 mm de largo por 8.9 mm de diámetro y pesa unos 16 gramos. Ese perfil hexagonal redondeado evita que ruede en mesas inclinadas y resulta clave al elegir fundas con bucle elástico, donde las presillas de 8 mm fuerzan el tejido.",
+        "Sustituye el Bluetooth clásico por NearLink (StarFlash), superando los 10.000 niveles de presión con latencia mínima incluso en paneles PaperMatte. Conserva el doble toque 360 grados para alternar entre trazo y goma en tablets con receptor compatible y HarmonyOS actualizado."
+      ],
+      "bullets": [
+        "Dimensiones físicas: 160.0 mm × 8.9 mm y peso aproximado de 16 g.",
+        "Sensibilidad: más de 10.000 niveles de fuerza en pantallas compatibles."
+      ]
+    },
+    {
+      "id": "tabla-compatibilidad-matepad-y-harmonyos",
+      "heading": "Tabla oficial de compatibilidad por modelo de MatePad",
+      "level": 2,
+      "paragraphs": [
+        "Cualquier guía de huawei m pencil 3 compatibilidad requiere distinguir dos niveles de soporte: las tablets con bobina de carga magnética en el marco superior y las que reconocen el trazo en pantalla pero exigen un cargador USB externo para enlazarlo.",
+        "En dispositivos de 2021 y 2022 es imprescindible actualizar a HarmonyOS 3.0 o posterior (HarmonyOS 2.1.0.152+ en MatePad Paper) para habilitar el protocolo. La tabla inferior resume los modelos clave y sus códigos."
+      ],
+      "table": {
+        "caption": "Compatibilidad del Huawei M-Pencil 3 (CD54-S) por código de tablet y sistema de carga",
+        "headers": [
+          "Tablet Huawei",
+          "Código",
+          "Carga magnética",
+          "Cargador USB",
+          "Notas de sistema"
+        ],
+        "rows": [
+          [
+            "MatePad Pro 13.2\" (2023/2025)",
+            "PCE-W29 / WEB-W09",
+            "Sí (NearLink)",
+            "No",
+            "Soporte nativo"
+          ],
+          [
+            "MatePad 12 X / MatePad Air",
+            "BRN-W00 / DBY2-W09",
+            "Sí (NearLink)",
+            "No",
+            "Soporte nativo"
+          ],
+          [
+            "MatePad 11.5\"S / PaperMatte",
+            "TGR-W00 / TGR-W09",
+            "Sí (NearLink)",
+            "No",
+            "Soporte nativo"
+          ],
+          [
+            "MatePad 11.5\" estándar (2023)",
+            "BTK-W00 / BTK-W09",
+            "No",
+            "Sí (obligatorio)",
+            "Requiere cargador externo"
+          ],
+          [
+            "MatePad 11 (2023 / 2021)",
+            "DBR-W09 / DBY-W09",
+            "Sí",
+            "No",
+            "HarmonyOS 3.0+ en 2021"
+          ],
+          [
+            "MatePad Pro 11\" / 12.6\"",
+            "GOT-W09 / WGR-W09",
+            "Sí",
+            "No",
+            "HarmonyOS 3.0+ en 2021"
+          ],
+          [
+            "MatePad SE 11\" (2024)",
+            "AGS6-W09",
+            "No",
+            "No aplica",
+            "Incompatible (usa M-Pen Lite AF63)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diferencia-matepad-11-5-btk-y-11-5-s-tgr",
+      "heading": "Diferencia crítica entre MatePad 11.5\" (BTK) y MatePad 11.5\"S (TGR)",
+      "level": 2,
+      "paragraphs": [
+        "Quien busca huawei m pencil 3 compatibilidad medidas suele confundir dos modelos de nombre casi igual: la MatePad 11.5 de 2023 (BTK-W00 o BTK-W09) y la MatePad 11.5\"S PaperMatte (TGR-W00 o TGR-W09). Aunque su tamaño ronda las 11.5 pulgadas, el borde superior cambia por completo.",
+        "La versión TGR integra antena NearLink y bobina inductiva para fijar y cargar el CD54-S al instante. En cambio, la MatePad 11.5 base (BTK) carece de carga magnética en el marco: escribe con precisión una vez vinculada, pero necesita el cargador USB independiente para emparejar y alimentar la batería."
+      ],
+      "callout": {
+        "label": "Ojo con el paquete que eliges",
+        "text": "Si usas una MatePad 11.5\" (BTK), MatePad 10.4\" (2022) o MateBook 14 (FLMH), adquiere el «HUAWEI M-Pencil Package» que incluye el cargador magnético USB; el lápiz suelto no trae cable."
+      }
+    },
+    {
+      "id": "como-afectan-las-fundas-a-la-carga-y-al-acople",
+      "heading": "Cómo evitar errores con fundas: bordes gruesos, imanes y portalápiz",
+      "level": 2,
+      "paragraphs": [
+        "Una mala carcasa arruina la carga inalámbrica incluso en tablets compatibles. Para evitar errores con fundas de Lenovo y Huawei al usar stylus magnéticos, vigila el marco superior largo: los estuches de TPU cerrado añaden entre 1.8 mm y 3 mm de goma sobre la bobina e impiden que el imán sujete el lápiz.",
+        "Elige cubiertas magnéticas abiertas como el Huawei Smart Keyboard o carcasas rígidas con rebaje lateral para la zona de carga. Si prefieres un estuche cerrado con ranura interna, confirma que el canal mida al menos 9.2 mm de ancho para alojar el cuerpo de 8.9 mm sin oprimir el área táctil del lápiz."
+      ]
+    },
+    {
+      "id": "modelos-incompatibles-y-alternativas-oficiales",
+      "heading": "Por qué no sirve en MatePad SE 11\" ni en tablets Lenovo",
+      "level": 2,
+      "paragraphs": [
+        "Pese a funcionar con NearLink, el M-Pencil 3 emplea digitalizadores propios de Huawei y no sigue los estándares universales USI o MPP. Por eso resulta incompatible con cualquier tablet Lenovo Tab (que usa Precision Pen o Tab Pen Plus), Xiaomi Pad y la gama de entrada MatePad SE 11\" (AGS6-W09).",
+        "Para la MatePad SE 11\", el lápiz correcto es el HUAWEI M-Pen Lite revisado (AF63 / AF63-R), incompatible también con antiguos MediaPad. Antes de comprar en Amazon, abre Ajustes > Acerca de la tableta y verifica tu código alfanumérico frente a la tabla superior."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El Huawei M-Pencil 3 funciona en la MatePad 11.5 normal (BTK-W09)?",
+      "answer": "Sí funciona para escribir y dibujar con precisión en pantalla, pero no se carga pegado al borde superior. La MatePad 11.5 estándar (BTK-W00/W09) carece de bobina de carga magnética integrada, por lo que exige usar el cargador USB independiente oficial de Huawei para vincularlo y recargar su batería."
+    },
+    {
+      "question": "¿Sirve el Huawei M-Pencil 3 NearLink en la MatePad SE 11\"?",
+      "answer": "No. La Huawei MatePad SE 11\" (código AGS6-W09) no incluye soporte hardware para NearLink ni digitalizador compatible con el M-Pencil de 3.ª generación. Su único lápiz activo oficial es el HUAWEI M-Pen Lite revisado específico para esa generación (referencias AF63 o AF63-R), incompatible también con modelos MediaPad antiguos."
+    },
+    {
+      "question": "¿Una funda antigolpes gruesa impide la carga magnética del M-Pencil 3?",
+      "answer": "Sí, cuando la funda envuelve el canto superior con más de 1.5 o 2 milímetros de silicona o TPU cerrado. Para conservar la carga inductiva continua en una MatePad Pro o 11.5\"S, utiliza fundas magnéticas abiertas en los laterales o carcasas rígidas con recorte específico para el stylus."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-lenovo-tab-m11",
+    "mejores-fundas-huawei-matepad-11-5-papermatte",
+    "fundas-origami-plegables-vertical-horizontal",
+    "procase-smart-case-heavy-duty-analisis"
+  ]
+}

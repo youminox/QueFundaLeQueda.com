@@ -1,0 +1,209 @@
+{
+  "id": 148,
+  "slug": "tpu-vs-policarbonato-vs-goma-eva-materiales",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fundas-xiaomi-pad",
+  "title": "TPU vs Policarbonato vs EVA: Qué Protege Más",
+  "metaDescription": "Guía práctica sobre tpu vs policarbonato vs goma eva. Respuesta directa con medidas exactas en milímetros, códigos de modelo y consejos para evitar.",
+  "primaryKeyword": "tpu vs policarbonato vs goma eva",
+  "secondaryKeywords": [
+    "tpu vs policarbonato vs goma eva guia",
+    "tpu vs policarbonato vs goma eva medidas",
+    "compatibilidad tpu vs policarbonato vs goma eva",
+    "evitar errores fundas xiaomi pad"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "Xiaomi Pad 6, Xiaomi Pad 7 / 7 Pro, Redmi Pad, Redmi Pad SE y Redmi Pad Pro",
+    "modelCodes": "23043RP34G (Pad 6) / 2410CRP4CG (Pad 7) / 24091RPADG (Pad 7 Pro) / 23073RPBFG (SE) / 2405CRPFDG (Pro)",
+    "screenSize": "10.61\" / 11.0\" / 11.2\" / 12.1\"",
+    "dimensionsMm": "253,95×165,18 (Pad 6) | 251,22×173,42 (Pad 7) | 255,53×167,08 (SE) | 280,00×181,85 (Pro)",
+    "keyAlert": "Una carcasa rígida de policarbonato no admite ni 1 mm de error entre generaciones; la goma EVA añade hasta 22 mm por borde."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-18",
+  "publishedAt": "2027-02-18",
+  "updatedAt": "2027-02-18",
+  "wordCount": 1671,
+  "readTime": "8 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En la comparativa TPU vs policarbonato vs goma EVA, la goma EVA protege más frente a caídas de altura (15–22 mm de espesor en bordes), pero multiplica el volumen. El policarbonato aporta rigidez estructural contra torsión de pantalla y arañazos, aunque puede agrietarse en golpes secos. El mejor equilibrio para adultos es una funda híbrida de TPU (dureza Shore 90A–95A) en el marco combinado con trasera de policarbonato.",
+  "products": [
+    {
+      "name": "Spigen Rugged Armor Pro",
+      "badge": "Referencia TPU Air Cushion",
+      "bestFor": "Referencia técnica de absorción TPU + tapa PU (atención: solo disponible para iPad y Galaxy Tab)",
+      "compatibility": "iPad Air/Pro 11\" y 13\" y Samsung Galaxy Tab (NO fabricada para Xiaomi Pad ni Redmi Pad)",
+      "material": "TPU flexible con tecnología Air Cushion en esquinas y tapa exterior de poliuretano",
+      "weight": "280–323 g en 11\"",
+      "priceRange": "28–38 € / $29–$39",
+      "keySpecs": [
+        "Grosor total con tapa cerrada de unos 14–17 mm",
+        "Cámaras de aire moldeadas en las cuatro esquinas de TPU",
+        "Ranura integrada para stylus con soporte magnético"
+      ],
+      "pros": [
+        "Absorbe impactos cotidianos sin duplicar el tamaño de la tablet",
+        "Acabado mate antideslizante que no se agrieta como el plástico rígido"
+      ],
+      "cons": [
+        "Spigen no fabrica esta gama para Xiaomi Pad ni Redmi Pad",
+        "En mochilas muy apretadas ofrece menos rigidez contra flexión que un híbrido con PC grueso"
+      ],
+      "analysis": "La Spigen Rugged Armor Pro ejemplifica cómo trabaja un buen marco de TPU de dureza 90A–95A con canales internos Air Cushion para disipar golpes en esquinas. Ojo para evitar errores en fundas Xiaomi Pad: Spigen solo la produce para iPad y Galaxy Tab, así que en Xiaomi Pad 7 o Redmi Pad Pro debes buscar equivalentes híbridos TPU+PC con código exacto.",
+      "queryES": "Spigen Rugged Armor Pro funda tablet TPU",
+      "queryUS": "Spigen Rugged Armor Pro tablet case TPU"
+    },
+    {
+      "name": "MoKo Kids EVA",
+      "badge": "Máxima absorción infantil",
+      "bestFor": "Niños, colegios y entornos con alto riesgo de caída sobre suelo duro",
+      "compatibility": "Versiones específicas para Redmi Pad SE (23073RPBFG), Redmi Pad (22081283G), Redmi Pad Pro (2405CRPFDG) e iPad",
+      "material": "Espuma de goma EVA expandida de baja densidad (~0,05–0,15 g/cm³)",
+      "weight": "200–350 g según pulgadas",
+      "priceRange": "15–22 € / $16–$24",
+      "keySpecs": [
+        "Bordes sobreconstruidos de 15–22 mm y panel de 3–5 mm",
+        "Asa superior integrada y patas plegables para apoyo horizontal",
+        "Bisel elevado por delante para aislar el cristal en caídas planas"
+      ],
+      "pros": [
+        "Frena la desaceleración en caídas desde mesas o sillas sin transferir pico de fuerza al vidrio",
+        "Pesa sorprendentemente poco para su volumen gracias a las celdas de aire internas"
+      ],
+      "cons": [
+        "Aumenta mucho el ancho y grosor, impidiendo usar fundas sleeve ajustadas",
+        "La espuma se marca o comprime de forma permanente tras golpes repetidos"
+      ],
+      "analysis": "La MoKo Kids EVA demuestra por qué la goma EVA domina en caídas infantiles: sus bordes de 15 a 22 milímetros se comprimen progresivamente al chocar contra baldosa o cemento, alargando el tiempo de frenado. Al comprarla para Redmi Pad SE o Redmi Pad Pro, verifica el código exacto en el selector porque los recortes del jack y cámara no coinciden entre generaciones.",
+      "queryES": "MoKo Kids EVA funda antigolpes Redmi Pad Xiaomi",
+      "queryUS": "MoKo Kids EVA foam case Redmi Pad tablet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-fisicas-tpu-policarbonato-goma-eva",
+      "heading": "Cómo absorben un golpe el TPU, el policarbonato y la goma EVA",
+      "level": 2,
+      "paragraphs": [
+        "Al analizar tpu vs policarbonato vs goma eva en fundas para tablet, la diferencia clave está en cómo gestionan la energía cinética al impactar contra el suelo. Una tablet de 11 o 12 pulgadas ronda los 500 a 570 gramos: pesa más del doble que un teléfono y su pantalla amplia sufre dos peligros distintos, el pico de impacto seco en una esquina y la torsión del chasis de aluminio.",
+        "El poliuretano termoplástico (TPU) funciona como goma elástica densa (1,20–1,25 g/cm³) que se deforma unos milímetros y recupera su forma. El policarbonato (PC) es plástico rígido casi inelástico que reparte cargas puntuales y evita que la tablet se doble, pero puede partirse ante un golpe seco. La goma EVA expandida (0,05–0,15 g/cm³) sacrifica compacidad mediante miles de microceldas de aire que se aplastan para frenar caídas de gran altura."
+      ],
+      "bullets": [
+        "TPU Shore 90A: tacto algo más blando y elástico, excelente amortiguación en esquinas.",
+        "TPU Shore 95A: más firme y resistente al desgarro; evita que la funda se salga en un vuelco.",
+        "Policarbonato (PC): barrera rígida contra pinchazos, llaves y flexión dentro de mochilas cargadas.",
+        "Goma EVA: zona de deformación gruesa pensada para caídas repetidas en manos infantiles."
+      ]
+    },
+    {
+      "id": "comparativa-tecnica-dureza-grosor-peso",
+      "heading": "Comparativa técnica: dureza, grosor en milímetros y peso real",
+      "level": 2,
+      "paragraphs": [
+        "Los milímetros de pared de cada material cambian por completo la ergonomía y la compatibilidad con soportes o maletines. Mientras una carcasa trasera de policarbonato apenas suma 1,2 a 1,8 mm por cara, una funda de goma EVA añade entre 15 y 22 mm de reborde perimetral para mantener la pantalla hundida y aislada del suelo.",
+        "En tablets delgadas como la Xiaomi Pad 7 (6,18 mm de grosor) o la Xiaomi Pad 6 (6,51 mm), elegir un solo material puro suele dejar un punto débil descubierto. Por eso los fabricantes serios reservan la goma EVA para niños, el TPU puro para uso ligero y la arquitectura híbrida (marco TPU + placa PC) para protección diaria equilibrada."
+      ],
+      "table": {
+        "caption": "Propiedades físicas y medidas habituales en fundas para tablets de 11 a 12,1 pulgadas",
+        "headers": [
+          "Material",
+          "Dureza / Densidad",
+          "Espesor típico (mm)",
+          "Peso aprox. (11\")",
+          "Mejor escenario de uso"
+        ],
+        "rows": [
+          [
+            "TPU flexible (90A–95A)",
+            "Shore 90A–95A (~1,22 g/cm³)",
+            "1,8 – 2,6 mm (3,5 mm en esquinas)",
+            "130 – 210 g",
+            "Caídas cotidianas desde mesa y uso diario sin abultar"
+          ],
+          [
+            "Policarbonato puro (PC)",
+            "Rígido (~1,20 g/cm³)",
+            "1,2 – 1,8 mm",
+            "95 – 160 g",
+            "Evitar arañazos, torsión ligera y mantener perfil fino"
+          ],
+          [
+            "Híbrido TPU + PC (con tapa)",
+            "Marco 90A–95A + placa rígida",
+            "2,2 – 3,5 mm (14–17 mm total con tapa)",
+            "240 – 330 g",
+            "Transporte diario en mochila, stylus y protección completa"
+          ],
+          [
+            "Goma EVA expandida",
+            "Espuma baja densidad (~0,05–0,15 g/cm³)",
+            "3–5 mm panel / 15–22 mm bordes",
+            "200 – 350 g",
+            "Niños, aulas escolares y caídas severas sobre baldosa"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-hibrido-tpu-policarbonato-gana-en-mochilas",
+      "heading": "Por qué la combinación TPU + policarbonato protege mejor en uso adulto",
+      "level": 2,
+      "paragraphs": [
+        "Una duda frecuente sobre compatibilidad y resistencia en TPU vs policarbonato vs goma EVA aparece al meter la tablet en una mochila compartida con libros o cargadores. El TPU blando sin refuerzo trasero absorbe bien un golpe en una esquina, pero cede si algo pesado presiona el centro de la espalda de la Xiaomi Pad; a la inversa, el policarbonato solo mantiene la planitud del chasis, pero transmite la vibración directa de una caída al panel LCD o AMOLED.",
+        "Al unir un marco perimetral de TPU 90A–95A con una placa posterior de policarbonato rígido —estructura empleada en estuches tipo libro como Dux Ducis Domo o en carcasas rugosas híbridas—, cada material cubre la debilidad del otro. Las esquinas elásticas frenan el impacto y la espalda rígida impide que la tablet se arquee bajo peso, además de evitar que las fundas transparentes amarilleen por completo en la zona trasera."
+      ],
+      "callout": {
+        "label": "Dato térmico y de amarilleamiento",
+        "text": "En sesiones de juego exigente o carga rápida de 45W–67W, las fundas EVA gruesas retienen más calor que el TPU fino; si editas vídeo o juegas horas, evita la espuma cerrada."
+      }
+    },
+    {
+      "id": "evitar-errores-medidas-y-codigos-xiaomi-redmi-pad",
+      "heading": "Medidas exactas para evitar errores en fundas Xiaomi Pad y Redmi Pad",
+      "level": 2,
+      "paragraphs": [
+        "El material elegido también influye en cuánto margen tolera una funda al comprar por internet. El TPU flexible puede ceder medio milímetro si los botones coinciden, pero una carcasa con base rígida de policarbonato o una funda EVA con biseles gruesos no perdona ni dos milímetros de desajuste: tapará micrófonos, presionará el botón de encendido o dejará la cámara trasera desplazada.",
+        "Para evitar errores en fundas Xiaomi Pad y Redmi Pad, comprueba el código terminado en «G» en Ajustes > Sobre la tablet antes de mirar el material. La Xiaomi Pad 7 (2410CRP4CG) y Pad 7 Pro (24091RPADG) usan formato 3:2 de 251,22 × 173,42 × 6,18 mm; la Xiaomi Pad 6 (23043RP34G) mide 253,95 × 165,18 × 6,51 mm; la Redmi Pad SE (23073RPBFG) sube a 255,53 × 167,08 × 7,36 mm y la Redmi Pad Pro (2405CRPFDG) alcanza 280,00 × 181,85 × 7,52 mm."
+      ],
+      "bullets": [
+        "Único par con molde compartido: Xiaomi Pad 7 (2410CRP4CG) y Xiaomi Pad 7 Pro (24091RPADG).",
+        "Nunca compartas fundas rígidas entre Xiaomi Pad 6 (16:10) y Redmi Pad SE (16:10): cambian 1,58 mm de largo, 1,90 mm de ancho y el jack de 3,5 mm.",
+        "Si eliges una funda tipo Spigen Rugged Armor Pro como referencia de TPU, recuerda comprobar primero si la marca fabrica molde para tu código Xiaomi o Redmi concreto."
+      ]
+    },
+    {
+      "id": "que-material-elegir-segun-perfil-usuario",
+      "heading": "Qué material elegir según edad, entorno y presupuesto",
+      "level": 2,
+      "paragraphs": [
+        "Si la tablet va a manos de niños pequeños, aulas de primaria o desplazamientos con riesgo constante de caer desde altura sobre suelo cerámico, la goma EVA como la serie MoKo Kids EVA sigue siendo imbatible en protección pura por euro invertido. Su asa facilita el agarre con manos pequeñas y los 15–22 mm de borde protegen el cristal incluso si aterriza boca abajo sobre un objeto irregular.",
+        "Para estudiantes universitarios, trabajo diario o consumo multimedia en adultos, apuesta por una funda híbrida con marco de TPU flexible y trasera rígida de policarbonato acompañada de tapa frontal de microfibra. Obtendrás esquinas amortiguadas, soporte estable en escritorio, disipación térmica razonable y compatibilidad con carga magnética de stylus sin convertir tu tablet de 6 milímetros en un bloque aparatoso."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El policarbonato puro protege de caídas igual que el TPU?",
+      "answer": "No. El policarbonato es muy resistente a arañazos, torsión y presión dentro de una mochila, pero carece de elasticidad para amortiguar golpes secos y puede agrietarse al caer de esquina. Para protección real frente a caídas necesita combinarse con un marco o esquinas de TPU."
+    },
+    {
+      "question": "¿La goma EVA es mala para la batería o el calentamiento de una Xiaomi Pad?",
+      "answer": "No daña la tablet en uso escolar, lectura o vídeo infantil, pero al tener entre 3 y 5 mm de espuma aislante en la espalda disipa peor el calor que una funda fina de TPU o policarbonato. Si juegas títulos 3D exigentes durante horas mientras cargas la batería, conviene retirarla."
+    },
+    {
+      "question": "¿Por qué las fundas transparentes de TPU se ponen amarillas y las de policarbonato no?",
+      "answer": "El TPU transparente se oxida con la luz ultravioleta, el sudor de las manos y el calor del procesador, adquiriendo un tono amarillento en pocos meses. Por eso muchas fundas híbridas utilizan espalda rígida de policarbonato transparente (mucho más estable al color) rodeada por bordes de TPU opaco o negro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-xiaomi-pad-7-y-7-pro",
+    "mejores-fundas-redmi-pad-pro-y-redmi-pad-se",
+    "redmi-pad-pro-keyboard-oficial-analisis",
+    "dux-ducis-domo-series-xiaomi-pad-analisis"
+  ]
+}

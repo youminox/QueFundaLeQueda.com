@@ -1,0 +1,221 @@
+{
+  "id": 143,
+  "slug": "esr-paper-feel-encima-de-cristal-templado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "protectores-y-lapices",
+  "title": "¿Funciona un Protector Magnético sobre Cristal?",
+  "metaDescription": "Guía práctica sobre protector magnetico encima cristal. Respuesta directa con medidas exactas en milímetros, códigos de modelo y consejos para evitar.",
+  "primaryKeyword": "protector magnetico encima cristal",
+  "secondaryKeywords": [
+    "protector magnetico encima cristal guia",
+    "protector magnetico encima cristal medidas",
+    "compatibilidad protector magnetico encima cristal",
+    "evitar errores protectores y lapices"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "iPad Pro M4 (11\" y 13\"), iPad Air M2/M3 (11\" y 13\"), iPad 10/11 A16 y iPad mini 6/7",
+    "modelCodes": "A2836, A2837, A2925, A2926 / A2902, A2898, A3266, A3268 / A2696, A3354 / A2567",
+    "screenSize": "8.3\" a 13\"",
+    "dimensionsMm": "Cristal base ≤ 0.33 mm (0.25–0.33 mm) + lámina magnética ~0.15 mm = ≤ 0.48 mm totales",
+    "keyAlert": "Superar 0.33 mm en el cristal templado inferior debilita el agarre magnético de la lámina y genera ligeras ondulaciones en trazos lentos."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-15",
+  "publishedAt": "2027-02-15",
+  "updatedAt": "2027-02-15",
+  "readTime": "8 min de lectura",
+  "wordCount": 1528,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí funciona usar un protector magnético encima de un cristal templado, siempre que el vidrio inferior mida 0.33 mm o menos de grosor. Modelos como el ESR Paper-Feel Magnético (~0.15 mm) se fijan con firmeza sobre cristales transparentes estándar como el Spigen Glas.tR EZ Fit (0.33 mm) o láminas de 0.25–0.30 mm. Así mantienes protección permanente 9H frente a golpes y colocas la textura de papel solo al escribir o dibujar.",
+  "products": [
+    {
+      "name": "ESR Paper-Feel Magnético",
+      "badge": "Lámina Desmontable",
+      "bestFor": "Alternar entre pantalla brillante para vídeo y textura papel para apuntes o dibujo",
+      "compatibility": "iPad Pro 11\"/13\" M4 (A2836, A2925), Air M2/M3 (A2902, A2898, A3266, A3268), iPad 10/11 A16 (A2696, A3354)",
+      "material": "Película PET mate flexible con tiras magnéticas laterales",
+      "weight": "Perfil de ~0.15 mm (incluye carpeta rígida de transporte)",
+      "priceRange": "19–28 € / $19–$29",
+      "keySpecs": [
+        "Diseñada para trabajar sobre cristal templado de < 0.33 mm",
+        "Instalación y retirada en segundos sin adhesivos",
+        "Lavable con agua para limpiar el polvo de las tiras"
+      ],
+      "pros": [
+        "No sacrifica de forma permanente el contraste de paneles OLED o Liquid Retina",
+        "Se guarda en su sobre rígido al terminar clase",
+        "Compatible con Apple Pencil y lápices USB-C de terceros"
+      ],
+      "cons": [
+        "Bordes levemente más gruesos que una lámina pegada",
+        "En trazos diagonales muy lentos sobre cristal grueso puede aparecer mínimo jitter"
+      ],
+      "analysis": "El ESR Paper-Feel Magnético está calibrado de fábrica para usarse tanto sobre el vidrio original del iPad como encima de un cristal templado fino de menos de 0.33 mm. Sus bandas imantadas sujetan el marco sin moverse al apoyar la palma y permiten retirar la lámina cuando ves contenido multimedia.",
+      "queryES": "ESR Paper Feel magnetico protector iPad",
+      "queryUS": "ESR Magnetic Paper Feel screen protector iPad"
+    },
+    {
+      "name": "Spigen Glas.tR EZ Fit",
+      "badge": "Cristal Base 9H",
+      "bestFor": "Proteger la pantalla contra caídas y servir de base plana para un protector magnético",
+      "compatibility": "Versiones dedicadas para iPad Pro M4, iPad Air M2/M3, iPad 10/11 A16 e iPad mini",
+      "material": "Vidrio templado aluminosilicato 9H con recubrimiento oleofóbico",
+      "weight": "Grosor estándar de 0.33 mm (con bandeja alineadora)",
+      "priceRange": "18–26 € / $19–$27",
+      "keySpecs": [
+        "Grosor de 0.33 mm justo en el límite compatible",
+        "Bandeja de autoalineación EZ Fit para instalación sin burbujas",
+        "Cubre el marco completo con recorte limpio para sensores Face ID"
+      ],
+      "pros": [
+        "Colocación precisa en un minuto gracias al marco guía",
+        "Superficie lisa y plana que deja asentar las tiras magnéticas",
+        "Alta resistencia real frente a impactos frontales"
+      ],
+      "cons": [
+        "Al estar en el límite de 0.33 mm, la fuerza de sujeción magnética baja ligeramente frente a un vidrio de 0.25 mm",
+        "Más rígido y pesado que una película PET simple"
+      ],
+      "analysis": "El Spigen Glas.tR EZ Fit es una de las bases transparentes más fiables en Amazon por su bandeja alineadora exacta y su grosor de 0.33 mm. Aunque no lleva imanes propios, queda lo bastante plano para apoyar encima una lámina magnética desmontable sin que el borde de la cámara estorbe.",
+      "queryES": "Spigen Glas tR EZ Fit cristal templado iPad",
+      "queryUS": "Spigen GlasTR EZ Fit tempered glass iPad"
+    }
+  ],
+  "sections": [
+    {
+      "id": "grosor-milimetros-agarre-magnetico-sobre-cristal",
+      "heading": "Por qué el grosor en milímetros decide si el imán sujeta o patina",
+      "level": 2,
+      "paragraphs": [
+        "Colocar un protector magnético encima de un cristal templado no depende de la suerte, sino de la distancia entre los imanes de la lámina y el marco metálico interno del iPad. Fabricantes como ESR fijan el límite oficial en 0.33 mm de espesor para el cristal inferior porque la fuerza magnética cae rápido con cada décima de milímetro adicional.",
+        "Cuando montas un cristal ultrafino de 0.25 mm a 0.30 mm, las tiras laterales del ESR Paper-Feel Magnético (alrededor de 0.15 mm) cierran con firmeza y soportan el apoyo continuo de la muñeca. Si en cambio instalas un vidrio económico grueso de 0.40 o 0.45 mm, el borde se despega al deslizar la mano."
+      ],
+      "bullets": [
+        "Cristal base de 0.25–0.30 mm: sujeción firme y cero deslizamiento lateral.",
+        "Cristal base de 0.33 mm (como Spigen EZ Fit): sujeción válida en el umbral máximo recomendado.",
+        "Cristal base de ≥ 0.40 mm o con borde 2.5D muy curvado: alto riesgo de esquinas levantadas."
+      ]
+    },
+    {
+      "id": "tabla-combinaciones-grosor-trazo-apple-pencil",
+      "heading": "Tabla de combinaciones por grosor total y respuesta del lápiz",
+      "level": 2,
+      "paragraphs": [
+        "Sumar dos capas sobre el panel táctil modifica la distancia física entre la punta del Apple Pencil (1.0 mm) o de un lápiz compatible y la matriz capacitiva. Mientras el conjunto se mantenga por debajo de 0.48 mm totales, el rechazo de palma y la sensibilidad a la inclinación responden con normalidad.",
+        "El problema aparece cuando superas esa barrera o combinas dos superficies rugosas. La tabla siguiente resume cómo responde cada configuración medida en milímetros para que elijas la base adecuada antes de comprar."
+      ],
+      "table": {
+        "caption": "Comportamiento real de un protector magnético según el grosor del cristal base",
+        "headers": [
+          "Configuración en pantalla",
+          "Grosor total aprox.",
+          "Fuerza de sujeción",
+          "Precisión del trazo",
+          "Veredicto práctico"
+        ],
+        "rows": [
+          [
+            "Vidrio desnudo + lámina magnética",
+            "~0.15 mm",
+            "Máxima (fijación directa)",
+            "Sin paralaje ni ondulaciones",
+            "Ideal si usas funda con tapa rígida"
+          ],
+          [
+            "Cristal 0.25 mm + lámina magnética",
+            "~0.40 mm",
+            "Alta (estable al apoyar palma)",
+            "Trazos limpios en apuntes y bocetos",
+            "Combinación más equilibrada"
+          ],
+          [
+            "Spigen EZ Fit 0.33 mm + lámina magnética",
+            "~0.48 mm",
+            "Media-alta (en el límite oficial)",
+            "Muy buena; mínima ondulación lenta",
+            "Funciona bien sin apretar bordes"
+          ],
+          [
+            "Cristal grueso 0.45 mm + lámina magnética",
+            "~0.60 mm",
+            "Débil (se desplaza al escribir)",
+            "Líneas diagonales con jitter visible",
+            "Combinación desaconsejada"
+          ],
+          [
+            "Cristal templado mate solo (0.33 mm)",
+            "0.33 mm",
+            "Adhesivo permanente",
+            "Ondulación leve en líneas lentas",
+            "Pierde nitidez OLED de forma fija"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "doble-capa-paralaje-ondulaciones-sensibilidad-tactil",
+      "heading": "Efecto de la doble capa en el paralaje, el trazo y el tacto",
+      "level": 2,
+      "paragraphs": [
+        "La pregunta técnica más repetida al usar un protector magnético encima de cristal es si aparecen líneas temblorosas (jitter) al dibujar despacio. A unos 0.48 mm combinados, en escritura rápida de apuntes no notarás diferencia apreciable, pero al trazar diagonales lentas con regla digital en Procreate puede surgir una ligera onda.",
+        "También conviene vigilar la cámara de aire microscópica entre el cristal inferior y la lámina magnética. Como el centro del protector magnético no lleva pegamento, una presión suave de los dedos puede sentirse algo más hueca que en una película adhesiva, aunque al apoyar la palma el conjunto queda asentado."
+      ],
+      "callout": {
+        "label": "Ojo con la funda puesta",
+        "text": "Las fundas antigolpes con labio frontal muy elevado (como carcasas rugged de silicona gruesa) presionan las tiras magnéticas y las arquean. Deja al menos 1.5 mm libres respecto al marco negro del vidrio."
+      }
+    },
+    {
+      "id": "compatibilidad-exacta-codigos-modelo-ipad",
+      "heading": "Compatibilidad exacta por código de modelo de iPad y sensores",
+      "level": 2,
+      "paragraphs": [
+        "Elegir la medida de pantalla en pulgadas no basta para evitar errores en protectores y lápices. Un iPad Air de 11 pulgadas M2/M3 (códigos A2902, A2903, A3266, A3268) mide 247.6 × 178.5 mm y tiene la cámara frontal en el borde largo horizontal, mientras un iPad Pro 11 M4 (A2836, A2837) mide 249.7 × 177.5 mm.",
+        "Esa diferencia de apenas 2.1 mm de altura y el cambio de posición de los micrófonos y sensores Face ID hacen que la lámina magnética de una generación no alinee sus tiras ni sus recortes sobre la otra. Revisa siempre el código AXXXX grabado en la parte trasera antes de añadir ambos productos al carrito."
+      ],
+      "bullets": [
+        "iPad Pro 13\" M4 (A2925, A2926) ≠ iPad Air 13\" M2/M3 (A2898, A3268): medidas de 281.6 mm vs 280.6 mm y distinto recorte de cámara.",
+        "iPad 10 (A2696, A2757) e iPad 11 A16 (A3354): comparten dimensiones de 248.6 × 179.5 mm y admiten el mismo cristal y lámina magnética.",
+        "iPad mini 6 y 7 (A2567, A2993): chasis de 195.4 × 134.8 mm (8.3\") con formato propio incompatible con el resto."
+      ]
+    },
+    {
+      "id": "instalacion-limpieza-doble-protector-sin-burbujas-ni-aranazos",
+      "heading": "Cómo instalar ambas capas sin atrapar polvo ni rayar el cristal base",
+      "level": 2,
+      "paragraphs": [
+        "Si decides combinar un cristal tipo Spigen EZ Fit con un ESR Paper-Feel Magnético, instala primero el vidrio templado con su bandeja alineadora en un baño con vapor asentado o una mesa limpia, y espera 24 horas para que el adhesivo cure por completo en los bordes antes de imantar la lámina.",
+        "El mayor enemigo de este sistema doble es el polvo atrapado entre las dos capas: una simple mota dura rozada por la punta del lápiz marca círculos sobre el recubrimiento oleofóbico del cristal. Limpia ambos planos con microfibra seca antes de cada sesión y guarda la lámina magnética dentro de su carpeta rígida."
+      ],
+      "callout": {
+        "label": "Evita este error",
+        "text": "Nunca limpies las tiras de sujeción magnética o siliconada con alcohol ni toallitas húmedas agresivas: resecan la banda de agarre y pierden fricción frente al vidrio. Basta con agua tibia y secado al aire."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Funciona el ESR Paper-Feel Magnético encima del cristal Spigen Glas.tR EZ Fit?",
+      "answer": "Sí funciona. El Spigen Glas.tR EZ Fit tiene un grosor de 0.33 mm y queda justo dentro de la tolerancia máxima que indica ESR para sus protectores magnéticos. La lámina se fija sobre el vidrio plano y ofrece fricción para tomar apuntes, aunque notarás un agarre un poco más firme sobre cristales de 0.25 a 0.30 mm."
+    },
+    {
+      "question": "¿Se nota retraso o trazos temblorosos con el Apple Pencil al llevar dos capas?",
+      "answer": "No hay retraso perceptible en la latencia al tomar notas rápidas ni en el rechazo de palma cuando el grosor combinado queda por debajo de 0.48 mm. Sin embargo, al trazar líneas diagonales muy lentas en aplicaciones de dibujo puede aparecer una ligera ondulación (jitter) mayor que sobre un vidrio sin protector."
+    },
+    {
+      "question": "¿Puedo usar funda libro o Magic Keyboard con cristal templado y protector magnético puestos?",
+      "answer": "En la mayoría de fundas libro delgadas sí cierra sin problema porque la lámina añade solo ~0.15 mm, pero en un Magic Keyboard con tolerancias muy justas conviene retirar la lámina magnética y guardarla en su sobre rígido antes de cerrar la tapa para no marcar el aluminio o el cristal."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-protectores-pantalla-textura-papel-ipad-tablets",
+    "mejores-lapices-digitales-ipad-y-tablets-amazon",
+    "metapen-pencil-a8-y-m2-analisis-opiniones",
+    "logitech-crayon-usb-c-ipad-analisis"
+  ]
+}

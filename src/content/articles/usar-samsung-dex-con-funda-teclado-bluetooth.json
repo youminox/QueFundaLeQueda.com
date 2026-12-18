@@ -1,0 +1,218 @@
+{
+  "id": 240,
+  "slug": "usar-samsung-dex-con-funda-teclado-bluetooth",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fundas-samsung-tab",
+  "title": "Cómo Configurar Samsung DeX con Funda Teclado",
+  "metaDescription": "Guía práctica sobre samsung dex con teclado bluetooth. Respuesta directa con medidas exactas en milímetros, códigos de modelo y consejos para evitar.",
+  "primaryKeyword": "samsung dex con teclado bluetooth",
+  "secondaryKeywords": [
+    "samsung dex con teclado bluetooth guia",
+    "samsung dex con teclado bluetooth medidas",
+    "compatibilidad samsung dex con teclado bluetooth",
+    "evitar errores fundas samsung tab"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "Samsung Galaxy Tab S10+ / S10 Ultra, Tab S9 / S9 FE, Tab S6 Lite y Tab A9+ (One UI con DeX)",
+    "modelCodes": "SM-X820 / SM-X920 / SM-X710 / SM-X510 / SM-P620 / SM-X210",
+    "screenSize": "10.4\" / 10.9\" / 11.0\" / 12.4\" / 13.1\" / 14.6\"",
+    "dimensionsMm": "254,3 × 165,8 mm (S9/S9 FE) | 257,1 × 168,7 mm (A9+) | 285,4 × 185,4 mm (S10+/S9+)",
+    "keyAlert": "La Tab A9 de 8,7\" (SM-X110) no incluye DeX; las Tab S9 FE, S6 Lite y A9+ ejecutan DeX solo en la pantalla de la tablet sin salida de vídeo por USB-C."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-17",
+  "publishedAt": "2027-04-17",
+  "updatedAt": "2027-04-17",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para usar Samsung DeX con un teclado Bluetooth, empareja la funda teclado en Ajustes > Conexiones > Bluetooth y activa DeX desde el panel rápido superior. Después, ajusta la distribución en Ajustes > Administración general > Teclado físico > Español para recuperar la Ñ y desactiva el teclado en pantalla dentro de Ajustes > Dispositivos conectados > Samsung DeX > Teclado. Comprueba antes si tu modelo admite DeX en pantalla o también por monitor externo.",
+  "products": [
+    {
+      "name": "Dexnor Floating Keyboard Case para Samsung Galaxy Tab",
+      "badge": "Estilo portátil con trackpad",
+      "bestFor": "Quienes quieren bisagra flotante magnética, teclas retroiluminadas y trackpad multitáctil para navegar en Samsung DeX",
+      "compatibility": "Versiones dedicadas para Tab S9 / S9 FE / S10 FE (10,9\"–11\") y para Tab S9+ / S10+ / S9 FE+ / S8+ (12,4\")",
+      "material": "Exterior de cuero sintético PU, bisagra de aleación de aluminio y base magnética",
+      "weight": "650–780 g según talla",
+      "priceRange": "85–125 € / $89–$130",
+      "keySpecs": [
+        "Conexión Bluetooth estable con trackpad integrado compatible con gestos DeX",
+        "Retroiluminación LED en 7 colores con niveles de brillo regulables",
+        "Batería interna recargable por USB-C (~800 mAh) y ranura para S Pen"
+      ],
+      "pros": [
+        "Equilibrio firme sobre el regazo o mesas pequeñas sin pie trasero",
+        "Prescinde de ratón externo gracias al panel táctil amplio"
+      ],
+      "cons": [
+        "Añade peso considerable y aumenta el grosor del equipo cerrado",
+        "Cada talla es exclusiva: 11\" y 12,4\" no son intercambiables"
+      ],
+      "analysis": "La Dexnor Floating Keyboard convierte las Galaxy Tab S9, S9 FE o S10+ en un entorno DeX muy cercano a un portátil tradicional. Su trackpad responde bien al arrastre de ventanas y al clic derecho contextual en escritorio, aunque debes confirmar tu código SM en Amazon para no mezclar el molde de 11\" con el de 12,4\".",
+      "queryES": "Dexnor teclado flotante funda Samsung Galaxy Tab",
+      "queryUS": "Dexnor floating keyboard case Samsung Galaxy Tab"
+    },
+    {
+      "name": "Logitech Keys-To-Go 2 (Distribución Universal)",
+      "badge": "Ultraligero para llevar aparte",
+      "bestFor": "Usuarios de Tab A9+, S6 Lite o S9 FE que ya tienen funda con atril y buscan un teclado mínimo",
+      "compatibility": "Cualquier Samsung Galaxy Tab con Android 12 o superior vía Bluetooth Low Energy (incluye DeX)",
+      "material": "Teclado de tijera con cubierta integrada protectora y cuerpo de plástico reciclado",
+      "weight": "222 g",
+      "priceRange": "69–89 € / $69–$79",
+      "keySpecs": [
+        "Dimensiones ultrafinas de 250 × 105 × 4,35–8,97 mm con tapa incorporada",
+        "Emparejamiento Easy-Switch hasta con 3 dispositivos mediante Bluetooth LE",
+        "Fila superior con accesos directos multimedia, brillo y captura"
+      ],
+      "pros": [
+        "Compatible con todas las medidas de tablet porque no envuelve el chasis",
+        "Apenas pesa 222 g y cabe en cualquier mochila junto a la funda diaria"
+      ],
+      "cons": [
+        "No incluye trackpad ni sirve como soporte para sostener la tablet",
+        "Debes elegir la versión Universal (no la exclusiva de Apple) para teclas Android"
+      ],
+      "analysis": "El Logitech Keys-To-Go 2 resulta ideal si utilizas una tablet como la Galaxy Tab A9+ (257,1 mm) para la que casi no existen fundas magnéticas con trackpad. Mide 250 × 105 mm, pesa solo 222 g y funciona sin problemas en Samsung DeX siempre que escojas la edición Universal con tecla Ñ española.",
+      "queryES": "Logitech Keys To Go 2 teclado español universal",
+      "queryUS": "Logitech Keys-To-Go 2 universal bluetooth keyboard"
+    }
+  ],
+  "sections": [
+    {
+      "id": "modelos-galaxy-tab-compatibles-con-samsung-dex",
+      "heading": "Qué modelos Samsung Galaxy Tab admiten DeX en pantalla y en monitor",
+      "level": 2,
+      "paragraphs": [
+        "Antes de invertir en una funda teclado para trabajar con Samsung DeX conviene comprobar qué nivel de soporte ofrece tu tablet. La mayoría de modelos modernos de la familia Galaxy Tab S y la Tab A9+ integran el entorno de escritorio en pantalla, pero solo la serie S principal (sin apellido FE ni Lite) incorpora salida de vídeo por puerto USB-C para conectarse a un monitor externo por cable.",
+        "También cambia la experiencia de inicio según One UI: en las versiones recientes puedes alternar entre «Nuevo DeX», que mantiene tu fondo y widgets con ventanas libres encima, y «DeX Clásico», más cercano a un escritorio tradicional con barra de tareas inferior. En la tabla inferior resumimos compatibilidad real y medidas en milímetros para escoger accesorios sin sorpresas."
+      ],
+      "table": {
+        "caption": "Compatibilidad de Samsung DeX, salida a monitor externo y medidas por modelo",
+        "headers": [
+          "Modelo Galaxy Tab",
+          "Códigos SM",
+          "Medidas (mm)",
+          "DeX en tablet",
+          "Monitor externo (USB-C)"
+        ],
+        "rows": [
+          [
+            "Tab S10+ / S10 Ultra",
+            "SM-X820 / SM-X920",
+            "285,4×185,4 / 326,4×208,6",
+            "Sí (Clásico y Nuevo)",
+            "Sí (cable HDMI/DP e inalámbrico)"
+          ],
+          [
+            "Tab S9 / S9+ / S9 Ultra",
+            "SM-X710 / X810 / X910",
+            "254,3×165,8 / 285,4×185,4",
+            "Sí (Clásico y Nuevo)",
+            "Sí (cable HDMI/DP e inalámbrico)"
+          ],
+          [
+            "Tab S9 FE / S9 FE+ / S10 FE",
+            "SM-X510 / X610 / X520",
+            "254,3×165,8 / 285,4×185,4",
+            "Sí (solo en pantalla)",
+            "No (USB-C 2.0 sin salida vídeo)"
+          ],
+          [
+            "Tab S6 Lite (2020/22/24)",
+            "SM-P610 / P613 / P620",
+            "244,5 × 154,3 × 7,0",
+            "Sí (solo en pantalla)",
+            "No (sin salida HDMI por cable)"
+          ],
+          [
+            "Tab A9+ (11\")",
+            "SM-X210 / SM-X216B",
+            "257,1 × 168,7 × 6,9",
+            "Sí (solo en pantalla)",
+            "No (sin salida HDMI por cable)"
+          ],
+          [
+            "Tab A9 (8,7\")",
+            "SM-X110 / SM-X115",
+            "211,0 × 124,7 × 8,0",
+            "No compatible",
+            "No"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pasos-para-emparejar-teclado-bluetooth-y-activar-dex",
+      "heading": "Paso a paso para emparejar el teclado Bluetooth y activar el modo DeX",
+      "level": 2,
+      "paragraphs": [
+        "Configurar samsung dex con teclado bluetooth lleva menos de dos minutos si sigues el orden correcto. Primero enciende la funda teclado o pulsa su botón de emparejamiento (normalmente Fn + C o un pulsador lateral dedicado) hasta que el LED parpadee. En tu Galaxy Tab abre Ajustes > Conexiones > Bluetooth, selecciona el nombre del teclado (por ejemplo, Dexnor Keyboard o Keys-To-Go 2) y confirma la vinculación.",
+        "Con el teclado enlazado, desliza dos veces desde el borde superior de la pantalla para abrir los ajustes rápidos y pulsa el icono de «DeX». Si no aparece en la primera página de iconos, ve a Ajustes > Dispositivos conectados > Samsung DeX y actívalo manualmente. Desde ese mismo menú puedes elegir entre DeX Clásico, ideal si trabajas con muchas ventanas flotantes y barras de herramientas, o Nuevo DeX si prefieres transiciones rápidas con tus gestos táctiles habituales."
+      ],
+      "callout": {
+        "label": "Evita que salte el teclado virtual en pantalla",
+        "text": "Si al pulsar un cuadro de texto aparece el teclado táctil tapando media pantalla, entra en Ajustes > Dispositivos conectados > Samsung DeX > Teclado y desactiva «Mostrar teclado en pantalla en Samsung DeX»."
+      }
+    },
+    {
+      "id": "configurar-distribucion-espanol-y-atajos-en-dex",
+      "heading": "Ajustar la distribución español con Ñ, sensibilidad del trackpad y atajos clave",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los fallos más frecuentes tras conectar un teclado Bluetooth nuevo es escribir en inglés sin tildes o encontrar los símbolos desplazados. Para solucionarlo entra en Ajustes > Administración general > Teclado físico, toca sobre el nombre de tu teclado Bluetooth conectado y entra en «Configurar distribuciones de teclado» para seleccionar Español. Si alternas idiomas, Ctrl + Espacio cambia de idioma al vuelo.",
+        "Dentro del mismo apartado de Administración general > Ratón y panel táctil puedes regular la velocidad del puntero y activar el desplazamiento natural si el trackpad de tu funda teclado resulta lento al mover ventanas en DeX. Memorizar cinco atajos agiliza muchísimo el trabajo diario sin tocar la pantalla."
+      ],
+      "bullets": [
+        "Alt + Tab: alterna al instante entre ventanas abiertas dentro de Samsung DeX.",
+        "Alt + F4: cierra la ventana activa del escritorio igual que en Windows.",
+        "Meta (tecla Win/Cmd) + Enter: regresa a la pantalla principal de DeX o minimiza distracciones.",
+        "Meta + / (barra inclinada): abre la ventana con todos los atajos compatibles de la app abierta."
+      ]
+    },
+    {
+      "id": "diferencias-entre-funda-teclado-bluetooth-y-pines-pogo",
+      "heading": "Funda teclado Bluetooth frente a teclado oficial por pines pogo",
+      "level": 2,
+      "paragraphs": [
+        "Las fundas oficiales Book Cover Keyboard de Samsung se conectan mediante tres pines pogo metálicos en el borde inferior de la tablet, lo que elimina baterías internas y permite activar Samsung DeX automáticamente al acoplar el teclado si marcas esa opción en Ajustes. En cambio, las fundas teclado Bluetooth como la Dexnor Floating Keyboard o teclados externos como el Logitech Keys-To-Go 2 dependen de su propia batería y no disparan DeX de forma automática al abrir la tapa.",
+        "A cambio de pulsar manualmente el icono de DeX en el panel rápido, una solución Bluetooth aporta dos ventajas claras: puedes separar el teclado del atril para escribir más cómodo o usar un monitor elevado, y el coste suele ser entre un 40 % y un 60 % inferior al del accesorio oficial con trackpad. Además, tablets sin pines pogo dedicados en el borde —como la Galaxy Tab S6 Lite— solo pueden usar teclados Bluetooth."
+      ]
+    },
+    {
+      "id": "consejos-para-evitar-errores-fundas-samsung-tab-al-usar-dex",
+      "heading": "Cómo evitar errores de compatibilidad en fundas Samsung Tab con teclado",
+      "level": 2,
+      "paragraphs": [
+        "Para evitar errores en fundas samsung tab al buscar tu teclado, el mayor peligro está en mezclar variantes de 11 pulgadas o versiones FE con los modelos estándar. Aunque la Tab S9 (SM-X710) y la Tab S9 FE (SM-X510) miden 254,3 × 165,8 mm y suelen compartir fundas magnéticas flotantes como la Dexnor de 11\", la Galaxy Tab A9+ (SM-X210) alcanza 257,1 × 168,7 mm y carece de la misma matriz trasera de imanes, de modo que nunca encajará en una carcasa magnética pensada para la serie S.",
+        "Comprueba también dos detalles físicos antes de pagar: primero, que la fotografía del producto muestre tecla Enter alta y tecla Ñ serigrafiada (distribución Español ISO) si no quieres memorizar posiciones inglesas; segundo, que el grosor y el peso extra te resulten cómodos. Una carcasa con bisagra flotante suma entre 650 y 780 g, duplicando el peso de la tablet, mientras que combinar una funda libro ligera con un teclado suelto de 222 g como el Keys-To-Go 2 reparte mejor la carga en la mochila."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede usar Samsung DeX con un teclado Bluetooth sin trackpad?",
+      "answer": "Sí, Samsung DeX funciona perfectamente con teclados sin trackpad como el Logitech Keys-To-Go 2. Podrás abrir ventanas, usar Alt + Tab y escribir en procesador de textos, tocando la pantalla con el dedo o el S Pen para mover ventanas, o emparejando además un ratón Bluetooth compacto."
+    },
+    {
+      "question": "¿La Galaxy Tab A9+ es compatible con Samsung DeX y fundas teclado flotantes?",
+      "answer": "La Galaxy Tab A9+ (SM-X210) sí admite Samsung DeX directamente en su propia pantalla tras actualizar One UI, aunque no envía vídeo por cable a un monitor. Sin embargo, sus 257,1 × 168,7 mm no encajan en fundas magnéticas de Tab S9/S9 FE; conviene usar una funda específica con teclado desmontable o un teclado Bluetooth universal."
+    },
+    {
+      "question": "¿Por qué no funciona la tecla Ñ al activar Samsung DeX con mi funda Bluetooth?",
+      "answer": "Android asigna por defecto la distribución inglés EE. UU. a muchos teclados Bluetooth genéricos. Para corregirlo, ve a Ajustes > Administración general > Teclado físico, pulsa el nombre de tu teclado y selecciona Español en el apartado de distribuciones. Con eso volverán la Ñ y las tildes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-samsung-galaxy-tab-a9-plus",
+    "mejores-fundas-samsung-galaxy-tab-s9-fe",
+    "mejores-fundas-samsung-galaxy-tab-s10-plus-y-ultra",
+    "mejores-fundas-spigen-tablets-comparativa"
+  ],
+  "wordCount": 1678,
+  "readTime": "8 min de lectura"
+}

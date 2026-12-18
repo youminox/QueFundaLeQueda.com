@@ -1,0 +1,208 @@
+{
+  "id": 91,
+  "slug": "como-medir-tablet-pulgadas-y-milimetros",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fundas-lenovo-huawei",
+  "title": "Cómo Medir tu Tablet en Pulgadas y Milímetros",
+  "metaDescription": "Guía práctica sobre como medir una tablet en pulgadas. Respuesta directa con medidas exactas en milímetros, códigos de modelo y consejos para evitar.",
+  "primaryKeyword": "como medir una tablet en pulgadas",
+  "secondaryKeywords": [
+    "como medir una tablet en pulgadas guia",
+    "como medir una tablet en pulgadas medidas",
+    "compatibilidad como medir una tablet en pulgadas",
+    "evitar errores fundas lenovo huawei"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "Lenovo Tab M11, Tab Plus, M10 Plus (3ª Gen) y Huawei MatePad 11.5 / SE 11",
+    "modelCodes": "TB330FU / TB350FU / TB125FU / TB128FU / BTK-W09 / AGS6-W09",
+    "screenSize": "10.6\" / 11.0\" / 11.5\"",
+    "dimensionsMm": "251.2×158.8 (M10+ 3G) | 252.3×163.8 (SE 11) | 255.3×166.3 (M11) | 260.9×176.8 (MatePad 11.5)",
+    "keyAlert": "La diagonal en pulgadas mide solo la pantalla iluminada (1 pulgada = 25.4 mm); para fundas rígidas o sleeves mandan el ancho, el alto y el grosor total en milímetros."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-14",
+  "publishedAt": "2027-01-14",
+  "updatedAt": "2027-01-14",
+  "readTime": "8 min de lectura",
+  "wordCount": 1495,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para saber como medir una tablet en pulgadas, coloca una regla sobre la pantalla encendida y mide la diagonal solo del área de imagen (de esquina a esquina útil, sin contar los marcos negros) en centímetros, luego divide entre 2.54. Aun así, para elegir funda o estuche rígido necesitas el ancho, alto y grosor exteriores en milímetros más el código exacto del modelo.",
+  "products": [
+    {
+      "name": "Tomtoc Sleeve 11",
+      "badge": "Estuche acolchado para 11 pulgadas",
+      "bestFor": "Tablets compactas de hasta 256 mm de largo como Lenovo Tab M10 Plus 3ª Gen, Tab M11 o Huawei MatePad SE 11",
+      "compatibility": "Interior de 256.5 × 193 × 12.7 mm (versión Light-A18) o 251 × 194 × 20 mm (Light-B18)",
+      "material": "Poliéster reciclado resistente a salpicaduras con interior de felpa suave y protección CornerArmor",
+      "weight": "~210 g",
+      "priceRange": "22–30 € / $24–$33",
+      "keySpecs": [
+        "Bolsillo frontal con cremallera para cargador, cable USB-C y lápiz óptico",
+        "Refuerzo amortiguador en las esquinas inferiores contra golpes",
+        "Cremallera YKK de recorrido suave con solapa protectora interior"
+      ],
+      "pros": [
+        "Ajuste muy ceñido sin volumen sobrante en mochilas urbanas",
+        "Protege eficazmente si transportas la tablet con funda fina puesta"
+      ],
+      "cons": [
+        "Demasiado justa para modelos de 11.5 pulgadas como MatePad 11.5 o Lenovo Tab Plus"
+      ],
+      "analysis": "La Tomtoc Sleeve 11 encaja con margen seguro en tablets de 10.6 a 11 pulgadas que no superen los 256 mm de longitud, como la Lenovo Tab M11 (255.26 mm) sin carcasa gruesa o la Huawei MatePad SE 11 (252.3 mm). Si usas funda libro con portalápiz, revisa el holgado antes de elegir.",
+      "queryES": "Tomtoc funda sleeve 11 pulgadas tablet",
+      "queryUS": "Tomtoc 11 inch tablet sleeve"
+    },
+    {
+      "name": "MoKo Sleeve 12",
+      "badge": "Mayor holgura para 11.5 y 12 pulgadas",
+      "bestFor": "Huawei MatePad 11.5 PaperMatte, Lenovo Tab Plus o tablets de 11\" que ya llevan funda teclado o carcasa rugosa",
+      "compatibility": "Interior amplio de aprox. 310 × 240 × 20 mm (formato 12–12.9 pulgadas)",
+      "material": "Exterior de poliéster resistente al desgaste, espuma acolchada y forro de microfibra",
+      "weight": "~240 g",
+      "priceRange": "17–24 € / $18–$26",
+      "keySpecs": [
+        "Amplio margen longitudinal para chasis de 260 mm a 290 mm",
+        "Espacio suficiente para guardar la tablet con funda tipo libro o teclado acoplado",
+        "Bolsillo delantero plano para libreta, adaptador o stylus"
+      ],
+      "pros": [
+        "Evita que las cremalleras rocen las esquinas de equipos de 11.5 pulgadas",
+        "Precio económico y compatibilidad multiplataforma para futuros cambios de equipo"
+      ],
+      "cons": [
+        "En tablets de 10.6 pulgadas sobra espacio lateral y baila ligeramente al caminar"
+      ],
+      "analysis": "La MoKo Sleeve 12 resuelve el fallo habitual de quienes compran una funda de 11 pulgadas para la Huawei MatePad 11.5 PaperMatte (260.88 mm) o la Lenovo Tab Plus (268.3 mm). Sus ~310 × 240 mm interiores permiten meter la tablet incluso con estuche rígido o soporte abultado sin forzar la costura.",
+      "queryES": "MoKo funda sleeve 12 pulgadas tablet",
+      "queryUS": "MoKo 12 inch tablet sleeve"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-oro-pantalla-vs-chasis-exterior",
+      "heading": "Pantalla frente a chasis exterior: el error más común al medir",
+      "level": 2,
+      "paragraphs": [
+        "Quien busca como medir una tablet en pulgadas suele cometer el mismo fallo inicial: apoyar el metro sobre el cristal completo de esquina a esquina, incluyendo los bordes negros alrededor del panel. Ese dato infla la cifra real entre 0.6 y 1.2 pulgadas y provoca compras equivocadas en Amazon, porque los fabricantes nombran sus equipos únicamente por la diagonal del área iluminada.",
+        "Para obtener las pulgadas comerciales reales debes encender la pantalla con un fondo blanco y medir en línea recta desde una esquina del píxel visible hasta la esquina opuesta. Divide esos centímetros entre 2.54 (o los milímetros entre 25.4). Por ejemplo, una pantalla cuya diagonal útil mide 27.9 cm equivale exactamente a 11 pulgadas, aunque el cuerpo exterior alcance 29.7 cm de esquina a esquina."
+      ],
+      "bullets": [
+        "1 pulgada equivale exactamente a 25.4 milímetros (2.54 centímetros).",
+        "Mide siempre con la pantalla encendida para distinguir dónde acaba el panel y empieza el bisel.",
+        "Una funda rígida nunca se elige por pulgadas, sino por medidas externas en milímetros y código de modelo."
+      ]
+    },
+    {
+      "id": "tabla-equivalencias-y-medidas-lenovo-huawei",
+      "heading": "Tabla de equivalencias: pulgadas de pantalla frente a milímetros reales",
+      "level": 2,
+      "paragraphs": [
+        "Dos tablets anunciadas con las mismas pulgadas pueden tener cuerpos incompatibles si cambia la relación de aspecto (16:10 frente a 3:2 o 5:3) o el grosor de los marcos. En el catálogo actual de Lenovo y Huawei ocurre constantemente: la MatePad SE 11 y la Lenovo Tab M11 se venden como 11 pulgadas, pero difieren casi 3 mm de largo y 2.5 mm de ancho.",
+        "Más llamativo resulta el caso de la Huawei MatePad 11.5 PaperMatte y la Lenovo Tab Plus. Ambas rondan las 11.5 pulgadas de pantalla, pero la Huawei apuesta por un formato 3:2 más alto y delgado (6.85 mm), mientras que la Lenovo alcanza los 268.3 mm de largo y hasta 13.58 mm de grosor en la zona del soporte integrado."
+      ],
+      "table": {
+        "caption": "Conversión de pulgadas a milímetros y dimensiones reales de chasis en Lenovo y Huawei",
+        "headers": [
+          "Modelo de tablet",
+          "Código oficial",
+          "Diagonal pantalla",
+          "Diagonal útil (mm)",
+          "Medidas chasis (mm)"
+        ],
+        "rows": [
+          [
+            "Lenovo Tab M10 Plus (3ª Gen)",
+            "TB125FU / TB128FU",
+            "10.61\" (5:3)",
+            "269.5 mm",
+            "251.2 × 158.8 × 7.45"
+          ],
+          [
+            "Huawei MatePad SE 11",
+            "AGS6-W09 / AGS6-L09",
+            "11.0\" (16:10)",
+            "279.4 mm",
+            "252.3 × 163.8 × 6.90"
+          ],
+          [
+            "Lenovo Tab M11",
+            "TB330FU / TB330XU",
+            "11.0\" (16:10)",
+            "279.4 mm",
+            "255.26 × 166.31 × 7.15"
+          ],
+          [
+            "Huawei MatePad 11.5 PaperMatte",
+            "BTK-W09",
+            "11.5\" (3:2)",
+            "292.1 mm",
+            "260.88 × 176.82 × 6.85"
+          ],
+          [
+            "Lenovo Tab Plus",
+            "TB350FU",
+            "11.5\" (5:3)",
+            "292.1 mm",
+            "268.3 × 174.25 × 7.77–13.58"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-como-medir-alto-ancho-grosor",
+      "heading": "Cómo medir tu tablet paso a paso para elegir funda o sleeve sin fallos",
+      "level": 2,
+      "paragraphs": [
+        "Si necesitas verificar la compatibilidad antes de pedir una funda universal, un soporte de coche o una bolsa acolchada, sigue esta guía práctica sobre una mesa plana. Apoya la tablet boca abajo sobre un folio limpio y marca con lápiz los extremos izquierdo, derecho, superior e inferior para evitar el error de perspectiva al mirar la regla.",
+        "Después mide la distancia entre marcas en milímetros y anota tres cifras: largo (eje horizontal), ancho (eje vertical) y grosor máximo en la zona más abultada, ya sea el módulo de cámaras o la bisagra trasera. Si piensas guardar la tablet dentro de una funda sleeve sin quitarle la carcasa protectora o el lápiz acoplado en el borde, toma las medidas con todo montado."
+      ],
+      "callout": {
+        "label": "Ojo con el margen en sleeves acolchadas",
+        "text": "Para bolsas con cremallera, asegúrate de que el interior del estuche supere al menos en 8–10 mm el largo y ancho de tu tablet (con su funda puesta) para evitar que los dientes de la cremallera rayen el aluminio."
+      }
+    },
+    {
+      "id": "por-que-las-pulgadas-no-garantizan-compatibilidad",
+      "heading": "Por qué dos tablets de 11 pulgadas no comparten funda rígida",
+      "level": 2,
+      "paragraphs": [
+        "Un aspecto clave de la compatibilidad de carcasas es entender que incluso 1.5 milímetros de diferencia arruinan el encaje de un estuche de TPU o policarbonato. Si el molde es más estrecho, la esquina de aluminio no entra o levanta el cristal templado; si sobra espacio, el equipo baila y los botones de volumen quedan desplazados respecto a los relieves de goma.",
+        "Además del tamaño exterior, cada fabricante mueve el módulo de cámara trasera, los pines pogo magnéticos, el puerto USB-C, el lector de huellas lateral y la rejilla de los cuatro altavoces. Para evitar errores en fundas Lenovo y Huawei, comprueba siempre la tabla de códigos (por ejemplo TB330FU o BTK-W09) en Ajustes > Acerca de la tablet antes de fiarte del tamaño en pulgadas del título."
+      ]
+    },
+    {
+      "id": "elegir-entre-sleeve-11-y-sleeve-12-en-amazon",
+      "heading": "Cuándo conviene comprar una sleeve de 11 pulgadas frente a una de 12",
+      "level": 2,
+      "paragraphs": [
+        "Cuando buscas una funda tipo sobre para transportar el equipo en la mochila, la regla de las pulgadas cambia: la etiqueta «11 pulgadas» de muchas sleeves sigue tomando como referencia las medidas compactas del iPad de 11\" (alrededor de 247–249 mm de largo). Por ese motivo, una Lenovo Tab M11 de 255.26 mm entra muy justa en la Tomtoc Sleeve 11 estándar y no cabe si lleva puesta una carcasa gruesa.",
+        "En cambio, si tienes una Huawei MatePad 11.5 PaperMatte (260.88 mm) o una Lenovo Tab Plus (268.3 mm), la elección acertada es subir directamente a un formato superior como la MoKo Sleeve 12. Ganarás holgura real para meter la tablet con su funda libro, el lápiz magnético acoplado en el canto y el cable de carga sin forzar las esquinas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cómo paso de centímetros a pulgadas para saber el tamaño de mi tablet?",
+      "answer": "Mide la diagonal de la pantalla iluminada en centímetros (sin incluir los marcos negros) y divide el resultado entre 2.54. Por ejemplo, 27.94 cm dividido entre 2.54 equivale a 11.0 pulgadas. Si prefieres medir en milímetros, divide esa cifra entre 25.4 para obtener las pulgadas exactas."
+    },
+    {
+      "question": "¿Puedo usar una funda rígida de Lenovo Tab M11 en una Huawei MatePad SE 11 si ambas son de 11 pulgadas?",
+      "answer": "No. Aunque ambas tienen pantalla de 11 pulgadas 16:10, la Lenovo Tab M11 mide 255.26 × 166.31 × 7.15 mm y la Huawei MatePad SE 11 mide 252.3 × 163.8 × 6.9 mm. También cambian la posición de la cámara trasera, los altavoces y los botones físicos, por lo que no encajarán."
+    },
+    {
+      "question": "¿Qué medida debo mirar para comprar un cristal templado o lámina protectora?",
+      "answer": "Tampoco te fíes solo de las pulgadas comerciales. Los cristales templados se cortan según la anchura y altura del frontal de vidrio, la curvatura de las esquinas y el recorte de la cámara frontal. Busca siempre el protector por el código exacto del modelo (como TB330FU o BTK-W09) en la ficha del vendedor."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-lenovo-tab-m11",
+    "mejores-fundas-huawei-matepad-11-5-papermatte",
+    "mejores-fundas-huawei-matepad-se-11",
+    "mejores-fundas-lenovo-tab-plus-y-m10-plus"
+  ]
+}

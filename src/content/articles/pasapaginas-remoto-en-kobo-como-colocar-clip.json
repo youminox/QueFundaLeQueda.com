@@ -1,0 +1,210 @@
+{
+  "id": 166,
+  "slug": "pasapaginas-remoto-en-kobo-como-colocar-clip",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fundas-kobo-ereaders",
+  "title": "Cómo Colocar un Pasapáginas en Kobo con Botones",
+  "metaDescription": "Guía práctica sobre pasapaginas remoto en kobo botones. Respuesta directa con medidas exactas en milímetros, códigos de modelo y consejos para evitar.",
+  "primaryKeyword": "pasapaginas remoto en kobo botones",
+  "secondaryKeywords": [
+    "pasapaginas remoto en kobo botones guia",
+    "pasapaginas remoto en kobo botones medidas",
+    "compatibilidad pasapaginas remoto en kobo botones",
+    "evitar errores fundas kobo ereaders"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "Kobo Libra Colour, Kobo Libra 2, Kobo Sage, Kobo Elipsa 2E y Kobo Clara Colour / BW",
+    "modelCodes": "N428 (Libra Colour), N418 (Libra 2), N778 (Sage), N605 (Elipsa 2E), N367 (Clara Colour), N365 (Clara BW)",
+    "screenSize": "6\" / 7\" / 8\" / 10.3\"",
+    "dimensionsMm": "144,6 × 161 × 8,3 mm (Libra Colour) · 160,5 × 181,4 × 7,6 mm (Sage) · Apertura clip: máx. 11,5 mm",
+    "keyAlert": "En los Kobo con botones (N428, N418, N778) el bisel lateral de agarre mide ~20–25 mm y bloquea el alcance del clip; colócalo en el marco fino opuesto o superior (6–8 mm) y amplía los márgenes en Aa."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-02",
+  "publishedAt": "2027-03-02",
+  "updatedAt": "2027-03-02",
+  "readTime": "9 min de lectura",
+  "wordCount": 1864,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para usar un pasapaginas remoto en kobo botones como el Libra Colour (N428), Libra 2 (N418) o Sage (N778), nunca enganches el clip en el lateral grueso de los botones físicos: ese bisel mide unos 20–25 mm, supera el alcance de la pinza y puede pulsar teclas o quedar sin contacto capacitivo. Colócalo en el borde fino opuesto o en la esquina inferior/superior (6–8 mm), vigila no pasar de 11,5 mm de grosor con funda y amplía los márgenes en el menú Aa para no tapar texto.",
+  "products": [
+    {
+      "name": "SYUKUYU RF Page Turner",
+      "badge": "Estándar RF Más Compatible",
+      "bestFor": "Pasar páginas a distancia en cualquier Kobo (con o sin Bluetooth) mediante pulso capacitivo directo en pantalla",
+      "compatibility": "Universal para Kobo Libra Colour (N428), Libra 2 (N418), Sage (N778), Clara Colour (N367), Clara BW (N365) y Elipsa 2E hasta 11,5 mm de grosor",
+      "material": "Carcasa ABS mate con almohadilla conductora de silicona blanda",
+      "weight": "48 g (conjunto receptor + mando RF)",
+      "priceRange": "20–28 € / $22–$30",
+      "keySpecs": [
+        "Apertura máxima recomendada de pinza de 11,5 mm (hasta ~13 mm en revisiones recientes)",
+        "Alcance del clip de 5–8 mm sobre la zona táctil activa sin emparejamiento Bluetooth",
+        "Ancho del cabezal de ~32 mm con botón de activación silencioso en el mando"
+      ],
+      "pros": [
+        "No consume batería del Kobo por Bluetooth y funciona en segundos sin menús",
+        "Mando silencioso ideal para leer de noche bajo la manta"
+      ],
+      "cons": [
+        "Solo avanza páginas (un clip = un toque), salvo comprar dos receptores",
+        "El cabezal de 32 mm tapa parte del borde si no amplías los márgenes del libro"
+      ],
+      "analysis": "El SYUKUYU RF Page Turner es la referencia más fiable cuando buscas un pasapaginas remoto en kobo botones sin depender de ajustes Bluetooth ni perder compatibilidad tras actualizar firmware. Su receptor mide unos 32 mm de ancho y admite hasta 11,5 mm de espesor, entrando bien en los bordes finos de un Libra Colour (8,3 mm) o un Sage (7,6 mm) si evitas fundas gruesas.",
+      "queryES": "SYUKUYU pasapaginas remoto RF Kindle Kobo",
+      "queryUS": "SYUKUYU RF remote control page turner e-reader"
+    },
+    {
+      "name": "Lamicall Gooseneck",
+      "badge": "Soporte de Cama Imprescindible",
+      "bestFor": "Sujetar el Kobo suspendido frente a la cama o el sofá para aprovechar de verdad el pasapáginas remoto",
+      "compatibility": "Válido para lectores de 4,7\" a 11\" (ancho de pinza 120–220 mm): Kobo Libra Colour, Libra 2, Sage, Elipsa 2E y Clara Colour/BW en horizontal",
+      "material": "Brazo articulado de aleación aluminio-magnesio y mordaza ABS con goma antideslizante",
+      "weight": "480–550 g (capacidad máxima 800 g)",
+      "priceRange": "20–28 € / $20–$26",
+      "keySpecs": [
+        "Mordaza de base adaptable a cabeceros o mesas de 5 a 80 mm de grosor",
+        "Capacidad de carga de hasta 800 g, sobrada para cualquier Kobo (<250 g)",
+        "Cabezal giratorio de 360° que deja libres los bordes donde va el clip RF"
+      ],
+      "pros": [
+        "Sostiene el Kobo sin balanceos molestos al pasar página con el mando",
+        "Su pinza lateral permite orientar el lector para despejar el marco táctil del clip"
+      ],
+      "cons": [
+        "Los Kobo de 6\" (Clara, 112 mm de ancho) deben sujetarse en horizontal o con funda puesta",
+        "El brazo flexible cuesta algo de doblar al principio para que no ceda con el peso"
+      ],
+      "analysis": "Un mando a distancia pierde casi todo su sentido si sigues sosteniendo el e-reader con la mano. El brazo articulado Lamicall Gooseneck soporta hasta 800 gramos —cuatro veces el peso de un Kobo Libra Colour— y se fija a cabeceros de hasta 8 cm. Como su mordaza abarca de 120 a 220 mm, en modelos de 6 pulgadas como el Kobo Clara (112 mm) conviene girarlo en horizontal.",
+      "queryES": "Lamicall Gooseneck soporte brazo flexible tablet cama",
+      "queryUS": "Lamicall Gooseneck tablet holder bed"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-poner-el-clip-en-el-lado-de-los-botones",
+      "heading": "Por qué falla el clip en el borde de los botones en Kobo Libra y Sage",
+      "level": 2,
+      "paragraphs": [
+        "Los lectores asimétricos de Rakuten —Kobo Libra Colour (N428), Kobo Libra 2 (N418) y Kobo Sage (N778)— integran un lomo ergonómico ancho con dos botones físicos pensados para pasar página con el pulgar. Ese marco lateral mide entre 20 y 25 mm de anchura antes de llegar al panel E Ink, mientras que la pinza de un pasapáginas RF como el SYUKUYU apenas proyecta su brazo conductor unos 5 a 8 mm desde el borde exterior.",
+        "Si intentas morder el Kobo por ese lateral, ocurren dos problemas inmediatos: la almohadilla conductora queda descansando sobre el plástico rígido o encima de los propios botones sin tocar la matriz táctil, y el cabezal de unos 32 mm de ancho puede mantener presionada una tecla física de forma continua, bloqueando la interfaz. Además, la curvatura trasera del agarre en los Libra impide que la mordaza asiente plana."
+      ],
+      "callout": {
+        "label": "Regla de oro en modelos asimétricos",
+        "text": "Deja siempre libre la barra gruesa de los botones físicos. Coloca el clip RF únicamente sobre los tres marcos estrechos (6–8 mm) donde el borde del chasis da paso inmediato a la pantalla táctil."
+      }
+    },
+    {
+      "id": "medidas-exactas-y-posicion-ideal-por-modelo-kobo",
+      "heading": "Medidas en milímetros y colocación óptima según tu modelo de Kobo",
+      "level": 2,
+      "paragraphs": [
+        "La compatibilidad física depende de dos cifras que casi nunca se revisan juntas: la anchura del marco hasta la zona activa y el grosor total sumando la funda. Un Kobo Libra Colour mide 8,3 mm de grosor en el borde fino, el Libra 2 alcanza 9,0 mm y el Kobo Sage baja a 7,6 mm. Como el SYUKUYU RF Page Turner admite hasta 11,5 mm de apertura segura, cualquier funda tipo libro gruesa o carcasa de TPU con solapa trasera plegada superará ese límite.",
+        "En cuanto a la ubicación exacta, los Kobo de pantalla hundida como Libra Colour y Libra 2 tienen un pequeño escalón plástico alrededor de los 6–8 mm en sus tres lados finos, lo bastante estrecho para que la punta conductora caiga justo dentro del área táctil al morder el borde. En la siguiente tabla tienes las medidas exactas y la posición recomendada para evitar tapar letras o forzar la pantalla."
+      ],
+      "table": {
+        "caption": "Dimensiones exactas de Kobo y ubicación segura para clips pasapáginas RF",
+        "headers": [
+          "Modelo y código",
+          "Dimensiones (mm)",
+          "Bisel fino vs. botones",
+          "Grosor máx. funda compatible",
+          "Zona recomendada del clip"
+        ],
+        "rows": [
+          [
+            "Kobo Libra Colour (N428)",
+            "144,6 × 161 × 8,3 mm",
+            "6–8 mm / ~22 mm botones",
+            "Hasta ~3 mm (solo trasera fina)",
+            "Tercio inferior del borde fino opuesto o esquina inferior derecha"
+          ],
+          [
+            "Kobo Libra 2 (N418)",
+            "144,6 × 161,6 × 9,0 mm",
+            "6–8 mm / ~22 mm botones",
+            "Hasta ~2,5 mm (sin tapa plegada)",
+            "Borde fino contrario a los botones, tercio medio-bajo"
+          ],
+          [
+            "Kobo Sage (N778)",
+            "160,5 × 181,4 × 7,6 mm",
+            "7–9 mm / ~24 mm botones",
+            "Hasta ~3,5 mm (carcasa slim)",
+            "Borde fino opuesto en el tercio inferior para no tapar líneas"
+          ],
+          [
+            "Kobo Clara Colour (N367) / BW (N365)",
+            "112 × 160 × 9,2 mm",
+            "~11 mm lados (sin botones)",
+            "Hasta ~2,3 mm (evitar folios gruesos)",
+            "Lateral derecho en el tercio inferior; margen amplio natural"
+          ],
+          [
+            "Kobo Elipsa 2E (N605)",
+            "193 × 227 × 7,5 mm",
+            "~10 mm / ~25 mm lateral",
+            "Hasta ~4 mm (sin SleepCover gruesa)",
+            "Marco fino derecho o borde inferior, evitando el lomo grueso"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ajustar-margenes-y-zonas-tactiles-en-kobo",
+      "heading": "Cómo configurar márgenes y zonas de toque en Kobo para no tapar texto",
+      "level": 2,
+      "paragraphs": [
+        "Incluso colocando el pasapáginas remoto en el borde fino opuesto a los botones, su pinza avanza entre 5 y 8 mm hacia el interior del cristal o lámina E Ink. Con los márgenes mínimos de fábrica de Kobo, es habitual que esa almohadilla oculte las últimas dos o tres letras de cada línea justo a la altura donde muerde el receptor.",
+        "La solución tarda diez segundos y no requiere instalar programas externos: abre cualquier libro, toca el centro de la pantalla para desplegar la barra superior y entra en el icono Aa (Ajustes de texto). En la pestaña de diseño mueve el deslizador de Márgenes uno o dos puntos hacia la derecha hasta crear una franja blanca de unos 8–10 mm alrededor del bloque de lectura. Además, recuerda situar el clip en el tercio inferior del lateral elegido, donde los párrafos finales suelen ser más cortos."
+      ],
+      "bullets": [
+        "Verifica en Más > Configuración > Configuración de lectura que «Pasar página tocando o deslizando» esté activo (si solo dejas «Deslizar», el clip no pasará página).",
+        "Comprueba la orientación de las zonas de toque: por defecto, el lado derecho avanza página incluso si tienes los botones físicos a la izquierda.",
+        "Si el brazo Lamicall Gooseneck sujeta el Kobo por los laterales, deja el tercio inferior libre para morder el clip sin chocar con las garras del soporte."
+      ]
+    },
+    {
+      "id": "que-hacer-con-fundas-sleepcover-y-pantallas-hundidas",
+      "heading": "Fundas SleepCover, pantallas hundidas y presión segura sobre el panel E Ink",
+      "level": 2,
+      "paragraphs": [
+        "Un detalle importante en Kobo Libra Colour, Libra 2 y Clara Colour/BW es que su pantalla E Ink no queda enrasada bajo un cristal plano como en el Sage o el Kindle Paperwhite, sino ligeramente hundida dentro del marco de plástico. Al colocar el SYUKUYU RF Page Turner sobre un borde hundido, conviene apretar lo justo para que la silicona conductora toque el panel sin forzar la pinza inclinada contra el escalón del bisel.",
+        "Respecto a las fundas, prácticamente ninguna cubierta oficial tipo SleepCover plegada hacia atrás deja un espesor compatible con el límite de 11,5 mm del clip. Si lees en soporte de cama usando funda transparente de TPU fina (unos 1,2–1,8 mm de pared), el conjunto rondará los 9,5–10,8 mm y encajará sin holguras. Con fundas tipo libro rígidas, lo más seguro para la pantalla es retirar la cubierta del lateral donde muerde el receptor o pasar a un lector sin funda mientras esté sujeto al brazo articulado."
+      ]
+    },
+    {
+      "id": "alternativa-bluetooth-nativa-en-kobo-con-botones",
+      "heading": "Alternativa sin pinza: mando Bluetooth nativo en Kobo con botones",
+      "level": 2,
+      "paragraphs": [
+        "Si el uso del clip en el marco estrecho sigue resultándote incómodo o quieres avanzar y retroceder páginas sin tocar los márgenes del texto, recuerda que modelos como el Kobo Libra Colour (N428), Libra 2 (N418), Sage (N778) y Clara Colour/BW incorporan conectividad Bluetooth pensada originalmente para audiolibros, pero compatible también con mandos pasapáginas dedicados como el Kobo Remote oficial o ciertos disparadores compatibles.",
+        "Frente a un pasapáginas RF clásico como el SYUKUYU, la vía Bluetooth deja la pantalla completamente limpia sin obstáculos ni presión sobre el marco, y permite retroceder si te saltas una línea. Como contrapartida, mantener la radio Bluetooth encendida consume bastante más batería que leer en modo avión con un clip RF, y los mandos genéricos de móvil a veces requieren ajustes previos o firmware como KOReader para mapear botones de forma estable."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner el pasapáginas RF en la barra de los botones del Kobo Libra Colour?",
+      "answer": "No funciona bien ni es recomendable. El lateral de los botones en el Libra Colour (N428) mide unos 22 mm hasta el área activa y los propios pulsadores estorban el apoyo plano del receptor. Colócalo siempre en el marco fino opuesto (6–8 mm) y asegúrate de que la pinza mire hacia la zona táctil de avance de página."
+    },
+    {
+      "question": "¿Daña la pinza del pasapáginas la pantalla hundida del Kobo Libra o Clara?",
+      "answer": "Si respetas el grosor máximo de 11,5 mm y usas un clip con almohadilla de silicona blanda como el SYUKUYU RF, no daña el panel E Ink. El riesgo aparece únicamente si fuerzas una pinza pequeña encima de una funda gruesa de más de 12 mm o dejas la mordaza presionando justo sobre el escalón plástico en ángulo."
+    },
+    {
+      "question": "¿Por qué mi Kobo no pasa página cuando pulso el mando remoto?",
+      "answer": "Comprueba tres cosas: que el pasapáginas esté encendido y haga contacto firme en la zona derecha de avance (no en la franja izquierda de retroceso ni en el menú superior), que en Configuración de lectura tengas activado «Tocar o deslizar» en lugar de «Solo deslizar», y que la funda no supere los 11,5 mm impidiendo tocar la pantalla."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-kobo-clara-colour-y-bw",
+    "mejores-fundas-kobo-libra-colour",
+    "bolsas-sleeves-acolchadas-ereaders-6-7-pulgadas",
+    "fundas-impermeables-ipx8-playa-piscina-tablet-ereader"
+  ]
+}

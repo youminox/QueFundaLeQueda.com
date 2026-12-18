@@ -1,0 +1,271 @@
+{
+  "id": 22,
+  "slug": "como-saber-que-modelo-ipad-tengo-codigo-a",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fundas-ipad",
+  "title": "Cómo Saber Qué Modelo de iPad Tienes por Código A",
+  "metaDescription": "Guía práctica sobre como saber que modelo de ipad tengo. Respuesta directa con medidas exactas en milímetros, códigos de modelo y consejos para evitar.",
+  "primaryKeyword": "como saber que modelo de ipad tengo",
+  "secondaryKeywords": [
+    "como saber que modelo de ipad tengo guia",
+    "como saber que modelo de ipad tengo medidas",
+    "compatibilidad como saber que modelo de ipad tengo",
+    "evitar errores fundas ipad"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "iPad 9/10/11 (A16), Air 4/5/M2/M3, Pro M1-M4 y mini 6/7",
+    "modelCodes": "A2602, A2696, A3354, A2902, A3266, A2836, A2925, A2993",
+    "screenSize": "8.3\" / 10.2\" / 10.9\" / 11\" / 12.9\" / 13\"",
+    "dimensionsMm": "195.4 × 134.8 mm a 281.6 × 215.5 mm",
+    "keyAlert": "Comprueba siempre el código A de 4 dígitos: dos iPad de 10.9\" y 11\" cambian de cámara, grosor e imanes."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-18",
+  "publishedAt": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 1259,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para saber qué modelo de iPad tienes, abre Ajustes > General > Información y toca una vez sobre «Número de modelo»: el código M cambiará al código A de cuatro cifras (por ejemplo, A2696 o A3354). También aparece grabado en el aluminio trasero inferior. Con ese código y sus milímetros evitarás comprar fundas incompatibles.",
+  "products": [
+    {
+      "name": "ESR Rebound Magnética para iPad",
+      "badge": "Magnética por código A",
+      "bestFor": "Quienes buscan una funda fina tipo folio con acoplamiento magnético exacto",
+      "compatibility": "iPad 10/11 (A16), Air 11\"/13\" (M2/M3) y Pro 11\"/13\" (M4)",
+      "material": "Poliuretano suave con placa magnética",
+      "weight": "220–340 g",
+      "priceRange": "19–29 € / $20–$32",
+      "keySpecs": [
+        "Imanes por generación",
+        "Soporte plegable estable",
+        "Solapa para Apple Pencil"
+      ],
+      "pros": [
+        "Instalación instantánea",
+        "Reposo automático fiable"
+      ],
+      "cons": [
+        "Protección justa en esquinas",
+        "No intercambiable entre generaciones"
+      ],
+      "analysis": "La ESR Rebound depende de la matriz magnética de cada chasis. Comprueba tu código A antes de pedirla: aunque un Air 5 y un Air 11 M2 midan igual, los imanes y la cámara cambian el encaje.",
+      "queryES": "ESR Rebound funda magnetica iPad",
+      "queryUS": "ESR Rebound magnetic case iPad"
+    },
+    {
+      "name": "Zugu Case para iPad",
+      "badge": "Ajuste milimétrico",
+      "bestFor": "Protección antigolpes robusta con múltiples ángulos de apoyo",
+      "compatibility": "Moldes dedicados por código A (Air, Pro, mini y base)",
+      "material": "Policarbonato con fibra de vidrio y TPU",
+      "weight": "380–580 g",
+      "priceRange": "55–75 € / $50–$75",
+      "keySpecs": [
+        "Hasta 10 ángulos magnéticos",
+        "Recortes exactos de micrófonos",
+        "Bolsillo para lápiz"
+      ],
+      "pros": [
+        "Tolerancias milimétricas",
+        "Gran absorción de golpes"
+      ],
+      "cons": [
+        "Precio elevado",
+        "Añade peso y grosor"
+      ],
+      "analysis": "Zugu Case utiliza moldes rígidos con recortes ceñidos para micrófonos, cámara y Touch ID. Elegir el código A exacto asegura que las esquinas cierren sin forzar el chasis ni tapar sensores.",
+      "queryES": "Zugu Case funda iPad",
+      "queryUS": "Zugu Case iPad"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-ver-codigo-a-en-ajustes",
+      "heading": "Cómo ver el código A en Ajustes paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Si tu tablet enciende, el método más directo para resolver como saber que modelo de ipad tengo está en iPadOS. Muchos usuarios copian la referencia larga que empieza por «M» (como MQ6J3TY/A): ese dato indica país, color y capacidad, pero los fabricantes de fundas no lo usan.",
+        "Al pulsar sobre ese código, iPadOS muestra el identificador de hardware: una «A» seguida de cuatro dígitos. Ese código A define el chasis exacto y agrupa variantes Wi-Fi y Cellular con idénticas medidas."
+      ],
+      "bullets": [
+        "Entra en Ajustes > General > Información.",
+        "Toca en «Número de modelo» para pasar del código M al código Axxxx.",
+        "Anota las cuatro cifras (como A2696, A3354, A2902 o A2836)."
+      ]
+    },
+    {
+      "id": "identificar-ipad-en-la-carcasa-trasera",
+      "heading": "Dónde mirar el número de modelo en el aluminio trasero",
+      "level": 2,
+      "paragraphs": [
+        "Si el iPad está sin batería o bloqueado, gira la tablet y mira la parte inferior del aluminio trasero. Debajo de la palabra «iPad» verás grabada con láser una línea pequeña con el texto «Model Axxxx».",
+        "Léelo bajo buena luz o haz zoom con el móvil, sobre todo en acabados oscuros. Si está borroso, puedes consultarlo también en la etiqueta de la caja original o en tu cuenta de Apple."
+      ],
+      "callout": {
+        "label": "Wi-Fi y Cellular comparten funda",
+        "text": "Un iPad tiene distintos códigos A según sea Wi-Fi o Cellular (como A2696 y A2757), pero sus milímetros son idénticos."
+      }
+    },
+    {
+      "id": "tabla-codigos-a-y-medidas-ipad",
+      "heading": "Tabla maestra de códigos A y medidas exactas en milímetros",
+      "level": 2,
+      "paragraphs": [
+        "Comprar guiándote solo por las pulgadas provoca devoluciones frecuentes: Apple vende modelos de 10.9 y 11 pulgadas que varían en grosor, cámara o imanes.",
+        "Cruza aquí tu código A con sus medidas exactas en milímetros y el detalle clave de compatibilidad."
+      ],
+      "table": {
+        "caption": "Códigos A de iPad, dimensiones en mm y compatibilidad",
+        "headers": [
+          "Modelo",
+          "Códigos A",
+          "Pantalla",
+          "Medidas (mm)",
+          "Detalle de funda"
+        ],
+        "rows": [
+          [
+            "iPad 9.ª gen (2021)",
+            "A2602, A2603, A2604",
+            "10.2\"",
+            "250.6 × 174.1 × 7.5",
+            "Botón Home y Lightning"
+          ],
+          [
+            "iPad 10.ª gen (2022)",
+            "A2696, A2757, A2777",
+            "10.9\"",
+            "248.6 × 179.5 × 7.0",
+            "Cámara horizontal y USB-C"
+          ],
+          [
+            "iPad 11.ª gen A16 (2025)",
+            "A3354, A3355, A3356",
+            "11\"",
+            "248.6 × 179.5 × 7.0",
+            "Mismo chasis que iPad 10"
+          ],
+          [
+            "iPad mini 6.ª gen (2021)",
+            "A2567, A2568, A2569",
+            "8.3\"",
+            "195.4 × 134.8 × 6.3",
+            "Carga magnética Pencil 2"
+          ],
+          [
+            "iPad mini A17 Pro (2024)",
+            "A2993, A2995, A2996",
+            "8.3\"",
+            "195.4 × 134.8 × 6.3",
+            "Mismo chasis; usa Pencil Pro"
+          ],
+          [
+            "iPad Air 4/5 (2020-2022)",
+            "A2316, A2324, A2588, A2589",
+            "10.9\"",
+            "247.6 × 178.5 × 6.1",
+            "Cámara frontal vertical"
+          ],
+          [
+            "iPad Air 11\" M2/M3 (24-25)",
+            "A2902, A2903, A3266, A3267",
+            "11\"",
+            "247.6 × 178.5 × 6.1",
+            "Cámara horizontal y Pencil Pro"
+          ],
+          [
+            "iPad Air 13\" M2/M3 (24-25)",
+            "A2898, A2899, A3268, A3269",
+            "13\"",
+            "280.6 × 214.9 × 6.1",
+            "Lente única; distinto al Pro"
+          ],
+          [
+            "iPad Pro 11\" (1.ª-4.ª M1/M2)",
+            "A1980, A2228, A2377, A2759",
+            "11\"",
+            "247.6 × 178.5 × 5.9",
+            "Isla cuadrada y 4 altavoces"
+          ],
+          [
+            "iPad Pro 11\" M4 (2024)",
+            "A2836, A2837, A3006",
+            "11\"",
+            "249.7 × 177.5 × 5.3",
+            "Chasis exclusivo de 5.3 mm"
+          ],
+          [
+            "iPad Pro 12.9\" (5.ª-6.ª M1/M2)",
+            "A2378, A2379, A2436, A2764",
+            "12.9\"",
+            "280.6 × 214.9 × 6.4",
+            "Más grueso; isla cuadrada"
+          ],
+          [
+            "iPad Pro 13\" M4 (2024)",
+            "A2925, A2926, A3007",
+            "13\"",
+            "281.6 × 215.5 × 5.1",
+            "Chasis exclusivo de 5.1 mm"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "trampas-de-compatibilidad-y-medidas",
+      "heading": "Errores habituales al elegir funda: pulgadas, cámaras e imanes",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más habitual surge entre generaciones que comparten milímetros pero cambian sensores. El iPad Air 4/5 y el Air 11 (M2/M3) miden 247.6 × 178.5 × 6.1 mm, pero Apple movió la cámara frontal al borde largo, reubicó micrófonos y cambió los imanes para el Apple Pencil Pro; una carcasa del Air 5 puede tapar el micrófono del M2/M3.",
+        "Igual ocurre entre el Air 4/5 (6.1 mm) y el Pro 11 M1/M2 (5.9 mm): el Pro añade módulo de cámara cuadrado y cuatro altavoces. En cambio, el iPad 10 (10.9\") y el iPad 11 A16 (11\") mantienen 248.6 × 179.5 × 7.0 mm y sí comparten fundas."
+      ],
+      "bullets": [
+        "Los iPad Pro 11 y 13 M4 reducen el grosor a 5.3 mm y 5.1 mm: ninguna funda previa encaja.",
+        "En micas de vidrio, revisa si la cámara frontal va en el borde corto o en el largo."
+      ],
+      "callout": {
+        "label": "Evita errores en Amazon",
+        "text": "En marcas como JETech, ESR Rebound o Zugu Case, abre la tabla de compatibilidad del anuncio y verifica tu código A antes de comprar."
+      }
+    },
+    {
+      "id": "checklist-para-elegir-funda-en-amazon",
+      "heading": "Checklist rápida antes de comprar tu estuche o mica",
+      "level": 2,
+      "paragraphs": [
+        "Antes de pedir un estuche o protector de pantalla, haz dos comprobaciones rápidas. Primero, localiza tu código Axxxx en el selector del anuncio: marcas como JETech agrupan varias generaciones bajo una misma ficha.",
+        "Segundo, revisa el soporte del lápiz: los iPad 10 y 11 A16 requieren presilla física al no cargar por imán, mientras los Air M2/M3 y Pro M4 necesitan borde libre para el Pencil Pro. Elige folio magnético (ESR Rebound) para ligereza o chasis reforzado (Zugu Case) si viajas."
+      ],
+      "bullets": [
+        "Confirma tu código A y milímetros exactos.",
+        "Verifica cámara redonda (base/Air) o cuadrada (Pro) y acceso al Smart Connector."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve una funda de iPad 10.ª generación (A2696) para el iPad 11 A16 (A3354)?",
+      "answer": "Sí, prácticamente todas son compatibles. Aunque Apple llama 10.9\" al iPad 10 y 11\" al iPad A16, ambos miden 248.6 × 179.5 × 7.0 mm y conservan botones, puerto USB-C y cámara horizontal en el mismo punto. Solo en carcasas muy rígidas conviene revisar la descripción del fabricante."
+    },
+    {
+      "question": "¿Por qué una funda de iPad Air 4 o 5 no encaja bien en el iPad Air 11 M2 o M3?",
+      "answer": "Aunque ambos miden 247.6 × 178.5 × 6.1 mm, en los Air M2 y M3 Apple movió la cámara frontal al borde largo, cambió los micrófonos y modificó los imanes para el Apple Pencil Pro. Una funda ajustada del Air 4/5 puede bloquear el micrófono o impedir la carga del lápiz."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el código M de Ajustes y el código A del iPad?",
+      "answer": "El código que empieza por M identifica la versión comercial (país, color y capacidad). El código A de cuatro cifras (como A2696 o A2902) identifica el chasis físico y la conectividad Wi-Fi o Cellular, y es el estándar que utilizan todos los fabricantes de fundas y micas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-ipad-10-y-11-generacion-a16",
+    "mejores-fundas-ipad-air-11-m2-m3",
+    "mejores-fundas-ipad-pro-11-y-13-m4",
+    "logitech-combo-touch-ipad-analisis-opiniones"
+  ]
+}

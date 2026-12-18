@@ -1,0 +1,215 @@
+{
+  "id": 169,
+  "slug": "carga-magnetica-apple-pencil-con-funda-puesta",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fundas-ipad",
+  "title": "Cómo Cargar el Apple Pencil sin Quitar la Funda",
+  "metaDescription": "Guía práctica sobre cargar apple pencil con funda puesta. Respuesta directa con medidas exactas en milímetros, códigos de modelo y consejos para evitar.",
+  "primaryKeyword": "cargar apple pencil con funda puesta",
+  "secondaryKeywords": [
+    "cargar apple pencil con funda puesta guia",
+    "cargar apple pencil con funda puesta medidas",
+    "compatibilidad cargar apple pencil con funda puesta",
+    "evitar errores fundas ipad"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "iPad Air 4/5/M2/M3, iPad Pro M1-M4, iPad mini 6/7 (A17 Pro) e iPad 10/11 (A16)",
+    "modelCodes": "A2051 (Pencil 2), A2538 (Pencil Pro), A3085 (USB-C) | iPad A2836, A2925, A2902, A3266, A2993, A3354",
+    "screenSize": "8.3\" / 10.9\" / 11\" / 12.9\" / 13\"",
+    "dimensionsMm": "Lápiz: 166 × 8.9 mm · Pared lateral máx. recomendada: ≤ 1.5 mm",
+    "keyAlert": "Solo el Apple Pencil 2 (A2051) y el Pencil Pro (A2538) cargan por inducción magnética; el Pencil USB-C (A3085) se imanta, pero exige cable."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-04",
+  "publishedAt": "2027-03-04",
+  "updatedAt": "2027-03-04",
+  "readTime": "7 min de lectura",
+  "wordCount": 1287,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí puedes cargar el Apple Pencil con funda puesta si el estuche deja el lateral derecho descubierto, integra un canal rebajado o mantiene una pared de TPU de 1.5 mm o menos sin refuerzos metálicos. Eso sí, verifica primero tu lápiz: únicamente el Apple Pencil de 2.ª generación (A2051) y el Apple Pencil Pro (A2538) reciben carga inalámbrica; el modelo USB-C (A3085) solo se sujeta por imán.",
+  "products": [
+    {
+      "name": "ESR Rebound Magnetic para iPad",
+      "badge": "Borde libre y solapa magnética",
+      "bestFor": "Usuarios que priorizan carga magnética directa sin marco lateral que reste fuerza al imán",
+      "compatibility": "Versiones dedicadas para iPad Air 11\"/13\" (M2/M3), Pro 11\"/13\" (M4) e iPad mini 6/7",
+      "material": "Poliuretano mate con núcleo magnético y cierre plegable",
+      "weight": "220–340 g según diagonal",
+      "priceRange": "19–29 € / $20–$32",
+      "keySpecs": [
+        "Lateral derecho despejado para acople directo",
+        "Solapa magnética envolvente para sujetar el lápiz",
+        "Imanes calibrados para reposo automático"
+      ],
+      "pros": [
+        "Cero interferencia entre la bobina del iPad y el Apple Pencil",
+        "La solapa evita que el lápiz se desprenda dentro de la mochila"
+      ],
+      "cons": [
+        "Cantos de aluminio menos protegidos que en una carcasa TPU",
+        "No admite fundas gruesas de silicona sobre el lápiz al cerrar la solapa"
+      ],
+      "analysis": "La ESR Rebound Magnetic resuelve la carga dejando el canto de carga completamente descubierto y asegurando el lápiz con una lengüeta magnética. Al no interponer plástico en el borde de 5.1 a 6.3 mm, el emparejamiento y la carga funcionan al instante con Apple Pencil 2 y Pro.",
+      "queryES": "ESR Rebound Magnetic funda iPad",
+      "queryUS": "ESR Rebound Magnetic case iPad"
+    },
+    {
+      "name": "Zugu Case para iPad",
+      "badge": "Canal abierto + bolsillo trasero",
+      "bestFor": "Quienes necesitan protección antigolpes real sin renunciar a la carga inductiva diaria",
+      "compatibility": "Moldes específicos por código A (Air M2/M3, Pro M4, mini 6/7 y generaciones previas)",
+      "material": "Policarbonato reforzado con fibra de vidrio, TPU y microfibra",
+      "weight": "380–580 g según tamaño",
+      "priceRange": "55–75 € / $50–$75",
+      "keySpecs": [
+        "Ventana lateral rebajada en la zona de carga magnética",
+        "Bolsillo elástico trasero para guardar el lápiz en transporte",
+        "Hasta 10 ángulos magnéticos estables"
+      ],
+      "pros": [
+        "Carga magnética directa sin sacrificar absorción de impactos",
+        "Tolerancias exactas para micrófonos y cámara horizontal"
+      ],
+      "cons": [
+        "Precio superior al promedio del mercado",
+        "Añade entre 10 y 12 mm de grosor total al conjunto"
+      ],
+      "analysis": "Zugu Case evita el problema clásico de las fundas rugerizadas abriendo un canal exacto en el canto magnético del iPad. Así el lápiz apoya directamente sobre el aluminio para cargar al máximo rendimiento, mientras el bolsillo trasero te permite guardarlo cuando no necesitas recargarlo.",
+      "queryES": "Zugu Case funda iPad",
+      "queryUS": "Zugu Case iPad"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-la-carga-inductiva-con-funda",
+      "heading": "Por qué algunas fundas bloquean la carga magnética del Apple Pencil",
+      "level": 2,
+      "paragraphs": [
+        "El acople entre iPad y lápiz une imanes de alineación y una bobina inductiva en el canto derecho. Tanto el Apple Pencil 2 (A2051) como el Pencil Pro (A2538) miden 166 × 8.9 mm y apoyan su cara plana sobre ese borde.",
+        "Si la funda interpone TPU grueso, la separación debilita el campo magnético. Cualquier pared superior a 1.8 o 2.0 mm suele causar cortes de carga, calor o fallos de emparejamiento."
+      ],
+      "bullets": [
+        "Pared de 0.8 a 1.5 mm en TPU flexible: suele cargar sin funda en el lápiz.",
+        "Pared de 2.0 mm o doble capa PC + goma: bloquea la inducción.",
+        "Placas metálicas o cuero grueso: cortan el campo electromagnético."
+      ]
+    },
+    {
+      "id": "disenos-de-carcasa-que-si-funcionan",
+      "heading": "Qué diseños de funda permiten cargar sin quitar el estuche",
+      "level": 2,
+      "paragraphs": [
+        "Para cargar apple pencil con funda puesta con fiabilidad existen tres diseños eficaces. Las fundas magnéticas tipo folio como la ESR Rebound Magnetic dejan el lateral descubierto y añaden una solapa plegable que sujeta el lápiz.",
+        "Las carcasas antigolpes abren un canal rebajado —como Zugu Case— o moldean una ranura lateral ultrafina como la Spigen Rugged Armor Pro. En un iPad Pro M4 de 5.1 mm (13\") o 5.3 mm (11\"), el borde abierto evita que el marco haga palanca."
+      ],
+      "callout": {
+        "label": "Cuidado con las fundas de silicona para el propio lápiz",
+        "text": "Un grip de 0.8 mm sobre el Apple Pencil sumado a un borde de funda de 1.2 mm crea 2 mm de separación e impide la carga."
+      }
+    },
+    {
+      "id": "tabla-compatibilidad-apple-pencil-y-medidas",
+      "heading": "Compatibilidad por modelo de iPad, código A y tipo de Apple Pencil",
+      "level": 2,
+      "paragraphs": [
+        "No todos los iPad con borde plano cargan el lápiz por imán. En los iPad 10 (A2696) e iPad 11 A16 (A3354), el imán lateral solo sujeta el Apple Pencil USB-C (A3085).",
+        "Esta tabla cruza cada código A con el grosor del chasis en milímetros y la compatibilidad real de carga a través de la funda."
+      ],
+      "table": {
+        "caption": "Compatibilidad de carga magnética por modelo de iPad y Apple Pencil",
+        "headers": [
+          "Modelo de iPad (Códigos A)",
+          "Grosor chasis",
+          "Lápiz con carga magnética",
+          "Comportamiento con funda"
+        ],
+        "rows": [
+          [
+            "iPad Pro 13\" M4 (A2925, A2926, A3007)",
+            "5.1 mm",
+            "Apple Pencil Pro (A2538)",
+            "Requiere borde libre o rebaje compatible con cámara horizontal"
+          ],
+          [
+            "iPad Pro 11\" M4 (A2836, A2837, A3006)",
+            "5.3 mm",
+            "Apple Pencil Pro (A2538)",
+            "Carga estable con pared ≤ 1.5 mm o canal abierto"
+          ],
+          [
+            "iPad Air 11\"/13\" M2 y M3 (A2902, A3266, A3268)",
+            "6.1 mm",
+            "Apple Pencil Pro (A2538)",
+            "No valen fundas de Air 4/5: cambia el hueco magnético por la cámara"
+          ],
+          [
+            "iPad Air 4 y 5 (A2316, A2588, A2589)",
+            "6.1 mm",
+            "Apple Pencil 2.ª gen (A2051)",
+            "Admite carga con TPU fino (≤ 1.5 mm) o ranura lateral abierta"
+          ],
+          [
+            "iPad mini 6 y 7 A17 Pro (A2567, A2993)",
+            "6.3 mm",
+            "Pencil 2 (mini 6) / Pro (mini 7)",
+            "Zona magnética corta; mejor elegir estuche con lateral descubierto"
+          ],
+          [
+            "iPad 10 y 11 A16 (A2696, A3354, A3355)",
+            "7.0 mm",
+            "Ninguno (USB-C A3085 solo se imanta)",
+            "El imán solo sujeta; para cargar hay que abrir el puerto USB-C"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "errores-frecuentes-al-elegir-funda-ipad",
+      "heading": "Errores frecuentes que impiden la carga aunque el estuche sea compatible",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común aparece al reutilizar una funda de iPad Air 4 o 5 en un Air M2 (A2902) o M3 (A3266). Aunque miden igual (247.6 × 178.5 × 6.1 mm), Apple movió la cámara al borde largo y reubicó la matriz magnética.",
+        "También revisa en qué lado está el portalápices del estuche. Muchas fundas baratas colocan el hueco en el canto izquierdo solo para transporte, mientras la carga siempre está en el borde derecho junto al volumen."
+      ],
+      "bullets": [
+        "Ranura en el canto izquierdo: solo guarda el lápiz, nunca recarga.",
+        "Funda de Air 5 en Air M2/M3: bloquea la alineación del Pencil Pro.",
+        "Polvo dentro del marco TPU: separa el apoyo plano necesario."
+      ]
+    },
+    {
+      "id": "como-comprobar-ajuste-y-carga-correcta",
+      "heading": "Pasos rápidos para verificar que carga sin dañar el borde",
+      "level": 2,
+      "paragraphs": [
+        "Apoya la cara plana del Apple Pencil en el borde derecho y verifica que iPadOS muestre la barra de batería en menos de tres segundos. Si vibra de forma intermitente, la pared lateral del estuche excede el límite.",
+        "En fundas con ranura cerrada como Spigen Rugged Armor Pro, alinea el lápiz recto según la guía del molde. Si percibes cortes de carga o calentamiento, retira cualquier funda de silicona del stylus antes de cambiar de carcasa."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto grosor máximo de funda soporta la carga magnética del Apple Pencil?",
+      "answer": "En fundas con borde cerrado de TPU o silicona, el límite práctico ronda entre 1.2 mm y 1.5 mm para mantener una carga estable sin desconexiones. Por encima de 2 mm o con refuerzos rígidos de policarbonato, el campo inductivo pierde eficiencia y el lápiz deja de cargarse, por lo que conviene elegir un modelo con lateral abierto o ventana rebajada."
+    },
+    {
+      "question": "¿Por qué mi Apple Pencil USB-C se pega a la funda pero no carga?",
+      "answer": "El Apple Pencil USB-C (código A3085) incorpora imanes para quedarse sujeto al lateral de la tablet o de la funda, pero carece de bobina de carga inalámbrica. Aunque quites la funda por completo, ese modelo necesita conectarse mediante cable USB-C deslizando su tapa superior para recargar batería."
+    },
+    {
+      "question": "¿Puedo usar un protector o funda de silicona en el Apple Pencil junto con una funda de iPad?",
+      "answer": "Solo si el estuche del iPad tiene el lateral derecho completamente descubierto y sin paredes que estrechen el hueco. En fundas con ranura cerrada o marco perimetral, el grosor del grip de silicona suele impedir que el lápiz llegue a hacer contacto magnético o impide cerrar correctamente la tapa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-ipad-10-y-11-generacion-a16",
+    "mejores-fundas-ipad-air-11-m2-m3",
+    "mejores-fundas-ipad-pro-11-y-13-m4",
+    "logitech-combo-touch-ipad-analisis-opiniones"
+  ]
+}

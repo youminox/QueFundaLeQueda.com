@@ -1,0 +1,204 @@
+{
+  "id": 141,
+  "slug": "por-que-amarillean-fundas-transparentes-tpu",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fundas-kindle",
+  "title": "Por Qué Amarillean las Fundas Transparentes TPU",
+  "metaDescription": "Guía práctica sobre por que amarillea funda transparente. Respuesta directa con medidas exactas en milímetros, códigos de modelo y consejos para evitar.",
+  "primaryKeyword": "por que amarillea funda transparente",
+  "secondaryKeywords": [
+    "por que amarillea funda transparente guia",
+    "por que amarillea funda transparente medidas",
+    "compatibilidad por que amarillea funda transparente",
+    "evitar errores fundas kindle"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "Kindle Básico 11ª Gen/Matcha (6\"), Paperwhite 11ª Gen (6,8\"), Paperwhite 12ª Gen/Colorsoft (7\") y Scribe (10,2\")",
+    "modelCodes": "C2V2L3, RS23CV, M2L3EK, M2L4EK, SA568B, SA569P, SA58CB, SA59CP, C4A6T4",
+    "screenSize": "6.0\" / 6.8\" / 7.0\" / 10.2\"",
+    "dimensionsMm": "157,8 × 108,6 × 8,0 mm (Básico) · 176,7 × 127,6 × 7,8 mm (PW 12/Colorsoft)",
+    "keyAlert": "El amarilleo afecta antes al TPU blando económico; además, cada generación de Kindle exige su molde exacto en milímetros."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-14",
+  "publishedAt": "2027-02-14",
+  "updatedAt": "2027-02-14",
+  "readTime": "7 min de lectura",
+  "wordCount": 1450,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si te preguntas por que amarillea funda transparente, la causa principal es la fotooxidación química del poliuretano termoplástico (TPU) aromático al absorber radiación UV, combinada con el calor de las manos, la grasa cutánea y las cremas. Este cambio molecular rompe enlaces internos y crea pigmentos ámbar irreversibles. Elegir polímeros tratados, limpiar el estuche tras usar protector solar y respetar el molde exacto de tu Kindle retrasa meses el deterioro.",
+  "products": [
+    {
+      "name": "TUDIA SKN Clear",
+      "badge": "TPU Antiamarilleo",
+      "bestFor": "Quienes buscan una carcasa transparente con mayor resistencia UV y esquinas reforzadas para Kindle",
+      "compatibility": "Moldes propios para Kindle Paperwhite 12ª Gen/Colorsoft (SA568B/SA59CP), PW 11ª Gen (M2L3EK) y Básico 11ª Gen (C2V2L3/RS23CV)",
+      "material": "TPU transparente con aditivos antiamarilleo y refuerzo perimetral",
+      "weight": "55–75 g",
+      "priceRange": "15–20 € / $16–$20",
+      "keySpecs": [
+        "Polímero tratado para frenar la oxidación por luz solar",
+        "Esquinas con cámara de aire contra caídas",
+        "Laterales texturizados de agarre firme"
+      ],
+      "pros": [
+        "Mantiene la nitidez transparente bastante más tiempo que el TPU básico",
+        "Recortes precisos en puerto USB-C y botón inferior"
+      ],
+      "cons": [
+        "Ligeramente más gruesa en esquinas que una lámina lisa",
+        "Precio superior a las carcasas básicas"
+      ],
+      "analysis": "La TUDIA SKN Clear incorpora estabilizadores UV que ralentizan el tono amarillo y protegen mejor las esquinas de lectores de 6 y 7 pulgadas. Es la opción más recomendable si lees en terraza o piscina y quieres lucir pegatinas o el color Verde Matcha sin cambiar de carcasa cada semestre.",
+      "queryES": "TUDIA SKN Clear funda transparente Kindle",
+      "queryUS": "TUDIA SKN Clear Kindle TPU case"
+    },
+    {
+      "name": "MoKo Clear Case",
+      "badge": "Ligera y Económica",
+      "bestFor": "Lectura en interiores y personalización frecuente con pegatinas o láminas intercambiables",
+      "compatibility": "Versiones separadas para Kindle 6\" (C2V2L3/RS23CV), PW 6,8\" (M2L3EK) y PW 12/Colorsoft 7\" (SA568B)",
+      "material": "TPU transparente flexible con micropuntos interiores antihumedad",
+      "weight": "45–65 g",
+      "priceRange": "9–14 € / $10–$15",
+      "keySpecs": [
+        "Perfil ultrafino compatible con carga inalámbrica Qi",
+        "Micropatrón interno que evita manchas de vacío",
+        "Bordes levemente elevados en las cuatro esquinas"
+      ],
+      "pros": [
+        "Peso mínimo que conserva la ergonomía original del Kindle",
+        "Muy fácil de retirar para limpiar o cambiar pegatinas"
+      ],
+      "cons": [
+        "Al usar TPU flexible estándar amarillea tras varios meses al sol",
+        "No incluye tapa frontal para proteger la pantalla en bolso"
+      ],
+      "analysis": "La MoKo Clear Case prioriza la ligereza y el precio bajo sobre la durabilidad óptica extrema. Su TPU flexible se desmonta en segundos para lavarlo con agua y jabón neutro, alargando la transparencia limpia si lees principalmente en casa o dentro de una bolsa acolchada.",
+      "queryES": "MoKo funda transparente TPU Kindle",
+      "queryUS": "MoKo Clear Case Kindle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "quimica-detras-del-amarilleo-en-el-tpu",
+      "heading": "La química real detrás del tono amarillo en las fundas de TPU",
+      "level": 2,
+      "paragraphs": [
+        "El poliuretano termoplástico transparente que usan la mayoría de carcasas para lectores y tabletas se fabrica habitualmente con diisocianatos aromáticos (MDI o TDI). Esta variante resulta muy económica, elástica y resistente a golpes, pero posee anillos bencénicos en su cadena molecular que absorben radiación ultravioleta entre 280 y 400 nanómetros.",
+        "Cuando esa energía UV entra en contacto con el polímero y el oxígeno del ambiente, rompe enlaces químicos y genera nuevos grupos cromóforos tipo quinona-imida. A ojos del lector, el plástico cristalino empieza virando a un tono paja sutil en los cantos y termina en un ámbar opaco permanente, especialmente evidente sobre un Kindle Verde Matcha o blanco."
+      ],
+      "bullets": [
+        "TPU aromático estándar: elástico y barato, empieza a amarillear entre los 3 y 6 meses de exposición solar.",
+        "TPU alifático o con estabilizadores UV: omite los anillos bencénicos reactivos y conserva transparencia durante más de un año.",
+        "Policarbonato rígido (PC): prácticamente inmune al amarilleo rápido, por eso las fundas híbridas usan trasera de PC y bordes de TPU."
+      ]
+    },
+    {
+      "id": "sol-grasa-manos-y-calor-aceleradores",
+      "heading": "Por qué los bordes cambian de color antes que la parte trasera",
+      "level": 2,
+      "paragraphs": [
+        "Si revisas una carcasa envejecida, notarás que el perímetro donde apoyas los dedos oscurece mucho antes que el centro posterior. La razón no es solo la luz: el TPU tiene una estructura microscópica semipermeable que absorbe sebo cutáneo, sudor ácido, lociones hidratantes y crema solar de playa o piscina.",
+        "El calor corporal durante sesiones largas de lectura acelera esa migración de grasas y compuestos orgánicos hacia el interior del plástico. Incluso si solo lees de noche junto a una lámpara de mesilla, la combinación de sudoración palmar, tintes oscuros de bolsillos de vaqueros y oxidación ambiental acaba tiñendo los laterales de la funda."
+      ],
+      "callout": {
+        "label": "Cuidado con las cremas solares",
+        "text": "Los filtros químicos de protectores solares (como la avobenzona o el octocrileno) reaccionan rápido con el TPU blando y pueden dejar manchas amarillentas en cuestión de días tras leer en piscina o playa."
+      }
+    },
+    {
+      "id": "medidas-compatibilidad-y-grosores-kindle",
+      "heading": "Medidas exactas de Kindle y qué materiales duran más sin amarillear",
+      "level": 2,
+      "paragraphs": [
+        "Al sustituir una carcasa amarillenta o elegir una híbrida con trasera de policarbonato rígido, recuerda que en Kindle no basta con mirar las pulgadas. El Paperwhite de 12ª generación (7 pulgadas) crece en alto y ancho frente al de 11ª generación (6,8 pulgadas), y un milímetro de desajuste impide que los bordes cierren o bloquea el puerto USB-C.",
+        "También conviene vigilar el grosor de la trasera si utilizas modelos con carga inalámbrica Qi como el Paperwhite Signature Edition o el Kindle Colorsoft. Las fundas transparentes de TPU entre 1,0 y 1,5 mm permiten cargar sin retirarla, mientras que los marcos rígidos demasiado gruesos o con anillos metálicos adheridos interrumpen la bobina de inducción."
+      ],
+      "table": {
+        "caption": "Códigos Kindle, medidas en milímetros y materiales recomendados frente al amarilleo",
+        "headers": [
+          "Modelo Kindle",
+          "Código trasero",
+          "Medidas exactas (mm)",
+          "Material óptimo y grosor"
+        ],
+        "rows": [
+          [
+            "Kindle Básico 11ª Gen / Matcha (6\")",
+            "C2V2L3 / RS23CV",
+            "157,8 × 108,6 × 8,0",
+            "TPU tratado o PC híbrido (1,0–1,4 mm)"
+          ],
+          [
+            "Paperwhite 11ª Gen y Signature (6,8\")",
+            "M2L3EK / M2L4EK",
+            "174,2 × 124,6 × 8,1",
+            "TPU antiamarilleo <= 1,5 mm para mantener Qi"
+          ],
+          [
+            "Paperwhite 12ª Gen y Colorsoft (7\")",
+            "SA568B / SA569P / SA58CB",
+            "176,7 × 127,6 × 7,8",
+            "Molde propio 2024; trasero PC rígido no amarillea"
+          ],
+          [
+            "Kindle Scribe 1ª y 2ª Gen (10,2\")",
+            "C4A6T4 / PA2MA4",
+            "196,0 × 230,0 × 5,8",
+            "Carcasa rígida PC o TPU con soporte lápiz"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "limpieza-y-mitos-sobre-blanquear-tpu",
+      "heading": "Qué funciona para retrasarlo y qué mitos dañan la carcasa",
+      "level": 2,
+      "paragraphs": [
+        "Conviene ser directo: una vez que el TPU aromático se ha fotooxidado por dentro, ningún remedio casero devuelve la transparencia de fábrica. Los trucos virales con pasta de dientes, lejía o acetona abrasiva rayan el acabado superficial, resecan el elastómero y dejan un velo blanquecino peor que el tono ámbar original.",
+        "Lo que sí marca una diferencia real es la prevención semanal. Retirar el Kindle de la funda cada quince días y lavar únicamente la carcasa de TPU con agua tibia, dos gotas de jabón neutro lavavajillas y un paño de microfibra elimina el sebo antes de que penetre en el polímero. Si usas alcohol isopropílico, limítalo a toques muy suaves y sécalo de inmediato."
+      ],
+      "bullets": [
+        "Lava la carcasa cada 2 semanas con agua tibia y jabón neutro, secándola bien antes de volver a poner el Kindle.",
+        "Evita acetona, lejía pura, estropajos o baños prolongados en alcohol de 96 grados.",
+        "No dejes el lector boca abajo al sol directo en terrazas o salpicaderos de coche.",
+        "Si colocas pegatinas decorativas debajo, usa cartulina fina para evitar que el adhesivo reaccione con el plástico."
+      ]
+    },
+    {
+      "id": "alternativas-para-no-volver-a-cambiar-funda",
+      "heading": "Alternativas reales si quieres transparencia duradera en tu Kindle",
+      "level": 2,
+      "paragraphs": [
+        "Para quienes odian renovar la funda cada seis meses, existen tres caminos prácticos según cómo leas. El primero es optar por carcasas híbridas que combinan espalda rígida de policarbonato transparente —mucho más estable frente a los rayos UV— con un marco lateral de TPU ahumado o negro mate que disimula el desgaste de los dedos.",
+        "El segundo camino es elegir modelos de TPU con aditivos estabilizadores y respaldo microtexturizado, como la TUDIA SKN Clear, que alargan notablemente la vida útil transparente sin renunciar a la flexibilidad para cambiar pegatinas. Por último, si transportas mucho el lector en mochila, las fundas con trasera transparente y tapa frontal evitan que el plástico roce con llaves o cremalleras."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede quitar lo amarillo de una funda transparente con bicarbonato o agua oxigenada?",
+      "answer": "El bicarbonato con jabón solo limpia la grasa y suciedad adherida en la superficie externa. Si el plástico ya cambió de color por oxidación interna UV, el tono amarillo es químico e irreversible; el peróxido de hidrógeno puede aclararlo mínimamente durante unos días, pero vuelve a oscurecer y vuelve quebradizo el borde."
+    },
+    {
+      "question": "¿Las fundas de TPU ahumado o con purpurina también amarillean?",
+      "answer": "El polímero base sufre la misma oxidación química si es TPU aromático estándar, pero el tinte gris ahumado o los destellos internos enmascaran visualmente el cambio cromático durante mucho más tiempo. En especial, los bordes en tono humo o negro translúcido disimulan por completo el oscurecimiento por grasa de las manos."
+    },
+    {
+      "question": "¿Afecta una funda transparente amarillenta al funcionamiento o carga inalámbrica del Kindle?",
+      "answer": "No afecta ni al sensor de pantalla ni a la carga inalámbrica Qi en modelos compatibles como el Paperwhite Signature Edition o el Kindle Colorsoft, porque el cambio es puramente estético en el polímero. Solo debes sustituirla si el TPU se ha endurecido, agrietado en las esquinas o deformado alrededor de los botones."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-kindle-paperwhite-12-generacion-y-colorsoft",
+    "mejores-fundas-kindle-basico-11-generacion",
+    "mejores-fundas-kindle-scribe",
+    "strapsicle-correas-lectura-kindle-kobo"
+  ]
+}

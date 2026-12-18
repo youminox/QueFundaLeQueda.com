@@ -1,0 +1,231 @@
+{
+  "id": 125,
+  "slug": "hacer-plantillas-inserts-funda-transparente-kindle",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fundas-kindle",
+  "title": "Cómo Hacer Plantillas (Inserts) para tu Kindle",
+  "metaDescription": "Guía práctica sobre como hacer inserts funda kindle. Respuesta directa con medidas exactas en milímetros, códigos de modelo y consejos para evitar errores.",
+  "primaryKeyword": "como hacer inserts funda kindle",
+  "secondaryKeywords": [
+    "como hacer inserts funda kindle guia",
+    "como hacer inserts funda kindle medidas",
+    "compatibilidad como hacer inserts funda kindle",
+    "evitar errores fundas kindle"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "Kindle Básico 10.ª/11.ª Gen, Paperwhite 10.ª/11.ª/12.ª Gen, Colorsoft y Scribe",
+    "modelCodes": "RS23CV, C2V2L3, M2L3EK, M2L4EK, SA568B, SA569P, SA59CP, PQ94WIF, C4A6T4",
+    "screenSize": "6\" / 6.8\" / 7\" / 10.2\"",
+    "dimensionsMm": "155 × 106 mm (Básico 11) · 171 × 122 mm (PW 11) · 174 × 125 mm (PW 12/Colorsoft)",
+    "keyAlert": "Recorta la cartulina entre 2 y 3 mm más pequeña que el chasis exterior y redondea las esquinas para que no abombe el TPU."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-04",
+  "publishedAt": "2027-02-04",
+  "updatedAt": "2027-02-04",
+  "readTime": "8 min de lectura",
+  "wordCount": 1513,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para saber como hacer inserts funda kindle sin que se doblen las esquinas, diseña tu lienzo en milímetros exactos y réstale entre 2 y 3 mm al alto y ancho oficiales del lector (por ejemplo, 174 × 125 mm para Paperwhite 12 y Colorsoft, o 155 × 106 mm para Kindle Básico 11). Imprime al 100 % en cartulina de 200 a 250 g/m² y redondea las puntas.",
+  "products": [
+    {
+      "name": "MoKo Clear Case para Kindle",
+      "badge": "La Mejor Base para Inserts",
+      "bestFor": "Colocar plantillas impresas o pegatinas sueltas sin deformar las esquinas ni ocultar el diseño",
+      "compatibility": "Versiones exactas para Kindle 6\" (C2V2L3/RS23CV), Paperwhite 11 (M2L3EK) y Paperwhite 12/Colorsoft (SA568B/SA59CP)",
+      "material": "TPU transparente flexible con tratamiento antiamarilleo y esquinas reforzadas",
+      "weight": "45–68 g según generación",
+      "priceRange": "10–14 € / $10–$15",
+      "keySpecs": [
+        "Trasera completamente lisa sin texturas que distorsionen la ilustración",
+        "Borde interior flexible que admite cartulina de hasta 250 g/m²",
+        "Compatible con carga inalámbrica Qi en modelos Signature Edition"
+      ],
+      "pros": [
+        "Muy fácil de quitar y poner al cambiar de diseño cada temporada",
+        "Deja visibles las pegatinas sin tener que pegarlas al plástico"
+      ],
+      "cons": [
+        "No protege la pantalla frontal dentro de mochilas",
+        "Con el paso de los meses y el sol puede amarillear ligeramente"
+      ],
+      "analysis": "La MoKo Clear Case ofrece una trasera totalmente diáfana y flexible que facilita deslizar inserts de cartulina gruesa sin forzar las esquinas del lector. A diferencia de las carcasas rígidas de policarbonato, su TPU cede un milímetro al introducir papel decorado y mantiene un ajuste limpio en puerto USB-C y botón.",
+      "queryES": "MoKo funda transparente Kindle Clear Case",
+      "queryUS": "MoKo Clear Case Kindle Paperwhite"
+    },
+    {
+      "name": "CoBak Clear Case para Kindle",
+      "badge": "Alternativa Ultraligera",
+      "bestFor": "Lectores que buscan una carcasa transparente delgada para combinar con inserts finos o stickers",
+      "compatibility": "Tallas separadas para Kindle Básico 2022/2024 (6\"), Paperwhite 11 (6.8\") y Paperwhite 12/Colorsoft (7\")",
+      "material": "TPU blando cristalino con reborde elevado frontal",
+      "weight": "40–65 g",
+      "priceRange": "10–15 € / $10–$15",
+      "keySpecs": [
+        "Perfil ceñido con holgura justa para papel fotográfico o cartulina media",
+        "Recortes precisos para micrófonos, altavoces o puerto inferior",
+        "Disponible en transparente puro y versiones con purpurina"
+      ],
+      "pros": [
+        "Apenas añade grosor al agarre original del Kindle",
+        "Excelente relación calidad-precio en Amazon"
+      ],
+      "cons": [
+        "Los inserts muy gruesos (más de 300 g/m²) quedan demasiado justos",
+        "Sin tapa magnética de encendido automático"
+      ],
+      "analysis": "CoBak Clear Case destaca por su ajuste ceñido, lo que mantiene pegatinas sueltas totalmente inmóviles sin necesidad de cinta adhesiva. Si utilizas esta funda transparente, conviene ajustar la plantilla un milímetro más estrecha y elegir papel de unos 200 g/m² para que los labios laterales sigan abrazando el bisel.",
+      "queryES": "CoBak funda transparente Kindle Clear Case",
+      "queryUS": "CoBak Clear Case Kindle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-restar-milimetros-a-las-medidas-del-kindle",
+      "heading": "Por qué no debes cortar el insert al tamaño exacto del Kindle",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más habitual al buscar como hacer inserts funda kindle es crear la plantilla con las medidas exteriores oficiales de Amazon. Esas cifras miden el chasis de borde a borde, pero el interior de una funda transparente de TPU tiene bordes curvos y un labio de retención que ocupa entre 1 y 1,5 milímetros por cada lado.",
+        "Si imprimes la lámina con el tamaño bruto del dispositivo, el papel chocará contra las paredes internas de la carcasa, se abombará en el centro y levantará las esquinas de la funda. Reducir entre 2 y 3 milímetros el ancho y el alto garantiza que el insert repose plano sobre la parte trasera."
+      ],
+      "bullets": [
+        "Resta 2 mm al ancho y al alto si usas papel fino (160–180 g/m²).",
+        "Resta 3 mm si imprimes en cartulina gruesa (240–280 g/m²) o plastificas el diseño.",
+        "Comprueba el código trasero de tu Kindle antes de descargar cualquier plantilla."
+      ]
+    },
+    {
+      "id": "tabla-medidas-exactas-inserts-kindle-en-milimetros",
+      "heading": "Tabla de medidas exactas de inserts por modelo y generación de Kindle",
+      "level": 2,
+      "paragraphs": [
+        "La siguiente tabla reúne las dimensiones oficiales del lector frente al tamaño útil recomendado para tu plantilla imprimible en milímetros. Aunque dos Kindle compartan pantalla de 6 pulgadas, como el Básico 10.ª generación y el Paperwhite 10.ª generación, sus proporciones cambian y las plantillas no son intercambiables.",
+        "Si dudas sobre la versión que tienes en casa, revisa la letra pequeña grabada en la parte trasera (Model: C2V2L3, RS23CV, M2L3EK, SA568B, etc.) o entra en Configuración > Opciones del dispositivo > Información del dispositivo."
+      ],
+      "table": {
+        "caption": "Medidas recomendadas de plantilla (insert) según chasis y código de Kindle",
+        "headers": [
+          "Modelo de Kindle",
+          "Código trasero",
+          "Medidas chasis (mm)",
+          "Tamaño insert (mm)",
+          "Radio esquina"
+        ],
+        "rows": [
+          [
+            "Kindle Básico 11.ª Gen (2022 y 2024 Matcha)",
+            "C2V2L3 / RS23CV",
+            "157,8 × 108,6 × 8,0",
+            "155 × 106",
+            "8 mm"
+          ],
+          [
+            "Kindle Básico 10.ª Gen (2019)",
+            "J9G29R",
+            "160,0 × 113,0 × 8,7",
+            "157 × 110",
+            "8 mm"
+          ],
+          [
+            "Paperwhite 10.ª Gen (2018, 6\")",
+            "PQ94WIF",
+            "167,0 × 116,0 × 8,2",
+            "164 × 113",
+            "9 mm"
+          ],
+          [
+            "Paperwhite 11.ª Gen (2021, 6.8\")",
+            "M2L3EK / M2L4EK",
+            "174,2 × 124,6 × 8,1",
+            "171 × 122",
+            "9–10 mm"
+          ],
+          [
+            "Paperwhite 12.ª Gen y Colorsoft (2024, 7\")",
+            "SA568B / SA569P / SA59CP",
+            "176,7 × 127,6 × 7,8",
+            "174 × 125",
+            "10 mm"
+          ],
+          [
+            "Kindle Scribe (2022–2024, 10.2\")",
+            "C4A6T4 / PA2MA4",
+            "230,0 × 196,0 × 5,8",
+            "226 × 192",
+            "10 mm"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-disenar-la-plantilla-en-canva-sin-deformar",
+      "heading": "Cómo configurar el lienzo en Canva o Photoshop paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Para montar un diseño nítido en Canva, Photoshop o Illustrator, crea primero un archivo con las dimensiones exactas del insert en milímetros (no en píxeles por defecto) o trabaja dentro de una hoja A4 estándar de 210 × 297 mm dibujando un rectángulo guía con el tamaño de la tabla. Usar un lienzo A4 facilita luego la impresión casera sin escalados sorpresa.",
+        "Coloca los elementos principales o frases centradas dejando al menos 6 milímetros de margen de seguridad respecto al borde exterior, porque el labio translúcido de la funda suele tapar ligeramente el perímetro. Exporta siempre en formato PDF para impresión a 300 ppp."
+      ],
+      "callout": {
+        "label": "Truco con el Kindle Scribe en papel A4",
+        "text": "El insert del Kindle Scribe (192 × 226 mm) cabe justo dentro de un folio A4 (210 × 297 mm), dejando 9 mm por cada lado. Activa impresión sin bordes o imprime en formato A3 si tu impresora recorta márgenes."
+      }
+    },
+    {
+      "id": "gramaje-papel-y-configuracion-impresion-100",
+      "heading": "Qué papel elegir y cómo imprimir al 100 % sin que se encoja",
+      "level": 2,
+      "paragraphs": [
+        "El papel estándar de oficina de 80 g/m² queda pobre dentro de una funda transparente: absorbe demasiada tinta, se ondula con la humedad y deja transparentar el logotipo trasero de Amazon. El punto ideal está entre 180 y 250 g/m² usando cartulina satinada o papel fotográfico mate.",
+        "Al enviar el PDF a imprimir, revisa la ventana de diálogo y desactiva la casilla «Ajustar a la página» o «Escalar para ajustar». Marca obligatoriamente «Tamaño real» o «Escala 100 %»; de lo contrario, el controlador reducirá el diseño entre un 3 % y un 5 %, dejando huecos feos alrededor del marco."
+      ],
+      "bullets": [
+        "Cartulina 180–220 g/m²: ideal para fundas ceñidas como CoBak Clear Case y colores cálidos.",
+        "Papel fotográfico mate 200–240 g/m²: negros más profundos sin reflejos ni efecto pegajoso contra el TPU.",
+        "Evita papel brillo muy grueso: suele pegarse por vacío al interior liso del TPU creando manchas de agua visuales."
+      ]
+    },
+    {
+      "id": "cortar-redondear-esquinas-y-colocar-pegatinas",
+      "heading": "Corte limpio, redondeado de esquinas y combinación con pegatinas",
+      "level": 2,
+      "paragraphs": [
+        "Tras imprimir, recorta el rectángulo con cúter y regla metálica sobre una base de corte, o con guillotina doméstica para evitar bordes serrados. Para las esquinas, apoya tu funda transparente vacía sobre la cartulina, traza la curva interior con un lápiz suave y recórtala siguiendo esa línea.",
+        "Si quieres combinar un fondo impreso con pegatinas (stickers) sin arruinar el diseño para futuras lecturas, no quites el papel protector trasero de las pegatinas: apóyalas directamente sobre el insert o fíjalas con un diminuto rollito de cinta washi por detrás. Así podrás reutilizar tanto la base como tus stickers favoritos."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-carga-inalambrica-y-iman",
+      "heading": "Errores que debes evitar con fundas transparentes, carga Qi e imanes",
+      "level": 2,
+      "paragraphs": [
+        "Para evitar errores en fundas kindle con trasera transparente, ten cuidado con los papeles metalizados, láminas holográficas gruesas o placas metálicas para soportes magnéticos si tienes un Paperwhite Signature Edition o un Kindle Colorsoft Signature. Cualquier capa metálica entre la bobina trasera y el cargador bloqueará la carga inalámbrica Qi o calentará el chasis.",
+        "Por último, nunca coloques un insert plastificado rígido junto con cinco o seis pegatinas superpuestas en relieve: el exceso de grosor empuja la carcasa hacia fuera y reduce la protección de los bordes elevados alrededor de la pantalla. Si el labio delantero ya no sobresale sobre el cristal, toca rebajar el grosor de la lámina."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la medida exacta de un insert para Kindle Paperwhite 12.ª generación y Colorsoft?",
+      "answer": "Ambos modelos comparten exactamente el mismo chasis de 176,7 × 127,6 × 7,8 mm. La medida recomendada para tu plantilla es de 174 × 125 mm con un radio de esquina aproximado de 10 mm para que asiente plano dentro de una MoKo o CoBak Clear Case."
+    },
+    {
+      "question": "¿Sirven las mismas plantillas del Kindle Paperwhite 11 (6.8\") para el Paperwhite 12 (7\")?",
+      "answer": "No. El insert del Paperwhite 11 mide unos 171 × 122 mm, así que al colocarlo dentro de una funda de Paperwhite 12 o Colorsoft quedará corto y bailará unos 3 milímetros en vertical y horizontal. Conviene imprimir una plantilla específica para cada tamaño."
+    },
+    {
+      "question": "¿Qué gramaje de papel queda mejor sin forzar la funda de TPU?",
+      "answer": "El rango óptimo es de 180 a 250 g/m², preferiblemente en cartulina mate o papel fotográfico mate. Superar los 300 g/m², o añadir varias capas de plastificado y pegatinas gruesas, puede separar los bordes de la funda y dejar desprotegidas las esquinas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-kindle-paperwhite-12-generacion-y-colorsoft",
+    "mejores-fundas-kindle-basico-11-generacion",
+    "mejores-fundas-kindle-scribe",
+    "syukuyu-rf-pasapaginas-remoto-kindle-kobo"
+  ]
+}

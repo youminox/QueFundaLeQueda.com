@@ -1,0 +1,254 @@
+{
+  "id": 24,
+  "slug": "como-saber-que-generacion-de-kindle-tengo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fundas-kindle",
+  "title": "Cómo Saber Qué Generación de Kindle Tienes",
+  "metaDescription": "Guía práctica sobre como saber que kindle tengo. Respuesta directa con medidas exactas en milímetros, códigos de modelo y consejos para evitar errores.",
+  "primaryKeyword": "como saber que kindle tengo",
+  "secondaryKeywords": [
+    "como saber que kindle tengo guia",
+    "como saber que kindle tengo medidas",
+    "compatibilidad como saber que kindle tengo",
+    "evitar errores fundas kindle"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "Kindle Básico (10.ª/11.ª gen), Paperwhite (7.ª-12.ª gen), Colorsoft, Oasis y Scribe",
+    "modelCodes": "RS23CV, C2V2L3, SA568B, SA569P, M2L3EK, PQ94WIF, SA59CP, C4A6T4",
+    "screenSize": "6\" / 6.8\" / 7\" / 10.2\"",
+    "dimensionsMm": "157.8 × 108.6 × 8.0 mm a 196.0 × 230.0 × 5.8 mm",
+    "keyAlert": "No elijas funda guiándote solo por las pulgadas: el Paperwhite 11 (6.8\") y el Paperwhite 12 (7\") cambian de chasis, código e imanes."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-18",
+  "publishedAt": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 1157,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para saber qué generación de Kindle tienes, entra en Configuración > Opciones del dispositivo > Información del dispositivo y revisa el nombre del modelo junto al prefijo del número de serie. Si no enciende, busca el código grabado en la parte trasera (como RS23CV, C2V2L3, M2L3EK, SA568B o PQ94WIF) y compáralo con sus milímetros exactos antes de comprar una funda.",
+  "products": [
+    {
+      "name": "CoBak Smart Cover para Kindle",
+      "badge": "Catálogo por generación",
+      "bestFor": "Quienes buscan una funda ligera con tapa magnética y molde exacto",
+      "compatibility": "Versiones para Kindle 6\" (C2V2L3/RS23CV), Paperwhite 6.8\" (M2L3EK) y 7\" (SA568B)",
+      "material": "Cuero sintético PU, microfibra interior y policarbonato",
+      "weight": "90–135 g",
+      "priceRange": "14–22 € / $15–$23",
+      "keySpecs": [
+        "Moldes por código de modelo",
+        "Reposo magnético automático",
+        "Opciones con soporte y correa"
+      ],
+      "pros": [
+        "Gran relación calidad-precio",
+        "Ajuste firme en esquinas"
+      ],
+      "cons": [
+        "Algunas variantes añaden grosor",
+        "Debes elegir la generación exacta"
+      ],
+      "analysis": "CoBak diferencia claramente sus moldes entre el Básico de 6 pulgadas, el Paperwhite 11 de 6.8 pulgadas y el Paperwhite 12 de 7 pulgadas. Confirmar tu código trasero evita devoluciones.",
+      "queryES": "CoBak Smart Cover funda Kindle",
+      "queryUS": "CoBak Smart Cover Kindle case"
+    },
+    {
+      "name": "Funda Oficial de Tela Amazon para Kindle",
+      "badge": "Ajuste oficial Amazon",
+      "bestFor": "Lectores que priorizan ligereza, textura textil y ajuste milimétrico",
+      "compatibility": "Ediciones específicas por generación (Básico 2022/2024, Paperwhite 11, 12 y Colorsoft)",
+      "material": "Poliéster reciclado resistente al agua y microfibra",
+      "weight": "100–130 g",
+      "priceRange": "29–39 € / $30–$40",
+      "keySpecs": [
+        "Perfil fino tipo libro",
+        "Imanes calibrados para sensor Hall",
+        "Apta para carga inalámbrica Qi"
+      ],
+      "pros": [
+        "Peso mínimo",
+        "Resiste salpicaduras"
+      ],
+      "cons": [
+        "Precio elevado",
+        "Sin correa ni soporte"
+      ],
+      "analysis": "La funda oficial de tela de Amazon respeta el grosor exacto de cada chasis y alinea los imanes sobre el sensor interno de cada generación.",
+      "queryES": "Funda oficial tela Amazon Kindle",
+      "queryUS": "Amazon official fabric cover Kindle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-ver-tu-modelo-en-configuracion-y-amazon",
+      "heading": "Cómo comprobar la generación desde el menú del Kindle y tu cuenta",
+      "level": 2,
+      "paragraphs": [
+        "Si tu lector enciende, resolver como saber que kindle tengo lleva menos de treinta segundos. Toca la parte superior de la pantalla, abre Toda la configuración y entra en Opciones del dispositivo > Información del dispositivo. Allí aparece el nombre comercial exacto y el número de serie completo.",
+        "Si no tienes el equipo delante, inicia sesión en Amazon y entra en Gestionar contenido y dispositivos > Dispositivos. Al seleccionar tu lector verás la generación registrada y el prefijo de serie necesario para identificar la familia."
+      ],
+      "bullets": [
+        "En el lector: Configuración > Opciones del dispositivo > Información del dispositivo.",
+        "En Amazon web: Cuenta > Gestionar contenido y dispositivos > Dispositivos.",
+        "Anota los primeros seis caracteres del número de serie (como G002L0 o G001LG)."
+      ]
+    },
+    {
+      "id": "codigo-regulatorio-trasero-en-el-chasis",
+      "heading": "Dónde encontrar el código de modelo en la carcasa trasera",
+      "level": 2,
+      "paragraphs": [
+        "Cuando la batería está agotada, gira el Kindle y revisa la zona inferior de la carcasa trasera bajo buena luz. Amazon graba la etiqueta «Model» o «Modelo» seguida de un código de seis caracteres como RS23CV, C2V2L3, M2L3EK, PQ94WIF o SA568B.",
+        "Ese código evita errores en fundas kindle porque distingue chasis parecidos. El Kindle Básico 2022 (C2V2L3) y el de 2024 Matcha (RS23CV) comparten molde idéntico, pero el Paperwhite 11 (M2L3EK) y el 12 (SA568B) cambian por completo."
+      ],
+      "callout": {
+        "label": "Signature Edition y Kids comparten funda",
+        "text": "El Paperwhite estándar y el Signature Edition usan códigos distintos (SA568B frente a SA569P, o M2L3EK frente a M2L4EK), pero conservan las mismas medidas y comparten carcasa."
+      }
+    },
+    {
+      "id": "tabla-maestra-generaciones-kindle-medidas",
+      "heading": "Tabla maestra de generaciones Kindle: códigos y medidas en milímetros",
+      "level": 2,
+      "paragraphs": [
+        "Elegir funda solo por las pulgadas suele acabar en devoluciones, porque Amazon cambia dimensiones y radios de esquina entre generaciones de una misma gama.",
+        "Cruza en esta tabla tu código trasero o prefijo de serie con las medidas exactas en milímetros."
+      ],
+      "table": {
+        "caption": "Modelos Kindle por código trasero, prefijo de serie y medidas en mm",
+        "headers": [
+          "Modelo y generación",
+          "Código",
+          "Prefijo serie",
+          "Medidas (mm)",
+          "Detalle clave"
+        ],
+        "rows": [
+          [
+            "Kindle Básico 10.ª gen (2019)",
+            "J9G29R",
+            "G0910L, G0910W",
+            "160.0 × 113.0 × 8.7",
+            "6\" hundida, micro-USB"
+          ],
+          [
+            "Kindle Básico 11.ª gen (2022)",
+            "C2V2L3",
+            "G002AP, G002AQ",
+            "157.8 × 108.6 × 8.0",
+            "6\" 300 ppp, USB-C"
+          ],
+          [
+            "Kindle Básico (2024 Matcha)",
+            "RS23CV",
+            "G002AP, G002AQ",
+            "157.8 × 108.6 × 8.0",
+            "6\", igual molde que 2022"
+          ],
+          [
+            "Paperwhite 3 / 7.ª gen (2015)",
+            "DP75SDI",
+            "G090G1, G090G2",
+            "169.0 × 117.0 × 9.1",
+            "6\" con marco elevado"
+          ],
+          [
+            "Paperwhite 4 / 10.ª gen (2018)",
+            "PQ94WIF",
+            "G000PP, G000T1",
+            "167.0 × 116.0 × 8.2",
+            "6\" al ras, micro-USB"
+          ],
+          [
+            "Paperwhite 5 / 11.ª gen (2021)",
+            "M2L3EK / M2L4EK",
+            "G001LG, G001PX",
+            "174.2 × 124.6 × 8.1",
+            "6.8\", USB-C"
+          ],
+          [
+            "Paperwhite 12.ª gen (2024)",
+            "SA568B / SA569P",
+            "G002L0",
+            "176.7 × 127.6 × 7.8",
+            "7\", chasis 2024"
+          ],
+          [
+            "Kindle Colorsoft (2024)",
+            "SA58CB / SA59CP",
+            "G002T6",
+            "176.7 × 127.6 × 7.8",
+            "7\" color, igual que PW12"
+          ],
+          [
+            "Kindle Oasis 2 y 3 (2017-2019)",
+            "CW24WI / S8IN4O",
+            "G000P8, G0011L",
+            "159.0 × 141.0 × 3.4–8.4",
+            "7\" con botones físicos"
+          ],
+          [
+            "Kindle Scribe (2022-2024)",
+            "C4A6T4 / PA2MA4",
+            "454, 4PG, 4PE",
+            "196.0 × 230.0 × 5.8",
+            "10.2\" con lápiz lateral"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pistas-fisicas-puerto-usbc-y-pantalla",
+      "heading": "Señales físicas rápidas si el código trasero está borrado",
+      "level": 2,
+      "paragraphs": [
+        "Si la carcasa está desgastada, revisa primero el puerto de carga inferior: los Kindle lanzados hasta 2019 (como el Paperwhite 10 PQ94WIF o el Básico 10 J9G29R) usan micro-USB, mientras que desde 2021 todos incorporan USB-C.",
+        "Después observa el borde de la pantalla. En los Kindle Básico de 6 pulgadas el panel está hundido bajo el marco; en cambio, desde el Paperwhite 10 hasta el Paperwhite 12 y el Colorsoft el frontal es completamente plano al ras."
+      ],
+      "bullets": [
+        "Micro-USB + frontal plano de 6\": Paperwhite 10.ª generación (PQ94WIF).",
+        "USB-C + pantalla hundida de 6\": Kindle Básico 2022 (C2V2L3) o 2024 (RS23CV).",
+        "USB-C + frontal plano: Paperwhite 11 (174.2 mm de alto) o Paperwhite 12 / Colorsoft (176.7 mm)."
+      ]
+    },
+    {
+      "id": "consejos-para-comprar-funda-compatible-sin-devoluciones",
+      "heading": "Cómo usar esta guía de medidas para elegir funda sin errores",
+      "level": 2,
+      "paragraphs": [
+        "Con tu código confirmado, revisa el selector del anuncio en Amazon antes de pagar: muchos vendedores agrupan varias generaciones bajo una misma ficha y conviene verificar el año y las pulgadas exactas.",
+        "Para lectura diaria con agarre cómodo destaca la CoBak Smart Cover con correa o soporte, mientras que la Funda Oficial de Tela de Amazon aporta peso mínimo y reposo magnético sin holguras."
+      ],
+      "callout": {
+        "label": "Compatibilidad compartida exacta",
+        "text": "Solo dos parejas modernas comparten funda exacta: el Kindle Básico 2022 (C2V2L3) con el de 2024 (RS23CV), y el Paperwhite 12 (SA568B/SA569P) con el Colorsoft (SA59CP)."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cómo sé si mi Kindle Paperwhite es de 11.ª o 12.ª generación?",
+      "answer": "Revisa el código trasero o mídelo con una regla. El Paperwhite 11 (2021) tiene pantalla de 6.8 pulgadas, mide 174.2 × 124.6 × 8.1 mm y lleva los códigos M2L3EK o M2L4EK. El Paperwhite 12 (2024) sube a 7 pulgadas, mide 176.7 × 127.6 × 7.8 mm y usa SA568B o SA569P."
+    },
+    {
+      "question": "¿El Kindle Básico de 2024 (Matcha) usa la misma funda que el de 2022?",
+      "answer": "Sí, son totalmente compatibles. Aunque el modelo de 2022 lleva el código C2V2L3 y el de 2024 usa RS23CV, ambos miden exactamente 157.8 × 108.6 × 8.0 mm y mantienen el puerto USB-C y los imanes en el mismo sitio."
+    },
+    {
+      "question": "¿Puedo saber qué Kindle tengo si no enciende y la etiqueta trasera está borrada?",
+      "answer": "Sí. Mide alto y ancho en milímetros con una regla y mira si el conector inferior es micro-USB o USB-C. Con esas medidas y comprobando si la pantalla está hundida o al ras identificarás tu modelo en la tabla."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-kindle-paperwhite-12-generacion-y-colorsoft",
+    "mejores-fundas-kindle-basico-11-generacion",
+    "mejores-fundas-kindle-scribe",
+    "funda-oficial-amazon-kindle-paperwhite-analisis"
+  ]
+}

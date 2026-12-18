@@ -1,0 +1,208 @@
+{
+  "id": 105,
+  "slug": "compatibilidad-fundas-ipad-pro-12-9-y-air-13",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fundas-ipad",
+  "title": "Funda iPad Pro 12.9 en iPad Air 13: ¿Son Iguales?",
+  "metaDescription": "Guía práctica sobre funda ipad pro 12.9 sirve ipad air 13. Respuesta directa con medidas exactas en milímetros, códigos de modelo y consejos para.",
+  "primaryKeyword": "funda ipad pro 12.9 sirve ipad air 13",
+  "secondaryKeywords": [
+    "funda ipad pro 12.9 sirve ipad air 13 guia",
+    "funda ipad pro 12.9 sirve ipad air 13 medidas",
+    "compatibilidad funda ipad pro 12.9 sirve ipad air 13",
+    "evitar errores fundas ipad"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "iPad Air 13\" (M2 2024 y M3 2025) vs. iPad Pro 12.9\" (3.ª a 6.ª gen., 2018–2022)",
+    "modelCodes": "Air 13\": A2898, A2899, A3268, A3269 | Pro 12.9\": A1876, A2229, A2378, A2436, A2764",
+    "screenSize": "12.9\" / 13\"",
+    "dimensionsMm": "280.6 × 214.9 × 6.1 mm (Air 13\") frente a 280.6 × 214.9 × 6.4 mm (Pro 12.9\" M1/M2)",
+    "keyAlert": "Comparten alto y ancho (280.6 × 214.9 mm), pero cambian grosor (0.3 mm), Touch ID en el botón superior, cámara trasera e imanes del Apple Pencil."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-23",
+  "publishedAt": "2027-01-23",
+  "updatedAt": "2027-01-23",
+  "readTime": "8 min de lectura",
+  "wordCount": 1593,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Solo a medias: si buscas si una funda ipad pro 12.9 sirve ipad air 13, únicamente encajan bien las fundas magnéticas abiertas o teclados sin bordes rígidos (como el Magic Keyboard 12.9\"). Ambos miden 280.6 × 214.9 mm, pero el iPad Air 13\" es 0.3 mm más fino que el Pro M1/M2, tiene Touch ID en el botón superior, cámara individual y otra matriz de imanes.",
+  "products": [
+    {
+      "name": "ESR Rebound Magnetic Funda para iPad Air 13\" (M2/M3)",
+      "badge": "Folio magnético sin marco",
+      "bestFor": "Quienes buscan ligereza, imanes firmes y cierre compatible con Apple Pencil Pro sin cubrir Touch ID",
+      "compatibility": "iPad Air 13\" M2/M3 (A2898, A2899, A3268, A3269) y compatible con iPad Pro 12.9\" (2020–2022)",
+      "material": "Poliuretano suave, interior de microfibra y placa trasera magnética",
+      "weight": "350–537 g según versión tríptica o 360",
+      "priceRange": "28–48 € / $29–$50",
+      "keySpecs": [
+        "Diseño sin paredes laterales que deja libre el sensor Touch ID",
+        "Solapa magnética envolvente para sujetar el Apple Pencil Pro",
+        "Modo vertical y horizontal estable en escritorio"
+      ],
+      "pros": [
+        "No aprieta ni baila gracias al acople magnético trasero plano",
+        "Permite cargar y sujetar el Apple Pencil sin bloquear la banda lateral"
+      ],
+      "cons": [
+        "Las esquinas quedan expuestas ante golpes fuertes en el suelo",
+        "Añade peso notable si eliges la variante híbrida 360"
+      ],
+      "analysis": "Al prescindir de un marco de TPU cerrado, la serie ESR Rebound Magnetic evita los dos grandes problemas de compatibilidad: deja libre el botón Touch ID del iPad Air 13\" y no genera holgura por la diferencia de grosor frente al Pro 12.9\". Es la opción más práctica para uso diario en mesa.",
+      "queryES": "ESR Rebound Magnetic iPad Air 13",
+      "queryUS": "ESR Rebound Magnetic Case iPad Air 13"
+    },
+    {
+      "name": "Logitech Combo Touch para iPad Air 13\" (M2/M3)",
+      "badge": "Protección + teclado Smart Connector",
+      "bestFor": "Estudiantes y profesionales que necesitan carcasa con bordes protegidos y teclado desmontable",
+      "compatibility": "Exclusiva iPad Air 13\" M2 y M3 (A2898, A2899, A3268, A3269)",
+      "material": "Tejido técnico, polímero amortiguador y soporte trasero continuo",
+      "weight": "685 g",
+      "priceRange": "199–239 € / $199–$229",
+      "keySpecs": [
+        "Conexión instantánea por Smart Connector sin Bluetooth",
+        "Recorte abierto exacto para el botón superior con Touch ID",
+        "Teclado retroiluminado separable con trackpad amplio"
+      ],
+      "pros": [
+        "Abertura precisa en la cámara única y en el lector de huellas",
+        "Protege las cuatro esquinas de aluminio sin añadir grosor excesivo"
+      ],
+      "cons": [
+        "No es intercambiable con versiones antiguas del iPad Pro 12.9\"",
+        "Precio elevado frente a fundas folio convencionales"
+      ],
+      "analysis": "A diferencia del modelo antiguo para Pro 12.9\", esta versión específica de Logitech Combo Touch adapta sus recortes al milímetro para el iPad Air 13\" (6.1 mm), respetando el sensor Touch ID en el canto superior y la rejilla acústica horizontal sin tapar micrófonos.",
+      "queryES": "Logitech Combo Touch iPad Air 13",
+      "queryUS": "Logitech Combo Touch iPad Air 13"
+    }
+  ],
+  "sections": [
+    {
+      "id": "respuesta-rapida-y-por-que-confunde-el-tamano",
+      "heading": "Por qué parecen idénticos por fuera pero fallan en las fundas cerradas",
+      "level": 2,
+      "paragraphs": [
+        "La duda sobre si una funda ipad pro 12.9 sirve ipad air 13 nace de un dato oficial real: ambos comparten exactamente la misma huella frontal de 280.6 mm de alto por 214.9 mm de ancho. Sobre el papel, muchas tiendas aprovechan esa coincidencia para etiquetar accesorios viejos de 12.9 pulgadas como válidos para el Air de 13 pulgadas, pero la realidad física depende del tipo de carcasa.",
+        "Cuando una funda rodea el perímetro con TPU rígido o policarbonato moldeado, entran en juego tolerancias de décimas de milímetro y la ubicación de botones, sensores y lentes. Una carcasa diseñada para el iPad Pro 12.9\" (5.ª o 6.ª generación) está pensada para 6.4 mm de grosor, mientras que el iPad Air 13\" mide 6.1 mm, lo que genera juego interno o desajuste en los labios frontales."
+      ],
+      "bullets": [
+        "Fundas magnéticas sin marco (tipo Smart Folio): suelen acoplarse bien porque la trasera mide igual.",
+        "Fundas de silicona o TPU con botones cubiertos: bloquean el sensor de huellas del Air 13\".",
+        "Teclados Smart Connector originales: el Magic Keyboard antiguo de Pro 12.9\" funciona, pero las carcasas cerradas de terceros no."
+      ]
+    },
+    {
+      "id": "tabla-medidas-milimetros-codigos-modelo",
+      "heading": "Tabla comparativa en milímetros: iPad Air 13 vs. iPad Pro 12.9 y Pro 13 M4",
+      "level": 2,
+      "paragraphs": [
+        "Para comprobar la compatibilidad funda ipad pro 12.9 sirve ipad air 13 sin adivinar, conviene mirar el código A grabado en la parte trasera del chasis o en Ajustes > General > Información. Además de distinguir entre el Air 13\" y los Pro 12.9\", hay que vigilar una trampa frecuente: el iPad Pro 13\" M4 es más largo, más ancho y mucho más fino, así que nunca comparte funda con ninguno de los dos.",
+        "En esta tabla tienes las dimensiones oficiales en milímetros, el grosor exacto, el peso Wi-Fi y las diferencias físicas clave de cada generación para evitar errores fundas ipad al comprar por internet."
+      ],
+      "table": {
+        "caption": "Medidas exactas y compatibilidad física entre modelos Apple de 12.9 y 13 pulgadas",
+        "headers": [
+          "Modelo y año",
+          "Códigos A",
+          "Medidas (mm)",
+          "Biometría y cámara",
+          "¿Comparte funda?"
+        ],
+        "rows": [
+          [
+            "iPad Air 13\" (M2 2024 / M3 2025)",
+            "A2898, A2899, A3268, A3269",
+            "280.6 × 214.9 × 6.1 mm",
+            "Touch ID superior; 1 cámara vertical",
+            "Base de referencia (13\" Air)"
+          ],
+          [
+            "iPad Pro 12.9\" (5.ª y 6.ª gen., M1/M2)",
+            "A2378, A2461, A2436, A2764",
+            "280.6 × 214.9 × 6.4 mm",
+            "Face ID; módulo cuadrado doble + LiDAR",
+            "Solo folios magnéticos abiertos"
+          ],
+          [
+            "iPad Pro 12.9\" (3.ª y 4.ª gen., 2018/2020)",
+            "A1876, A2014, A2229, A2232",
+            "280.6 × 214.9 × 5.9 mm",
+            "Face ID; módulo cuadrado (2020) o simple",
+            "Solo folios abiertos (imanes distintos en 2018)"
+          ],
+          [
+            "iPad Pro 13\" (M4 2024)",
+            "A2925, A2926",
+            "281.6 × 215.5 × 5.1 mm",
+            "Face ID; cámara M4 y nuevo chasis",
+            "Incompatible al 100 %"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "touch-id-camara-y-altavoces-diferencias",
+      "heading": "Touch ID, recorte de cámara y altavoces: los cuatro puntos donde falla el encaje",
+      "level": 2,
+      "paragraphs": [
+        "El primer obstáculo práctico al meter un iPad Air 13\" dentro de una funda de iPad Pro 12.9\" es el botón superior. Como el Pro usa Face ID, casi todas las carcasas protectoras cubren el botón de encendido con una pestaña de goma. En el Air 13\", ese mismo botón integra el lector Touch ID: si queda tapado, tendrás que introducir el PIN cada vez que desbloquees la pantalla o pagues con Apple Pay.",
+        "El segundo fallo aparece en la parte trasera y en los cantos. El iPad Pro 12.9\" (2020–2022) monta un gran módulo cuadrado para dos lentes, flash y escáner LiDAR, mientras que el Air 13\" solo lleva una lente individual alargada sin flash. Si usas una funda de Pro en un Air, quedará un hueco enorme y antiestético donde entra polvo; a la inversa, una funda exacta de Air 13\" ni siquiera permite cerrar la trasera sobre el módulo cuadrado del Pro."
+      ],
+      "callout": {
+        "label": "Ojo con los imanes y el Apple Pencil",
+        "text": "Al mover la cámara frontal del iPad Air 13\" al borde largo horizontal, Apple reubicó parte de la matriz magnética lateral. Algunas fundas viejas de Pro 12.9\" de 2018 no cierran bien el reposo magnético ni permiten encajar el Apple Pencil Pro con firmeza."
+      }
+    },
+    {
+      "id": "cuando-si-aprovechar-teclados-y-folios",
+      "heading": "Cuándo sí puedes reutilizar una funda o teclado de iPad Pro 12.9 en el Air 13",
+      "level": 2,
+      "paragraphs": [
+        "Si ya tienes en casa un Apple Magic Keyboard para iPad Pro 12.9\" (3.ª, 4.ª, 5.ª o 6.ª generación), estás de enhorabuena: Apple mantiene los pines del Smart Connector trasero en la misma posición y el iPad Air 13\" encaja magnéticamente, escribe y carga a través de la bisagra sin problemas. Eso sí, el hueco trasero para la cámara se verá algo sobredimensionado alrededor del único objetivo del Air.",
+        "Lo mismo ocurre con fundas folio minimalistas de dos caras que sujetan la tableta únicamente por imanes traseros y carecen de bordes plásticos. En este caso, el grosor de 6.1 mm frente a 6.4 mm no impide que los imanes agarren, aunque conviene verificar en la ficha del vendedor que el sensor de encendido/apagado automático (Hall) esté calibrado para M2/M3 y que la solapa no tape el micrófono superior."
+      ],
+      "bullets": [
+        "Magic Keyboard 12.9\" (2020–2022): compatible física y electrónicamente con iPad Air 13\" M2 y M3.",
+        "Smart Folio magnético de 2020–2022: encaja bien si el hueco de cámara no te molesta.",
+        "Carcasas tipo bumper, rugerizadas o impermeables: compra siempre la referencia dedicada al iPad Air 13\"."
+      ]
+    },
+    {
+      "id": "checklist-antes-de-comprar-en-amazon",
+      "heading": "Checklist rápido para no equivocarte de funda en Amazon",
+      "level": 2,
+      "paragraphs": [
+        "Antes de pulsar comprar en una oferta etiquetada de forma ambigua como «12.9 / 13 pulgadas», revisa tres detalles en las fotos reales del producto. Primero, mira la esquina superior derecha de la carcasa: debe mostrar un recorte abierto y biselado para apoyar la yema del dedo en el Touch ID, nunca un botón moldeado cerrado.",
+        "Segundo, comprueba el hueco de la cámara trasera: las fundas dedicadas al Air 13\" llevan un óvalo vertical estrecho, mientras que las duales muestran una ventana cuadrada ancha. Tercero, si buscas funda con ranura interna para lápiz, confirma que soporte el Apple Pencil Pro o USB-C sin presionar el lateral de carga inalámbrica."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve el Apple Magic Keyboard del iPad Pro 12.9 en el iPad Air 13?",
+      "answer": "Sí, el Magic Keyboard del iPad Pro 12.9\" (generaciones 3.ª a 6.ª) es compatible con el iPad Air 13\" M2 y M3. Los imanes traseros y el Smart Connector coinciden, y el teclado retroiluminado, el trackpad y la carga por bisagra funcionan igual, quedando solo algo más holgado el recorte de la cámara."
+    },
+    {
+      "question": "¿Puedo poner un cristal templado de iPad Pro 12.9 en un iPad Air 13?",
+      "answer": "Es mejor evitarlo en cristales con recorte superior específico, porque el iPad Pro 12.9\" lleva los sensores Face ID en el borde corto vertical y el iPad Air 13\" mueve la cámara frontal al borde largo horizontal. Un cristal sin recortes o dedicado al Air 13\" evita tapar el micrófono o la lente."
+    },
+    {
+      "question": "¿La funda del iPad Air 13 M2 sirve para el iPad Air 13 M3 de 2025?",
+      "answer": "Sí, al 100 %. Tanto el iPad Air 13\" M2 (A2898, A2899) como el iPad Air 13\" M3 (A3268, A3269) mantienen exactamente las mismas medidas de 280.6 × 214.9 × 6.1 mm, idéntico botón Touch ID, misma cámara horizontal y misma posición de altavoces e imanes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-ipad-10-y-11-generacion-a16",
+    "mejores-fundas-ipad-air-11-m2-m3",
+    "mejores-fundas-ipad-pro-11-y-13-m4",
+    "logitech-combo-touch-ipad-analisis-opiniones"
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "id": 182,
+  "slug": "proteger-pantalla-kaleido-3-color-sin-reflejos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fundas-kobo-ereaders",
+  "title": "¿Debes Poner Protector a Kobo Libra Colour?",
+  "metaDescription": "Guía práctica sobre protector pantalla kobo libra colour. Respuesta directa con medidas exactas en milímetros, códigos de modelo y consejos para evitar.",
+  "primaryKeyword": "protector pantalla kobo libra colour",
+  "secondaryKeywords": [
+    "protector pantalla kobo libra colour guia",
+    "protector pantalla kobo libra colour medidas",
+    "compatibilidad protector pantalla kobo libra colour",
+    "evitar errores fundas kobo ereaders"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "Kobo Libra Colour (7\") y referencia frente a Kobo Libra 2 / Clara Colour",
+    "modelCodes": "N428, N428B (Libra Colour) · N418 (Libra 2) · N367 (Clara Colour)",
+    "screenSize": "7.0\"",
+    "dimensionsMm": "144,6 × 161,0 × 8,3 mm (panel Kaleido 3 de 7 pulgadas con marco biselado)",
+    "keyAlert": "Evita cristales templados brillantes: multiplican los reflejos sobre la matriz Kaleido 3 y empeoran el trazo con Kobo Stylus 2."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-12",
+  "publishedAt": "2027-03-12",
+  "updatedAt": "2027-03-12",
+  "readTime": "7 min de lectura",
+  "wordCount": 1466,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Solo necesitas un protector pantalla kobo libra colour si vas a escribir o subrayar a menudo con el Kobo Stylus 2. En ese caso, instala una lámina mate PET fina específica para el modelo N428 (144,6 × 161 × 8,3 mm) y descarta el cristal templado brillante. Si solo lees con el dedo y usas funda tipo libro, dejar la pantalla Kaleido 3 descubierta mantiene mejor contraste y nitidez.",
+  "products": [
+    {
+      "name": "Kobo Notebook SleepCover",
+      "badge": "Protección Oficial con Soporte Stylus",
+      "bestFor": "Proteger la pantalla sin láminas cuando transportas el Kobo Libra Colour junto al lápiz",
+      "compatibility": "Exclusiva para Kobo Libra Colour (código N428 / N428B)",
+      "material": "Cuero vegano reciclado con forro interior de microfibra y ranura magnética integrada",
+      "weight": "145 g aprox.",
+      "priceRange": "39–45 € / $39–$42",
+      "keySpecs": [
+        "Alojamiento magnético oculto para el Kobo Stylus 2",
+        "Activación automática Sleep/Wake y dos ángulos de lectura/escritura"
+      ],
+      "pros": [
+        "Cubre la pantalla Kaleido 3 en mochila sin restar nitidez al leer",
+        "Ajuste exacto al chasis de 8,3 mm de grosor"
+      ],
+      "cons": [
+        "Añade unos 145 g frente a los 199,5 g del lector desnudo"
+      ],
+      "analysis": "La Kobo Notebook SleepCover resuelve el dilema de proteger el panel frontal sin pegarle adhesivos encima. Su tapa rígida de microfibra resguarda la pantalla de arañazos y presiones dentro del bolso, mientras el hueco magnético interno sujeta el Kobo Stylus 2 para que la punta no golpee el cristal al caminar.",
+      "queryES": "Kobo Libra Colour Notebook SleepCover funda",
+      "queryUS": "Kobo Libra Colour Notebook SleepCover"
+    },
+    {
+      "name": "MoKo Sleeve 7",
+      "badge": "Alternativa Acolchada de Transporte",
+      "bestFor": "Leer el Kobo desnudo en casa y guardarlo acolchado al salir de viaje",
+      "compatibility": "Elige la variante ancha de 7\"–8\" para lectores de 144,6 mm (compatible con Kindle Oasis / Kobo Libra)",
+      "material": "Exterior textil repelente a salpicaduras con interior acolchado de felpa",
+      "weight": "75–95 g aprox.",
+      "priceRange": "13–18 € / $14–$19",
+      "keySpecs": [
+        "Cremallera o cierre superior suave que evita golpes en la mochila",
+        "Bolsillo auxiliar para cable USB-C o lápiz óptico"
+      ],
+      "pros": [
+        "Mantiene la pantalla Kaleido 3 al 100 % de nitidez cuando lees",
+        "Amortigua presiones laterales mejor que un film plástico fino"
+      ],
+      "cons": [
+        "Las fundas estrechas de 125 mm para Kindle Paperwhite no sirven para el Libra"
+      ],
+      "analysis": "Una bolsa acolchada como la MoKo Sleeve de 7 a 8 pulgadas te permite disfrutar el Kobo Libra Colour sin peso extra ni láminas que oscurezcan el color. Solo asegúrate de elegir la versión ancha apta para sus 144,6 mm de ancho, ya que los estuches estrechos de Kindle Paperwhite no cierran.",
+      "queryES": "MoKo funda acolchada 7 pulgadas Kobo Libra",
+      "queryUS": "MoKo 7 inch eReader sleeve Kobo Libra"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-es-la-pantalla-kaleido-3-del-kobo-libra-colour",
+      "heading": "Cómo funciona el panel Kaleido 3 del Kobo Libra Colour y por qué reacciona distinto",
+      "level": 2,
+      "paragraphs": [
+        "Para decidir con criterio sobre un protector pantalla kobo libra colour hay que entender primero qué llevas delante de los ojos. El Kobo Libra Colour (código N428) monta una pantalla E Ink Kaleido 3 de 7 pulgadas que combina 300 ppp en texto blanco y negro (1264 × 1680 píxeles) con una matriz de filtro de color RGB situada encima que ofrece 4.096 tonos a 150 ppp.",
+        "Esa capa cromática adicional vuelve el fondo naturalmente algo más grisáceo y con una textura óptica muy sutil respecto a un lector monocromo como el Libra 2. Precisamente porque la superficie de fábrica ya viene tratada para dispersar la luz sin destellos, añadir encima un plástico grueso o un vidrio brillante altera más el contraste que en un eReader clásico."
+      ]
+    },
+    {
+      "id": "cuando-si-poner-protector-y-cuando-evitarlo",
+      "heading": "Cuándo conviene poner protector y cuándo es mejor dejar la pantalla al aire",
+      "level": 2,
+      "paragraphs": [
+        "La línea divisoria es clarísima y depende del uso que des al Kobo Stylus 2. Si compras el Libra Colour para subrayar PDF, dibujar esquemas o tomar apuntes diarios en cuadernos, instalar una lámina mate PET fina resulta muy recomendable: actúa como capa de sacrificio frente a partículas de polvo atrapadas bajo la punta del lápiz y evita microarañazos permanentes tras meses de fricción.",
+        "En cambio, si pasas el 95 % del tiempo leyendo novela, ensayo o cómic pasando páginas con el dedo o con los botones físicos, poner un adhesivo frontal empeora la claridad sin aportar defensa real contra roturas por presión. Un golpe seco en la mochila se evita con una funda rígida tipo libro o una sleeve acolchada, no con una lámina adherida al marco."
+      ],
+      "callout": {
+        "label": "Regla rápida según tu perfil",
+        "text": "Uso intensivo con Kobo Stylus 2 = film mate PET fino y recambios de punta a mano. Solo lectura táctil o con botones = pantalla desnuda protegida por funda con tapa."
+      }
+    },
+    {
+      "id": "cristal-templado-vs-lamina-mate-pet-en-kaleido-3",
+      "heading": "Cristal templado frente a lámina mate PET: medidas y diferencias ópticas",
+      "level": 2,
+      "paragraphs": [
+        "El error más repetido en Amazon es comprar un cristal templado 9H estándar pensando que protegerá más. Aunque el vidrio templado resiste bien llaves o monedas, su acabado liso convierte una pantalla mate pensada para leer al sol en un espejo incómodo bajo lámparas o terrazas, además de hacer resbalar la punta del Stylus 2 y aumentar el paralaje.",
+        "Una lámina mate PET de buena calidad conserva el efecto papel y ofrece ese punto de fricción agradable para escribir con control, aunque debes asumir dos peajes reales: reduce ligeramente el brillo percibido en interiores y acelera el desgaste de las puntas del Kobo Stylus 2 por pura abrasión superficial. En la tabla inferior comparamos ambas opciones junto a las medidas exactas de compatibilidad."
+      ],
+      "table": {
+        "caption": "Comparativa de protección frontal y medidas exactas de Kobo Libra Colour frente a otros Kobo",
+        "headers": [
+          "Opción / Modelo",
+          "Medidas del equipo (mm)",
+          "Reflejos bajo luz",
+          "Nitidez Kaleido 3",
+          "Recomendación con Stylus 2"
+        ],
+        "rows": [
+          [
+            "Pantalla desnuda (N428)",
+            "144,6 × 161,0 × 8,3",
+            "Muy bajos (mate de fábrica)",
+            "100 % contraste original",
+            "Válida para subrayado puntual con pantalla limpia"
+          ],
+          [
+            "Lámina mate PET (para N428)",
+            "Corte plano 7\" (compatible Libra 2 N418)",
+            "Mínimos (dispersión difusa)",
+            "Pierde un 5–10 % de nitidez fina",
+            "Ideal para toma de notas diaria (gasta más punta)"
+          ],
+          [
+            "Cristal templado 9H",
+            "Corte 7\" (~0,33 mm grosor)",
+            "Altos (efecto espejo)",
+            "Mantiene color, añade brillo",
+            "No recomendada: el lápiz patina y refleja focos"
+          ],
+          [
+            "Kobo Libra 2 (N418) referencia",
+            "144,6 × 161,6 × 9,0",
+            "Muy bajos (Carta 1200 B/N)",
+            "No aplica (monocromo)",
+            "Láminas de pantalla sirven, fundas rígidas NO"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "compatibilidad-libra-2-y-errores-con-fundas",
+      "heading": "Compatibilidad con Kobo Libra 2 y errores habituales con láminas y sleeves",
+      "level": 2,
+      "paragraphs": [
+        "El Kobo Libra Colour (N428) y el anterior Kobo Libra 2 (N418) comparten una silueta casi calcada en la cara frontal: ambos miden 144,6 mm de ancho por unos 161 mm de alto y mantienen el mismo hueco rebajado de 7 pulgadas junto a los botones físicos. Por esa razón, muchos protectores frontales de lámina flexible comercializados para Libra 2 encajan correctamente sobre el cristal del Libra Colour.",
+        "Sin embargo, esa compatibilidad no se traslada a las carcasas ni a todas las fundas acolchadas. El Libra Colour es 0,7 mm más fino (8,3 mm frente a 9,0 mm) y reubica el botón trasero y la toma USB-C, de modo que una funda rígida de Libra 2 no cierra bien. Y si optas por una sleeve de tela, recuerda medir los 144,6 mm de anchura: una bolsa pensada para Kindle Paperwhite (127,6 mm) resulta demasiado estrecha."
+      ],
+      "bullets": [
+        "Limpia el panel Kaleido 3 con paño de microfibra seco antes de cada sesión larga con el Stylus 2.",
+        "Evita sprays con alcohol o amoniaco que degradan el tratamiento antirreflejo original.",
+        "Si instalas lámina mate PET, elige un kit con marco guía o aplica en baño tras una ducha templada para evitar motas."
+      ]
+    },
+    {
+      "id": "como-mantener-la-pantalla-sin-rayas-ni-perdida-de-color",
+      "heading": "Cómo cuidar el panel sin sacrificar color, tacto ni puntas de lápiz",
+      "level": 2,
+      "paragraphs": [
+        "Para combinar la máxima fidelidad cromática con seguridad diaria, la fórmula más práctica es proteger la pantalla por fuera mediante una funda con tapa rígida o una bolsa acolchada, reservando la lámina mate únicamente para quienes escriben hojas completas cada semana. Así mantienes intacto el contraste limitado de la tinta a color y evitas sustituir puntas de lápiz cada pocas semanas.",
+        "Si finalmente aplicas una lámina mate PET, revisa el estado de la punta del Kobo Stylus 2 al notar que rasca más de lo normal: una punta gastada y plana puede marcar la propia lámina o transmitir demasiada presión sobre la matriz E Ink."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El protector mate oscurece mucho la pantalla del Kobo Libra Colour?",
+      "answer": "La oscurece ligeramente, sobre todo porque el filtro Kaleido 3 ya tiene un fondo más gris que un lector en blanco y negro. Un film mate PET fino reduce un poco el contraste y añade grano sutil, obligando a subir un par de puntos la luz frontal en interiores."
+    },
+    {
+      "question": "¿Sirve el protector de pantalla del Kobo Libra 2 para el Kobo Libra Colour?",
+      "answer": "En láminas frontales de 7 pulgadas sí suelen ser compatibles porque la zona útil del marco y los botones coinciden casi al milímetro en ambos modelos (N418 y N428). En cambio, las fundas rígidas tipo SleepCover no son intercambiables por el cambio de grosor y puertos."
+    },
+    {
+      "question": "¿El Kobo Stylus 2 raya el Kobo Libra Colour si no pongo protector?",
+      "answer": "La punta blanda del Kobo Stylus 2 no debería rayar la pantalla por sí sola en uso normal, pero basta una mota de arena o polvo duro atrapada bajo el trazo para dejar un surco permanente. Si anotas cada día, una lámina mate PET ofrece tranquilidad extra."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-kobo-clara-colour-y-bw",
+    "mejores-fundas-kobo-libra-colour",
+    "mejores-fundas-onyx-boox-palma-y-go-color-7",
+    "bolsas-sleeves-acolchadas-ereaders-6-7-pulgadas"
+  ]
+}

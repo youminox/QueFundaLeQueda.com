@@ -1,0 +1,217 @@
+{
+  "id": 222,
+  "slug": "leer-kindle-en-playa-piscina-funda-ipx8",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fundas-kindle",
+  "title": "Cómo Proteger tu Kindle de la Arena en la Playa",
+  "metaDescription": "Guía práctica sobre llevar kindle a la playa arena funda. Respuesta directa con medidas exactas en milímetros, códigos de modelo y consejos para evitar.",
+  "primaryKeyword": "llevar kindle a la playa arena funda",
+  "secondaryKeywords": [
+    "llevar kindle a la playa arena funda guia",
+    "llevar kindle a la playa arena funda medidas",
+    "compatibilidad llevar kindle a la playa arena funda",
+    "evitar errores fundas kindle"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "Kindle Básico (11ª Gen/2024), Kindle Paperwhite (11ª/12ª Gen), Kindle Colorsoft y Kindle Scribe",
+    "modelCodes": "C2V2L3, RS23CV, M2L3EK, SA568B, SA569P, SA59CP, C4A6T4",
+    "screenSize": "6.0\" / 6.8\" / 7.0\" / 10.2\"",
+    "dimensionsMm": "Desde 157,8 × 108,6 × 8,0 mm (Básico) hasta 176,7 × 127,6 × 7,8 mm (Paperwhite 12ª/Colorsoft)",
+    "keyAlert": "La certificación IPX8 de Paperwhite y Colorsoft cubre agua dulce, NO arena fina ni polvo (la «X» indica ausencia de sellado antipolvo); el Kindle Básico no es resistente al agua."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-06",
+  "publishedAt": "2027-04-06",
+  "updatedAt": "2027-04-06",
+  "readTime": "6 min de lectura",
+  "wordCount": 1190,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para llevar tu Kindle a la playa sin dañar la pantalla ni el puerto USB-C, guárdalo en una bolsa impermeable hermética IPX8/IP68 de TPU transparente con cierre rígido superior. El Paperwhite (11ª/12ª Gen) y el Colorsoft resisten agua dulce (IPX8), pero no están sellados contra arena fina, salitre ni crema solar, y el Kindle Básico carece de resistencia al agua.",
+  "products": [
+    {
+      "name": "JOTO Funda Impermeable IPX8 Universal para E-Reader (hasta 7,5–8\")",
+      "badge": "Barrera arena y agua",
+      "bestFor": "Leer directamente junto al mar, en hamaca o dentro de la piscina con sellado total",
+      "compatibility": "Kindle Básico 6\", Paperwhite 11ª/12ª Gen (6,8\"/7\") y Colorsoft (sin funda gruesa)",
+      "material": "TPU transparente táctil con doble pestillo de bloqueo ABS y cordón cervical",
+      "weight": "62 g",
+      "priceRange": "10–16 € / $11–$17",
+      "keySpecs": [
+        "Sellado estanco IPX8 / antipolvo",
+        "Ventana TPU táctil para tinta electrónica",
+        "Admisión interna hasta 190 × 135 mm"
+      ],
+      "pros": [
+        "Bloquea sílice, salitre y crema solar",
+        "Protege el Kindle Básico sin resistencia al agua",
+        "Permite pasar página sin sacar el lector"
+      ],
+      "cons": [
+        "Reflejos bajo sol directo al inclinarlo",
+        "No cabe el Kindle Scribe de 10,2\""
+      ],
+      "analysis": "Una bolsa estanca tipo JOTO amplia resuelve el vacío del IPX8: la «X» indica ausencia de sellado contra partículas. Al encerrar los 176,7 × 127,6 mm del Paperwhite 12ª Gen en TPU hermético, evitas rayones y arena en el puerto USB-C.",
+      "queryES": "funda impermeable IPX8 Kindle 7 pulgadas playa",
+      "queryUS": "JOTO waterproof pouch Kindle Paperwhite 7 inch"
+    },
+    {
+      "name": "Amazon Oficial Tela para Kindle Paperwhite (12ª Gen) y Colorsoft",
+      "badge": "Uso diario y sombra",
+      "bestFor": "Lectura en toalla seca, terraza o transporte hasta la playa antes de pasar a bolsa estanca",
+      "compatibility": "Kindle Paperwhite 12ª Gen (SA568B/SA569P) y Kindle Colorsoft (SA59CP)",
+      "material": "Tejido hidrofóbico texturizado con interior de microfibra y carcasa de policarbonato",
+      "weight": "105 g",
+      "priceRange": "34–39 € / $34–$39",
+      "keySpecs": [
+        "Ajuste exacto a 176,7 × 127,6 × 7,8 mm",
+        "Encendido y reposo magnético automático",
+        "Repelencia ligera a salpicaduras"
+      ],
+      "pros": [
+        "Protege la pantalla dentro de la mochila",
+        "Tacto textil cómodo con manos secas",
+        "Perfil fino y ligero"
+      ],
+      "cons": [
+        "Retiene sal y humedad si se empapa",
+        "La microfibra atrapa arena si cae al suelo"
+      ],
+      "analysis": "La funda oficial de tela de Amazon aporta buen agarre y soporta gotas ocasionales, pero no sustituye a una bolsa estanca en la playa. Si entra arena entre la microfibra y la pantalla, al cerrarla actuará como lija.",
+      "queryES": "funda oficial tela Amazon Kindle Paperwhite 12 generacion",
+      "queryUS": "Amazon Kindle Paperwhite fabric cover 12th generation"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-significa-ipx8-y-por-que-la-arena-es-un-peligro",
+      "heading": "Qué significa IPX8 en tu Kindle y por qué no frena la arena",
+      "level": 2,
+      "paragraphs": [
+        "Al buscar llevar kindle a la playa arena funda, el primer error es confundir resistencia al agua con sellado antipolvo. El estándar IPX8 del Kindle Paperwhite (10ª, 11ª y 12ª Gen) y Colorsoft cubre inmersión en agua dulce hasta 2 metros durante 60 minutos, pero la «X» significa ausencia de pruebas contra arena o polvo.",
+        "La arena contiene cuarzo más duro que el recubrimiento antirreflejos de la tinta electrónica. Si un grano queda atrapado bajo la tapa magnética de una funda libro, rayará el panel al guardarlo en el bolso y podrá taponar el puerto USB-C."
+      ],
+      "bullets": [
+        "IPX8 = resiste agua dulce, sin sellado certificado contra polvo ni arena.",
+        "IP68 = el dígito 6 bloquea partículas finas y arena por completo.",
+        "Kindle Básico (C2V2L3/RS23CV) y Kindle Scribe no tienen certificación IP."
+      ]
+    },
+    {
+      "id": "modelos-kindle-medidas-y-nivel-de-riesgo",
+      "heading": "Comparativa de modelos Kindle, medidas y resistencia real en playa",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar una bolsa estanca, mide tu lector con exactitud. Muchas fundas impermeables para móvil de 6,5 o 7 pulgadas resultan demasiado estrechas: un Paperwhite 12ª Gen mide 127,6 mm de ancho frente a unos 76 mm de un smartphone.",
+        "Consulta el código en la trasera o en Configuración > Opciones de dispositivo > Información del dispositivo y compáralo con la tabla inferior para elegir la talla correcta."
+      ],
+      "table": {
+        "caption": "Dimensiones en mm, código de modelo y nivel de protección recomendado por Kindle",
+        "headers": [
+          "Modelo Kindle",
+          "Código modelo",
+          "Medidas (mm)",
+          "Resistencia fábrica",
+          "Funda recomendada en playa"
+        ],
+        "rows": [
+          [
+            "Kindle Básico (11ª Gen / 2024, 6\")",
+            "C2V2L3 / RS23CV",
+            "157,8 × 108,6 × 8,0",
+            "Ninguna (sin IP)",
+            "Bolsa estanca IPX8/IP68 mínimo 7\""
+          ],
+          [
+            "Kindle Paperwhite (11ª Gen, 6,8\")",
+            "M2L3EK / M2L4EK",
+            "174,2 × 124,6 × 8,1",
+            "IPX8 (solo agua dulce)",
+            "Bolsa estanca ancha ≥ 135 mm"
+          ],
+          [
+            "Kindle Paperwhite (12ª Gen, 7\")",
+            "SA568B / SA569P",
+            "176,7 × 127,6 × 7,8",
+            "IPX8 (solo agua dulce)",
+            "Bolsa estanca XL / tablet 7,5–8\""
+          ],
+          [
+            "Kindle Colorsoft (1ª Gen, 7\")",
+            "SA59CP",
+            "176,7 × 127,6 × 7,8",
+            "IPX8 (solo agua dulce)",
+            "Bolsa estanca XL / tablet 7,5–8\""
+          ],
+          [
+            "Kindle Scribe (10,2\")",
+            "C4A6T4",
+            "196,0 × 230,0 × 5,8",
+            "Ninguna (sin IP)",
+            "Funda estanca formato tablet 11\""
+          ]
+        ]
+      }
+    },
+    {
+      "id": "agua-salada-cloro-y-protector-solar-enemigos-silenciosos",
+      "heading": "Salitre, cloro de piscina y crema solar: qué ocurre si lees sin bolsa estanca",
+      "level": 2,
+      "paragraphs": [
+        "Los ensayos IPX8 solo utilizan agua dulce limpia. El agua marina arrastra sales corrosivas y las piscinas contienen cloro capaz de degradar juntas y sulfatar el conector USB-C al secarse.",
+        "La crema solar también daña plásticos y tejidos: sus aceites ablandan bordes de goma y manchan las fundas oficiales de tela. Si cae agua salada o clorada sobre tu Paperwhite sin bolsa estanca, enjuágalo con agua dulce suave y deja secar el puerto USB-C varias horas antes de cargarlo."
+      ],
+      "callout": {
+        "label": "Nunca cargues un puerto húmedo",
+        "text": "Si entró salpicadura de mar o piscina en el puerto USB-C, enjuaga con agua dulce suave, sacude el conector hacia abajo y espera al menos 4 horas en lugar seco antes de enchufar el cable."
+      }
+    },
+    {
+      "id": "como-elegir-y-probar-una-funda-impermeable-ipx8-para-kindle",
+      "heading": "Cómo elegir y probar una bolsa impermeable IPX8 antes de viajar",
+      "level": 2,
+      "paragraphs": [
+        "Revisa dos medidas en la ficha del producto: el ancho de la boca rígida y la ventana interior útil. Para un Paperwhite 12ª Gen (127,6 mm), busca abertura superior a 135 mm, o 145 mm si mantienes puesta una carcasa fina de silicona.",
+        "Haz siempre la prueba de la servilleta en casa antes de viajar: introduce papel seco, cierra los pestillos herméticos y sumerge la bolsa 20 minutos en agua para confirmar que no entra humedad."
+      ],
+      "bullets": [
+        "Elige cierre mecánico de doble pestillo rígido en lugar de cremalleras zip simples.",
+        "Prioriza lámina de TPU liso transparente para conservar sensibilidad táctil.",
+        "Evita fundas oscuras opacas que absorban calor bajo el sol."
+      ]
+    },
+    {
+      "id": "proteccion-contra-calor-extremo-y-limpieza-tras-la-playa",
+      "heading": "Cuidado con el efecto invernadero al sol y cómo limpiar el lector al volver",
+      "level": 2,
+      "paragraphs": [
+        "Dejar un Kindle oscuro dentro de una bolsa plástica cerrada bajo sol directo dispara la temperatura interna y puede oscurecer la tinta electrónica o dañar la batería. Guárdalo siempre a la sombra cuando no estés leyendo.",
+        "Al volver de la playa, sacude y enjuaga la arena adherida al exterior de la bolsa antes de abrir los pestillos. Si usaste funda de tela en zona seca, cepilla las bisagras antes de cerrar la tapa."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cabe un Kindle Paperwhite de 12ª generación (7 pulgadas) en una funda impermeable para móvil?",
+      "answer": "En la mayoría no cabe. El Paperwhite 12ª Gen mide 127,6 mm de ancho frente a 75–78 mm de un móvil grande; necesitas una bolsa estanca IPX8 formato e-reader o mini tablet (interior mínimo de 185 × 135 mm)."
+    },
+    {
+      "question": "¿Se puede leer en la playa usando la funda oficial de tela de Amazon?",
+      "answer": "Solo en hamaca limpia o terraza, pues no frena la arena fina ni el agua salada. Los granos atrapados en la microfibra rayan la pantalla al cerrarla y la tela mojada retiene salitre."
+    },
+    {
+      "question": "¿Funciona la pantalla táctil del Kindle dentro de una bolsa impermeable IPX8?",
+      "answer": "Sí. Las bolsas de TPU fino permiten pasar página y ajustar la luz sin sacar el lector; basta secar las gotas externas para mantener buena precisión táctil."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-kindle-paperwhite-12-generacion-y-colorsoft",
+    "mejores-fundas-kindle-basico-11-generacion",
+    "mejores-fundas-kindle-scribe",
+    "mejores-fundas-cobak-y-ayotu-kindle"
+  ]
+}

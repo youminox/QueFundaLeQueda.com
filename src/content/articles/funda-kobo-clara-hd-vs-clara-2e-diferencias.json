@@ -1,0 +1,206 @@
+{
+  "id": 224,
+  "slug": "funda-kobo-clara-hd-vs-clara-2e-diferencias",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fundas-kobo-ereaders",
+  "title": "Kobo Clara HD vs Clara 2E: Diferencias de Molde",
+  "metaDescription": "Guía práctica sobre funda kobo clara hd sirve clara 2e. Respuesta directa con medidas exactas en milímetros, códigos de modelo y consejos para evitar.",
+  "primaryKeyword": "funda kobo clara hd sirve clara 2e",
+  "secondaryKeywords": [
+    "funda kobo clara hd sirve clara 2e guia",
+    "funda kobo clara hd sirve clara 2e medidas",
+    "compatibilidad funda kobo clara hd sirve clara 2e",
+    "evitar errores fundas kobo ereaders"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "Kobo Clara HD (2018) vs Kobo Clara 2E (2022) y referencia Clara BW/Colour (2024)",
+    "modelCodes": "N249 (Clara HD) / N506 (Clara 2E) / N365 (Clara BW) / N367 (Clara Colour)",
+    "screenSize": "6\"",
+    "dimensionsMm": "110 × 159,6 × 8,35 mm (Clara HD) · 112,05 × 159,02 × 8,66 mm (Clara 2E)",
+    "keyAlert": "No son compatibles: la Clara 2E es 2,05 mm más ancha, traslada el botón de encendido a la trasera y sustituye el puerto Micro-USB por USB-C."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-07",
+  "publishedAt": "2027-04-07",
+  "updatedAt": "2027-04-07",
+  "readTime": "8 min de lectura",
+  "wordCount": 1588,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "No, una funda kobo clara hd sirve clara 2e es incompatible en ambos sentidos: los moldes rígidos y las carcasas de TPU del Kobo Clara HD (N249) no encajan en el Kobo Clara 2E (N506) ni viceversa. Aunque ambos montan pantalla de 6 pulgadas, el Clara 2E mide 2,05 mm más de ancho y 0,31 mm más de grosor, mueve el botón de encendido a la espalda y cambia el Micro-USB por USB-C.",
+  "products": [
+    {
+      "name": "Kobo Clara 2E SleepCover",
+      "badge": "Funda Oficial Clara 2E",
+      "bestFor": "Propietarios de Kobo Clara 2E (N506) que buscan ajuste milimétrico, reposo automático y soporte plegable integrado",
+      "compatibility": "Exclusiva para Kobo Clara 2E (código N506); no encaja en Clara HD (N249)",
+      "material": "Plástico reciclado en un 97 % (incluyendo 10 % recuperado del océano) y microfibra con 40 % PET reciclado",
+      "weight": "109 g",
+      "priceRange": "25–35 € / $29–$35",
+      "keySpecs": [
+        "Encendido y suspensión automática mediante imán calibrado para N506",
+        "Recorte trasero exacto para el botón de encendido y puerto USB-C inferior",
+        "Tapa plegable que permite apoyar el lector en mesa sin sujetarlo"
+      ],
+      "pros": [
+        "Encaje exacto en el chasis de 112,05 × 159,02 × 8,66 mm sin holguras",
+        "Incluye soporte integrado y tacto ecológico muy agradable"
+      ],
+      "cons": [
+        "No sirve para el Clara HD antiguo ni garantiza ajuste sin tensión en Clara BW/Colour (9,2 mm)"
+      ],
+      "analysis": "La Kobo Clara 2E SleepCover demuestra por qué importa revisar el código N antes de comprar: su carcasa trasera respeta los 112,05 mm de ancho y deja abierto el hueco trasero para el botón de encendido del N506, mientras alinea el imán de reposo magnético sin forzar el chasis.",
+      "queryES": "Kobo Clara 2E SleepCover funda oficial N506",
+      "queryUS": "Kobo Clara 2E SleepCover official case"
+    },
+    {
+      "name": "TUDIA Clear 2E",
+      "badge": "Carcasa Transparente TPU",
+      "bestFor": "Quienes leen en casa con el Clara 2E, personalizan la trasera con pegatinas y prefieren mínimo peso",
+      "compatibility": "Kobo Clara 2E (N506); incompatible con Kobo Clara HD (N249)",
+      "material": "TPU transparente antiamarilleo con esquinas ligeramente reforzadas",
+      "weight": "35–40 g",
+      "priceRange": "12–16 € / $12–$15",
+      "keySpecs": [
+        "Perfil ultrafino flexible que deja visible la textura trasera del lector",
+        "Recortes precisos para USB-C inferior y botón de encendido posterior",
+        "Borde frontal levemente elevado para proteger el marco"
+      ],
+      "pros": [
+        "Apenas suma unos gramos a los 171 g del Kobo Clara 2E",
+        "Mejora mucho el agarre sin añadir tapa delantera"
+      ],
+      "cons": [
+        "Requiere funda acolchada adicional si viaja dentro de una mochila"
+      ],
+      "analysis": "La TUDIA Clear 2E (serie SKN) es la opción ligera más popular en Amazon para proteger esquinas y trasera del Clara 2E sin ocultar pegatinas ni el color azul oscuro del chasis. Sus recortes coinciden exactamente con el botón trasero del modelo N506 y el conector USB-C.",
+      "queryES": "TUDIA funda transparente Kobo Clara 2E",
+      "queryUS": "TUDIA SKN Clear Case Kobo Clara 2E"
+    }
+  ],
+  "sections": [
+    {
+      "id": "medidas-exactas-kobo-clara-hd-vs-clara-2e",
+      "heading": "Medidas exactas en milímetros: Kobo Clara HD (N249) frente a Clara 2E (N506)",
+      "level": 2,
+      "paragraphs": [
+        "La confusión alrededor de si una funda kobo clara hd sirve clara 2e nace porque ambos lectores comparten una pantalla de tinta electrónica de 6 pulgadas y una silueta rectangular muy parecida en fotografías de tienda. Sin embargo, cuando colocas ambos dispositivos sobre una mesa, el Kobo Clara 2E es ligeramente más ancho, un poco más bajo y algo más grueso debido a su sellado impermeable IPX8 y a su chasis de plástico reciclado.",
+        "Esos pocos milímetros bastan para invalidar cualquier funda moldeada a medida. El Kobo Clara HD mide 110 × 159,6 × 8,35 mm y pesa 166 gramos, mientras que el Kobo Clara 2E alcanza los 112,05 × 159,02 × 8,66 mm con 171 gramos. Como las fundas tipo libro y las carcasas transparentes de TPU se fabrican con tolerancias inferiores a medio milímetro para no soltarse, la diferencia de 2,05 mm de anchura impide el encaje limpio."
+      ],
+      "table": {
+        "caption": "Comparativa técnica de molde, medidas y puertos entre generaciones Kobo Clara",
+        "headers": [
+          "Modelo Kobo",
+          "Código",
+          "Medidas (Ancho × Alto × Grosor)",
+          "Conector y botón",
+          "Compatibilidad de funda"
+        ],
+        "rows": [
+          [
+            "Kobo Clara HD (2018)",
+            "N249",
+            "110 × 159,6 × 8,35 mm",
+            "Micro-USB · Botón abajo",
+            "Solo fundas dedicadas Clara HD"
+          ],
+          [
+            "Kobo Clara 2E (2022)",
+            "N506",
+            "112,05 × 159,02 × 8,66 mm",
+            "USB-C · Botón trasero",
+            "Solo fundas dedicadas Clara 2E"
+          ],
+          [
+            "Kobo Clara BW (2024)",
+            "N365",
+            "112 × 160 × 9,2 mm",
+            "USB-C · Botón trasero",
+            "Comparte molde con Clara Colour"
+          ],
+          [
+            "Kobo Clara Colour (2024)",
+            "N367",
+            "112 × 160 × 9,2 mm",
+            "USB-C · Botón trasero",
+            "Comparte molde con Clara BW"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "boton-encendido-y-puerto-micro-usb-vs-usb-c",
+      "heading": "Botón de encendido trasero y salto de Micro-USB a USB-C: dónde fallan los recortes",
+      "level": 2,
+      "paragraphs": [
+        "Incluso si las medidas exteriores fueran idénticas, los recortes de botones y puertos hacen imposible intercambiar fundas entre ambos modelos. En el Kobo Clara HD de 2018, Rakuten colocó el botón físico de encendido y el pequeño puerto Micro-USB en el canto inferior del lector, dejando la carcasa trasera completamente lisa.",
+        "Con el lanzamiento del Kobo Clara 2E en 2022, la marca rediseñó por completo la distribución ergonómica: sustituyó el viejo Micro-USB por un puerto USB-C centrado en la base y trasladó el botón de encendido a la esquina superior izquierda de la espalda del lector, junto con un acabado trasero ondulado. Una funda de Clara HD taparía por completo el botón trasero del 2E y dejaría mal alineado el cargador."
+      ],
+      "bullets": [
+        "En Kobo Clara HD (N249), el botón de encendido está abajo, al lado del puerto Micro-USB.",
+        "En Kobo Clara 2E (N506), el botón va incrustado en la parte trasera y el puerto inferior es USB-C.",
+        "Los recortes de altavoces no existen en ninguno, pero el LED indicador y las esquinas curvas también varían."
+      ]
+    },
+    {
+      "id": "que-ocurre-si-fuerzas-carcasa-rigida-o-tpu",
+      "heading": "Qué ocurre si intentas forzar una carcasa de Clara HD en un Clara 2E (o al revés)",
+      "level": 2,
+      "paragraphs": [
+        "Algunos compradores en Amazon piensan que una funda flexible de silicona o TPU podría ceder lo suficiente para salvar esos dos milímetros de diferencia. En la práctica, meter un Kobo Clara 2E de 112,05 mm dentro de una funda de Clara HD de 110 mm tensa las cuatro esquinas, deforma el marco delantero y puede ejercer presión lateral constante sobre la frágil capa de vidrio del panel de tinta electrónica.",
+        "En el caso contrario —colocar un Kobo Clara HD dentro de una funda fabricada para el Clara 2E— el lector queda bailando horizontalmente. Aunque los dos milímetros de holgura no parezcan mucho a simple vista, provocan que el eReader se salga de la bandeja rígida al inclinarlo boca abajo y que el imán de la tapa no coincida siempre con el sensor interno de reposo."
+      ],
+      "callout": {
+        "label": "Regla para fundas de tela universales",
+        "text": "Lo único que sí sirve para ambos modelos sin problemas son las bolsas o sleeves acolchadas de 6 pulgadas con cremallera o solapa. En esas fundas de transporte caben tanto el N249 como el N506 con holgura."
+      }
+    },
+    {
+      "id": "compatibilidad-con-kobo-clara-bw-y-clara-colour",
+      "heading": "Y respecto a los Kobo Clara BW y Clara Colour: ¿sirven las fundas del 2E?",
+      "level": 2,
+      "paragraphs": [
+        "Al buscar compatibilidad funda kobo clara hd sirve clara 2e también suele aparecer la duda con los lanzamientos posteriores de 2024: el Kobo Clara BW (N365) y el Kobo Clara Colour (N367). Estos dos modelos nuevos sí son idénticos entre sí con 112 × 160 × 9,2 mm, por lo que comparten todas sus fundas sin excepción.",
+        "Respecto al Clara 2E (8,66 mm de grosor), la compatibilidad es solo parcial y depende de la tolerancia del molde. Los Clara BW y Colour son algo más de medio milímetro más gruesos (9,2 mm) y casi un milímetro más altos (160 mm frente a 159,02 mm). Por eso, una carcasa rígida diseñada para Clara 2E suele quedar demasiado justa o no cerrar en un Clara BW/Colour, mientras que una funda del BW/Colour admite al Clara 2E algo suelto."
+      ]
+    },
+    {
+      "id": "como-identificar-tu-kobo-y-elegir-funda-sin-errores",
+      "heading": "Cómo comprobar tu modelo exacto en el lector y evitar devoluciones en Amazon",
+      "level": 2,
+      "paragraphs": [
+        "Antes de confirmar tu compra, dedica treinta segundos a verificar qué generación tienes realmente en las manos. La forma más rápida de distinguir un Kobo Clara HD de un Clara 2E sin entrar en menús consiste en mirar el borde inferior y la espalda: si carga por Micro-USB y la trasera es lisa, es un Clara HD; si tiene puerto USB-C, botón en la espalda y textura de ondas en relieve, es un Clara 2E (o un BW/Colour).",
+        "Para eliminar cualquier duda entre el Clara 2E y los modelos posteriores BW/Colour, revisa la letra pequeña impresa en el marco inferior o entra en el menú del lector en Más > Configuración > Información del dispositivo. Allí aparece el nombre comercial exacto y el código regulatorio N249, N506, N365 o N367."
+      ],
+      "bullets": [
+        "Código N249 + Micro-USB: busca únicamente fundas que indiquen Kobo Clara HD (2018).",
+        "Código N506 + USB-C + trasera azul oscuro ondulada: compra fundas para Kobo Clara 2E (2022).",
+        "Códigos N365 / N367: selecciona fundas etiquetadas para Kobo Clara BW / Clara Colour (2024)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar una funda flexible de TPU del Kobo Clara HD en el Kobo Clara 2E?",
+      "answer": "No es aconsejable. Aunque el TPU cede un poco, los 2,05 mm extra de ancho del Clara 2E fuerzan el borde y dejan tapados tanto el botón de encendido trasero como el puerto USB-C. Conviene comprar una funda moldeada específicamente para el código N506."
+    },
+    {
+      "question": "¿El imán de reposo automático funciona igual entre Kobo Clara HD y Clara 2E?",
+      "answer": "No siempre encaja en el mismo punto. Si metes un Clara HD en una funda de Clara 2E, los dos milímetros de holgura lateral hacen que el imán de la tapa pueda desplazarse respecto al sensor Hall interno, provocando encendidos involuntarios dentro del bolso."
+    },
+    {
+      "question": "¿Cómo sé si mi eReader es un Kobo Clara HD o un Clara 2E si no tengo la caja?",
+      "answer": "Fíjate en el conector de carga y el botón de encendido: el Clara HD (N249) usa puerto Micro-USB y tiene el botón en el canto inferior; el Clara 2E (N506) usa USB-C, tiene el botón atrás y luce plástico texturizado con ondas. También puedes verlo en Configuración > Información del dispositivo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-kobo-clara-colour-y-bw",
+    "mejores-fundas-kobo-libra-colour",
+    "mejores-fundas-zugu-case-historia-gamas",
+    "mejores-fundas-tudia-ereaders-guia"
+  ]
+}

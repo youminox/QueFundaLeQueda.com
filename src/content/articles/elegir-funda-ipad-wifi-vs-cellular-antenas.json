@@ -1,0 +1,229 @@
+{
+  "id": 235,
+  "slug": "elegir-funda-ipad-wifi-vs-cellular-antenas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fundas-ipad",
+  "title": "Funda iPad Wi-Fi vs Cellular: ¿Importa la Antena?",
+  "metaDescription": "Guía práctica sobre diferencia funda ipad wifi y cellular. Respuesta directa con medidas exactas en milímetros, códigos de modelo y consejos para.",
+  "primaryKeyword": "diferencia funda ipad wifi y cellular",
+  "secondaryKeywords": [
+    "diferencia funda ipad wifi y cellular guia",
+    "diferencia funda ipad wifi y cellular medidas",
+    "compatibilidad diferencia funda ipad wifi y cellular",
+    "evitar errores fundas ipad"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "iPad 10ª y 11ª Gen (A16), iPad Air 11\" (M2/M3), iPad Pro 11\" (M4) e iPad mini 6/7",
+    "modelCodes": "A2696/A2757 (iPad 10), A3354/A3355 (iPad 11 A16), A2902/A2903 (Air M2), A3266/A3267 (Air M3), A2836/A2837 (Pro M4)",
+    "screenSize": "8.3\" / 10.9\" / 11.0\"",
+    "dimensionsMm": "248.6×179.5×7.0 mm (iPad 10/11) · 247.6×178.5×6.1 mm (Air M2/M3) · 249.7×177.5×5.1 mm (Pro M4)",
+    "keyAlert": "Wi-Fi y Cellular miden exactamente lo mismo dentro de cada generación; el único riesgo real para la señal son las carcasas con metal sobre las bandas de antena."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-14",
+  "publishedAt": "2027-04-14",
+  "updatedAt": "2027-04-14",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "No hay diferencia funda ipad wifi y cellular en tamaño exterior: Apple mantiene exactamente los mismos milímetros de alto, ancho y grosor en ambas versiones de una misma generación, por lo que comparten estuche y carcasa. Solo cambian entre 2 y 11 gramos de peso, las líneas plásticas de antena, la bandeja nano-SIM en modelos previos a 2024 y la necesidad de evitar fundas metálicas.",
+  "products": [
+    {
+      "name": "ESR Rebound Magnetic",
+      "badge": "Fijación magnética sin marco",
+      "bestFor": "Usuarios de iPad Wi-Fi o Cellular que buscan cero interferencias con antenas y bandeja SIM libre",
+      "compatibility": "Versiones dedicadas para iPad 10/11 (A16), iPad Air 11\" M2/M3 e iPad Pro 11\" M4",
+      "material": "Poliuretano exterior con microfibra interior y matriz magnética trasera",
+      "weight": "265–340 g según versión",
+      "priceRange": "20–28 € / $22–$30",
+      "keySpecs": [
+        "Diseño sin bordes laterales que deja libres las bandas de antena y ranura SIM",
+        "Solapa magnética con cierre envolvente para sujetar el Apple Pencil",
+        "Polímeros no metálicos que permiten el paso limpio de señal 4G/5G y GPS"
+      ],
+      "pros": [
+        "Cero obstrucción en bordes superior, inferior y lateral derecho",
+        "Compatible por igual con variantes Wi-Fi y Wi-Fi + Cellular de su generación"
+      ],
+      "cons": [
+        "Menor absorción frente a caídas sobre esquinas que una carcasa bumper gruesa",
+        "Debes seleccionar el molde exacto por generación y pulgadas"
+      ],
+      "analysis": "Al carecer de marco perimetral, la ESR Rebound Magnetic evita cualquier roce sobre la bandeja nano-SIM de iPad anteriores y deja despejadas las líneas de antena del chasis de aluminio, funcionando igual en modelos Wi-Fi y Cellular.",
+      "queryES": "ESR Rebound Magnetic funda iPad",
+      "queryUS": "ESR Rebound Magnetic iPad case"
+    },
+    {
+      "name": "Spigen Ultra Hybrid",
+      "badge": "Trasera transparente RF-segura",
+      "bestFor": "Quienes desean protección envolvente en esquinas sin metal que degrade la cobertura 5G",
+      "compatibility": "Moldes específicos para iPad 10/11 (A16), iPad Air 11\" M2/M3 e iPad Pro 11\" M4",
+      "material": "Marco flexible de TPU con amortiguación Air Cushion y trasera rígida de policarbonato",
+      "weight": "310–345 g (con tapa folio Pro)",
+      "priceRange": "32–44 € / $34–$46",
+      "keySpecs": [
+        "Policarbonato y TPU 100 % transparentes a radiofrecuencia LTE y 5G",
+        "Botones táctiles calibrados y soporte integrado para Apple Pencil",
+        "Recortes precisos que respetan micrófonos y altavoces de cada modelo"
+      ],
+      "pros": [
+        "Protege las cuatro esquinas sin añadir placas metálicas ni aluminio",
+        "Ajuste milimétrico al grosor de 5.1 mm, 6.1 mm o 7.0 mm según versión"
+      ],
+      "cons": [
+        "En modelos antiguos con nano-SIM obliga a retirar la funda para cambiar la tarjeta",
+        "El TPU transparente de los cantos puede amarillear con uso intensivo"
+      ],
+      "analysis": "Spigen Ultra Hybrid combina policarbonato rígido y TPU sin refuerzos metálicos, materiales totalmente permeables a las frecuencias celulares. Encaja con la misma precisión en el iPad Wi-Fi y en el Cellular de idéntica generación.",
+      "queryES": "Spigen Ultra Hybrid Pro funda iPad",
+      "queryUS": "Spigen Ultra Hybrid Pro iPad case"
+    }
+  ],
+  "sections": [
+    {
+      "id": "medidas-exactas-ipad-wifi-y-cellular",
+      "heading": "Medidas en milímetros y códigos: por qué comparten exactamente la misma funda",
+      "level": 2,
+      "paragraphs": [
+        "Al analizar la diferencia funda ipad wifi y cellular desde la ficha técnica de Apple, el dato clave es que las dimensiones externas no cambian ni una décima de milímetro entre ambas variantes. Un iPad de 11ª generación (A16) Wi-Fi mide 248.6 × 179.5 × 7.0 mm, exactamente igual que su hermano Cellular.",
+        "La única variación física dentro de la misma generación está en la báscula: el módem y las antenas internas añaden entre 2 y 11 gramos según el modelo. Ese margen de peso resulta imperceptible para cualquier carcasa rígida, funda libro o soporte magnético del mercado."
+      ],
+      "table": {
+        "caption": "Códigos de modelo, dimensiones exactas, peso y configuración SIM entre iPad Wi-Fi y Cellular",
+        "headers": [
+          "Generación",
+          "Código Wi-Fi / Cellular",
+          "Medidas (mm)",
+          "Peso Wi-Fi vs Cellular",
+          "Ranura SIM física"
+        ],
+        "rows": [
+          [
+            "iPad 9ª Gen (10.2\")",
+            "A2602 / A2604",
+            "250.6 × 174.1 × 7.5",
+            "487 g frente a 498 g",
+            "Bandeja nano-SIM lateral"
+          ],
+          [
+            "iPad 10ª Gen (10.9\")",
+            "A2696 / A2757",
+            "248.6 × 179.5 × 7.0",
+            "477 g frente a 481 g",
+            "Bandeja nano-SIM lateral"
+          ],
+          [
+            "iPad 11ª Gen A16 (11\")",
+            "A3354 / A3355",
+            "248.6 × 179.5 × 7.0",
+            "477 g frente a 481 g",
+            "Solo eSIM (sin bandeja)"
+          ],
+          [
+            "iPad Air 11\" M2 (2024)",
+            "A2902 / A2903",
+            "247.6 × 178.5 × 6.1",
+            "462 g frente a 462 g",
+            "Solo eSIM (sin bandeja)"
+          ],
+          [
+            "iPad Air 11\" M3 (2025)",
+            "A3266 / A3267",
+            "247.6 × 178.5 × 6.1",
+            "460 g frente a 460 g",
+            "Solo eSIM (sin bandeja)"
+          ],
+          [
+            "iPad Pro 11\" M4 (2024)",
+            "A2836 / A2837",
+            "249.7 × 177.5 × 5.1",
+            "444 g frente a 446 g",
+            "Solo eSIM (sin bandeja)"
+          ],
+          [
+            "iPad mini 6 y mini 7 (8.3\")",
+            "A2567/A2568 · A2993/A2995",
+            "195.4 × 134.8 × 6.3",
+            "293 g frente a 297 g",
+            "Nano-SIM en mini 6; eSIM en mini 7"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bandas-de-antena-y-ventana-mmwave",
+      "heading": "Bandas de antena plásticas y ventana 5G mmWave: qué cambia en el chasis",
+      "level": 2,
+      "paragraphs": [
+        "Si miras la parte trasera o los cantos de un iPad Wi-Fi + Cellular, notarás finas líneas de plástico insertadas en el aluminio unibody. En generaciones clásicas como el iPad 9 (A2604), toda la franja superior trasera era de plástico para dejar salir la señal 4G LTE y el receptor GPS.",
+        "En los iPad recientes con bordes planos, esas bandas se integran como cortes limpios en los laterales superior e inferior. Además, las unidades Cellular destinadas a Estados Unidos de ciertos iPad Pro incorporan una pequeña ventana rectangular para 5G mmWave en el lateral, mientras que las versiones europeas y latinoamericanas operan en bandas Sub-6 GHz sin ventana adicional."
+      ],
+      "bullets": [
+        "Las fundas de TPU, silicona o policarbonato no necesitan ventana descubierta sobre las bandas Sub-6 GHz.",
+        "Una abertura extra en el marco pensada para mmWave no afecta el ajuste de un iPad Wi-Fi, aunque puede acumular polvo.",
+        "El módulo GPS integrado solo viene en modelos Cellular y comparte esas mismas líneas de antena."
+      ]
+    },
+    {
+      "id": "bandeja-nano-sim-frente-a-esim",
+      "heading": "El detalle de la bandeja nano-SIM frente a los modelos recientes solo con eSIM",
+      "level": 2,
+      "paragraphs": [
+        "El único punto donde la diferencia funda ipad wifi y cellular medidas pasa a ser práctico es la ranura para tarjeta física. Los iPad con conectividad móvil lanzados hasta 2022 —como el iPad 9, iPad 10 (A2757), iPad Air 5, iPad Pro M2 y iPad mini 6— mantienen una bandeja nano-SIM en el canto derecho.",
+        "A partir de 2024 y 2025, Apple eliminó la ranura física en los iPad Air M2/M3, iPad Pro M4, iPad mini 7 e iPad 11 (A16) con código A3355, pasando a operar únicamente con eSIM digital. Si tienes un modelo antiguo y cambias de SIM de viaje con frecuencia, busca fundas con recorte lateral dedicado o diseño magnético abierto como la ESR Rebound Magnetic."
+      ],
+      "callout": {
+        "label": "Ojo con el polvo en fundas genéricas",
+        "text": "Si compras una carcasa robusta con tapón lateral para el puerto SIM y la pones en un iPad Wi-Fi o eSIM, encajará sin problemas, pero conviene revisar que no queden rebabas plásticas rozando el aluminio."
+      }
+    },
+    {
+      "id": "materiales-que-bloquean-senal-y-gps",
+      "heading": "Materiales que degradan la cobertura celular y el GPS en tablets",
+      "level": 2,
+      "paragraphs": [
+        "Aunque una funda estándar no perjudica la recepción, el material sí importa cuando usas datos móviles en zonas de cobertura justa o utilizas el iPad Cellular como navegador GPS. El aluminio, el acero inoxidable y la fibra de carbono actúan como jaula de Faraday y atenúan la señal si rodean las bandas plásticas.",
+        "También debes vigilar las placas metálicas adhesivas para soportes de coche o anillos magnéticos universales mal ubicados. Si colocas una lámina de hierro cerca del borde superior o inferior, puedes perder barras de 5G y aumentar el consumo de batería porque el módem sube la potencia de transmisión."
+      ],
+      "bullets": [
+        "Materiales seguros para señal: silicona líquida, TPU flexible, policarbonato rígido, cuero vegano (PU) y tela.",
+        "Materiales a evitar en modelos Cellular: marcos de aluminio atornillados, placas metálicas traseras y fundas de carbono real.",
+        "Imanes de fábrica: los sistemas compatibles con el array magnético de Apple, como Spigen Ultra Hybrid o ESR Rebound Magnetic, se ubican en el centro y respetan las antenas."
+      ]
+    },
+    {
+      "id": "como-evitar-errores-al-comprar-funda-ipad",
+      "heading": "Cómo evitar errores al elegir funda para tu iPad en Amazon",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente para evitar errores fundas ipad no ocurre por confundir Wi-Fi con Cellular, sino por mezclar generaciones con pantallas casi iguales. Por ejemplo, el iPad 10/11 (A16) mide 248.6 × 179.5 × 7.0 mm, mientras que el iPad Air 11\" M2/M3 mide 247.6 × 178.5 × 6.1 mm y el iPad Pro 11\" M4 baja a 5.1 mm.",
+        "Antes de añadir al carrito una funda o teclado, revisa el código «A» grabado en la espalda inferior o en Ajustes > General > Información. Si verificas ese número y evitas carcasas metálicas, tanto tu versión Wi-Fi como tu variante Cellular quedarán protegidas al milímetro y con cobertura íntegra."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve la funda de un iPad Wi-Fi para un iPad Wi-Fi + Cellular del mismo año?",
+      "answer": "Sí, en todas las generaciones actuales de iPad, iPad Air, iPad Pro e iPad mini ambas versiones comparten exactamente las mismas dimensiones en milímetros, ubicación de botones, cámaras y altavoces. La única diferencia práctica es comprobar si necesitas acceso frecuente a la bandeja nano-SIM en modelos anteriores a 2024."
+    },
+    {
+      "question": "¿La funda tapa la antena del iPad Cellular y reduce el 5G o el GPS?",
+      "answer": "Las fundas habituales de TPU, policarbonato, silicona o cuero sintético dejan pasar la radiofrecuencia LTE, 5G Sub-6 GHz y GPS sin pérdidas apreciables. Solo las carcasas con marco metálico, placas de aluminio o fibra de carbono conductora pueden atenuar la señal al cubrir las bandas plásticas del borde."
+    },
+    {
+      "question": "¿Por qué algunas fundas llevan un recorte extra en el marco que mi iPad no usa?",
+      "answer": "Ese hueco suele corresponder a la ventana de antena 5G mmWave exclusiva de ciertos modelos vendidos en Estados Unidos o a la ranura física nano-SIM de generaciones previas. No perjudica el ajuste en un iPad Wi-Fi ni en modelos eSIM, aunque deja un pequeño espacio abierto al polvo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-ipad-10-y-11-generacion-a16",
+    "mejores-fundas-ipad-air-11-m2-m3",
+    "mejores-fundas-ipad-pro-11-y-13-m4",
+    "logitech-combo-touch-ipad-analisis-opiniones"
+  ],
+  "wordCount": 1536,
+  "readTime": "8 min de lectura"
+}

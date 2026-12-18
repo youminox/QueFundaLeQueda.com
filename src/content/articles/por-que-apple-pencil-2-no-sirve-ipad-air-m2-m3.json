@@ -1,0 +1,215 @@
+{
+  "id": 191,
+  "slug": "por-que-apple-pencil-2-no-sirve-ipad-air-m2-m3",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "protectores-y-lapices",
+  "title": "Por Qué Apple Pencil 2 No Funciona en Air M2/M3",
+  "metaDescription": "Guía práctica sobre apple pencil 2 no sirve ipad air m2. Respuesta directa con medidas exactas en milímetros, códigos de modelo y consejos para evitar.",
+  "primaryKeyword": "apple pencil 2 no sirve ipad air m2",
+  "secondaryKeywords": [
+    "apple pencil 2 no sirve ipad air m2 guia",
+    "apple pencil 2 no sirve ipad air m2 medidas",
+    "compatibilidad apple pencil 2 no sirve ipad air m2",
+    "evitar errores protectores y lapices"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "iPad Air 11\" (M2 / M3) e iPad Air 13\" (M2 / M3)",
+    "modelCodes": "A2902, A2903, A2904, A3266, A3267, A3270 (11\") | A2898, A2899, A2900, A3268, A3269, A3271 (13\") · Incompatible: A2051",
+    "screenSize": "11\" / 13\"",
+    "dimensionsMm": "Air 11\": 247.6 × 178.5 × 6.1 mm · Air 13\": 280.6 × 214.9 × 6.1 mm · Pencil Pro: 166 × 8.9 mm",
+    "keyAlert": "El Apple Pencil 2 (A2051) se imanta por fuera al lateral, pero no empareja ni carga porque Apple movió la cámara frontal y la bobina inductiva."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-17",
+  "publishedAt": "2027-03-17",
+  "updatedAt": "2027-03-17",
+  "readTime": "6 min de lectura",
+  "wordCount": 1224,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El apple pencil 2 no sirve ipad air m2 ni en los Air M3 porque Apple movió la cámara frontal al borde largo horizontal —donde antes iba la bobina de carga— y rediseñó los imanes internos. Aunque el Apple Pencil 2 (A2051) se sujeta por fuera, no carga ni vincula por Bluetooth; necesitas el Apple Pencil Pro (A2538) o el Apple Pencil USB-C (A3085).",
+  "products": [
+    {
+      "name": "Apple Pencil Pro",
+      "badge": "Único con carga magnética",
+      "bestFor": "Ilustradores y estudiantes con iPad Air M2/M3 que buscan presión, carga inalámbrica y atajos hápticos",
+      "compatibility": "iPad Air 11\"/13\" (M2/M3), iPad Pro M4 e iPad mini (A17 Pro)",
+      "material": "Policarbonato mate rígido con cara plana magnética",
+      "weight": "19.15 g (166 × 8.9 mm)",
+      "priceRange": "125–149 € / $99–$129",
+      "keySpecs": [
+        "Carga inductiva adaptada a la cámara horizontal",
+        "Presión, rotación, apretar y vibración háptica",
+        "Localización integrada en la app Buscar"
+      ],
+      "pros": [
+        "Medidas idénticas al Pencil 2 (166 × 8.9 mm) y mismas puntas",
+        "Carga directa en el lateral derecho sin cables"
+      ],
+      "cons": [
+        "No funciona en iPad Air 4/5 ni Pro M1/M2",
+        "Precio elevado frente a lápices de terceros"
+      ],
+      "analysis": "El Apple Pencil Pro (A2538) es el reemplazo oficial directo para los iPad Air M2 y M3. Mantiene los 166 × 8.9 mm del Pencil 2, pero reordena sus imanes internos para sortear la cámara horizontal y añade respuesta háptica, rotación de pincel y Buscar.",
+      "queryES": "Apple Pencil Pro A2538",
+      "queryUS": "Apple Pencil Pro"
+    },
+    {
+      "name": "Apple Pencil (USB-C)",
+      "badge": "Alternativa oficial económica",
+      "bestFor": "Tomar apuntes, subrayar PDF y bocetar sin necesitar sensibilidad a la presión",
+      "compatibility": "iPad Air M2/M3, Air 4/5, iPad 10/11 (A16), Pro M1–M4 y mini 6/7",
+      "material": "Cuerpo mate con tapa superior deslizante para puerto USB-C",
+      "weight": "20.5 g (155 × 8.9 mm)",
+      "priceRange": "75–89 € / $69–$79",
+      "keySpecs": [
+        "Fijación magnética lateral solo para transporte",
+        "Carga y enlace por cable USB-C oculto",
+        "Compatible con puntero flotante e inclinación"
+      ],
+      "pros": [
+        "Compatible con casi cualquier iPad USB-C moderno",
+        "Ahorra unos 50–60 € respecto al modelo Pro"
+      ],
+      "cons": [
+        "Sin carga inalámbrica en el lateral de la tablet",
+        "Sin sensibilidad a la presión ni doble toque"
+      ],
+      "analysis": "El Apple Pencil USB-C (A3085) sí funciona en los iPad Air M2 y M3 como opción básica para estudiar. Se pega por imán al borde derecho para transportarlo, aunque exige cable USB-C para recargarse y prescinde de la sensibilidad a la presión.",
+      "queryES": "Apple Pencil USB-C A3085",
+      "queryUS": "Apple Pencil USB-C"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cambio-arquitectura-camara-horizontal",
+      "heading": "El motivo físico: la cámara horizontal desplazó la bobina de carga",
+      "level": 2,
+      "paragraphs": [
+        "La razón por la que el apple pencil 2 no sirve ipad air m2 ni en los Air M3 está dentro del borde derecho. En los iPad Air 4 y 5, la cámara FaceTime iba en el marco superior vertical, dejando libre el lateral largo para la bobina inductiva del Apple Pencil 2 (A2051).",
+        "En los iPad Air M2 (2024) y M3 (2025), Apple movió la cámara frontal y sus sensores al borde largo horizontal. Ese módulo ocupa el centro del chasis de 6.1 mm y obligó a dividir la matriz magnética bajo un protocolo nuevo incompatible con el Pencil 2."
+      ],
+      "bullets": [
+        "Air 11\" M2 (A2902–A2904) y M3 (A3266, A3267, A3270): 247.6 × 178.5 × 6.1 mm.",
+        "Air 13\" M2 (A2898–A2900) y M3 (A3268, A3269, A3271): 280.6 × 214.9 × 6.1 mm.",
+        "Air 4 y 5 (A2316, A2588, A2589): cámara vertical y soporte exclusivo para Pencil 2."
+      ]
+    },
+    {
+      "id": "trampa-del-iman-y-medidas-identicas",
+      "heading": "Por qué se pega por imán al lateral pero no carga ni enlaza",
+      "level": 2,
+      "paragraphs": [
+        "La confusión ocurre porque el Apple Pencil 2 (A2051) y el Apple Pencil Pro (A2538) comparten medidas externas idénticas: 166 × 8.9 mm, con la misma cara plana y peso casi igual (18.2 g frente a 19.15 g).",
+        "Al acercar un Pencil 2 al Air M2/M3, los imanes atraen su cuerpo metálico y lo dejan pegado de forma débil. Sin embargo, las bobinas no quedan alineadas e iPadOS bloquea el enlace Bluetooth, sin cargar ni reconocer trazos."
+      ],
+      "callout": {
+        "label": "Ojo con la compatibilidad cruzada en fundas",
+        "text": "Si vienes de un iPad Air 4 o 5, ten cuidado al reutilizar tu funda vieja en un Air M2/M3: aunque el grosor es 6.1 mm, muchas cubren los micrófonos traseros o desalinean el apoyo del Pencil Pro."
+      }
+    },
+    {
+      "id": "tabla-comparativa-lapices-y-codigos-ipad-air",
+      "heading": "Códigos de modelo, medidas en mm y lápices compatibles en iPad Air",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar un lápiz o protector en Amazon, revisa el código A en la trasera del iPad o en Ajustes > General > Información. Un solo dígito distingue un modelo compatible con Pencil 2 de otro que exige Pencil Pro o USB-C.",
+        "Esta tabla cruza códigos oficiales, dimensiones en milímetros y compatibilidad real de cada iPad Air."
+      ],
+      "table": {
+        "caption": "Compatibilidad entre iPad Air, códigos A y modelos de Apple Pencil",
+        "headers": [
+          "Modelo de iPad Air",
+          "Códigos A",
+          "Medidas (mm)",
+          "Lápiz compatible",
+          "Apple Pencil 2"
+        ],
+        "rows": [
+          [
+            "iPad Air 11\" M3 (2025)",
+            "A3266, A3267, A3270",
+            "247.6 × 178.5 × 6.1",
+            "Pencil Pro (A2538) / USB-C",
+            "No compatible"
+          ],
+          [
+            "iPad Air 11\" M2 (2024)",
+            "A2902, A2903, A2904",
+            "247.6 × 178.5 × 6.1",
+            "Pencil Pro (A2538) / USB-C",
+            "No compatible"
+          ],
+          [
+            "iPad Air 13\" M3 (2025)",
+            "A3268, A3269, A3271",
+            "280.6 × 214.9 × 6.1",
+            "Pencil Pro (A2538) / USB-C",
+            "No compatible"
+          ],
+          [
+            "iPad Air 13\" M2 (2024)",
+            "A2898, A2899, A2900",
+            "280.6 × 214.9 × 6.1",
+            "Pencil Pro (A2538) / USB-C",
+            "No compatible"
+          ],
+          [
+            "iPad Air 4 y 5 (2020–2022)",
+            "A2316, A2588, A2589",
+            "247.6 × 178.5 × 6.1",
+            "Pencil 2 (A2051) / USB-C",
+            "Sí (carga inalámbrica)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "que-elegir-si-ya-tienes-un-air-m2-m3",
+      "heading": "Qué lápiz comprar hoy: Pencil Pro, USB-C o alternativas",
+      "level": 2,
+      "paragraphs": [
+        "Si dibujas en Procreate o buscas trazo variable por presión, elige el Apple Pencil Pro (A2538). Mantiene la carga magnética lateral en el Air M2/M3 y suma rotación de pincel, vibración háptica y gesto de apretar.",
+        "Para apuntes y subrayar PDF, el Apple Pencil USB-C (A3085) ahorra dinero conservando inclinación y puntero flotante. Las opciones de terceros (ESR, Metapen, Logitech Crayon) también funcionan, cargándose por USB-C."
+      ],
+      "bullets": [
+        "Carga magnética en Air M2/M3: exclusiva del Apple Pencil Pro.",
+        "Puntas oficiales Apple (pack de 4): válidas para Pencil 2, Pro y USB-C.",
+        "Protectores textura papel (Paperlike, Bellemond, ESR): compatibles con ambos modelos."
+      ]
+    },
+    {
+      "id": "errores-con-fundas-y-protectores-al-cambiar-de-lapiz",
+      "heading": "Cuidados con la funda y el protector de pantalla al cambiar de lápiz",
+      "level": 2,
+      "paragraphs": [
+        "Al usar un Apple Pencil Pro en el iPad Air M2 o M3, vigila el grosor lateral de la funda. Si la pared de TPU supera 1.5 mm en el borde derecho, la bobina partida perderá contacto y sufrirá cortes de carga.",
+        "Sobre la pantalla, un cristal templado de 0.33 mm o una lámina mate papel de 0.15 mm no afectan al puntero flotante ni a la presión. Eso sí, evita apilar una lámina magnética gruesa sobre un cristal templado."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Existe algún adaptador o actualización para usar el Apple Pencil 2 en Air M2 o M3?",
+      "answer": "No existe adaptador ni actualización de iPadOS que habilite el Apple Pencil 2 (A2051) en los iPad Air M2 o M3. La incompatibilidad es física: Apple cambió los imanes y la bobina de carga inductiva al colocar la cámara frontal en el borde largo."
+    },
+    {
+      "question": "¿Las puntas y fundas de silicona del Apple Pencil 2 sirven para el Pencil Pro?",
+      "answer": "Sí, las puntas oficiales de Apple son idénticas e intercambiables entre Pencil 2, Pencil Pro y USB-C. Las fundas de silicona también encajan en los 166 × 8.9 mm del Pencil Pro, aunque si son gruesas bloquean el gesto de apretar y la carga magnética con funda puesta."
+    },
+    {
+      "question": "¿El Apple Pencil 1 funciona en el iPad Air M2 o M3 con adaptador USB-C?",
+      "answer": "No. El Apple Pencil de 1.ª generación (A1603) solo es compatible con modelos Lightning y el iPad base de 10.ª y 11.ª generación. Los iPad Air M2 y M3 no incluyen soporte para ese protocolo aunque conectes el adaptador USB-C a Lightning."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-protectores-pantalla-textura-papel-ipad-tablets",
+    "mejores-lapices-digitales-ipad-y-tablets-amazon",
+    "paperlike-vs-bellemond-vs-esr-paper-feel",
+    "protectores-cristal-antirreflejos-privacidad-tablet"
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "id": 232,
+  "slug": "peso-anadido-fundas-kindle-cuero-vs-tela-vs-tpu",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fundas-kindle",
+  "title": "Cuánto Peso Añade Cada Tipo de Funda al Kindle",
+  "metaDescription": "Guía práctica sobre cuanto pesa una funda de kindle. Respuesta directa con medidas exactas en milímetros, códigos de modelo y consejos para evitar errores.",
+  "primaryKeyword": "cuanto pesa una funda de kindle",
+  "secondaryKeywords": [
+    "cuanto pesa una funda de kindle guia",
+    "cuanto pesa una funda de kindle medidas",
+    "compatibilidad cuanto pesa una funda de kindle",
+    "evitar errores fundas kindle"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "Kindle Básico 11ª Gen/Matcha (6\"), Paperwhite 11ª Gen (6.8\"), Paperwhite 12ª Gen/Colorsoft (7\") y Kindle Scribe (10.2\")",
+    "modelCodes": "C2V2L3, RS23CV (6\") · M2L3EK (6.8\") · SA568B, SA569P, SA56CP (7\") · C4A6T4 (10.2\")",
+    "screenSize": "6.0\" / 6.8\" / 7.0\" / 10.2\"",
+    "dimensionsMm": "157,8 × 108,6 × 8,0 mm (6\") · 174,2 × 124,6 × 8,1 mm (6.8\") · 176,7 × 127,6 × 7,8 mm (7\") · 196,3 × 229,6 × 5,8 mm (Scribe)",
+    "keyAlert": "Una funda con tapa suma entre 75 y 165 g en lectores de 6 a 7 pulgadas; si lees con una mano más de una hora seguida, elegir entre TPU (45–60 g) y cuero PU con soporte (140 g) cambia por completo la fatiga."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-12",
+  "publishedAt": "2027-04-12",
+  "updatedAt": "2027-04-12",
+  "readTime": "8 min de lectura",
+  "wordCount": 1552,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si te preguntas cuanto pesa una funda de kindle, la respuesta depende directamente del formato: una carcasa trasera transparente de TPU añade solo entre 45 y 60 gramos en lectores de 6 a 7 pulgadas; una funda fina de tela como la oficial suma entre 75 y 120 gramos; las cubiertas de cuero vegano PU rondan los 95 a 140 gramos; y los modelos con correa de mano o soporte plegable suben hasta 135–165 gramos (198–230 g en Kindle Scribe).",
+  "products": [
+    {
+      "name": "MoKo Clear Case",
+      "badge": "La Más Ligera en Mano",
+      "bestFor": "Reducir al mínimo el peso total al leer en cama o sofá luciendo el color original del Kindle",
+      "compatibility": "Versiones específicas para Kindle 11ª/Matcha (C2V2L3, RS23CV), Paperwhite 11ª (M2L3EK) y Paperwhite 12ª/Colorsoft (SA568B, SA569P)",
+      "material": "TPU transparente flexible con esquinas reforzadas",
+      "weight": "48–58 g según tamaño",
+      "priceRange": "10–14 € / $10–$15",
+      "keySpecs": [
+        "No añade tapa frontal ni imanes, conservando el centro de gravedad original",
+        "Compatible con carga inalámbrica Qi en Paperwhite Signature Edition y Colorsoft",
+        "Permite colocar pegatinas bajo la trasera sin pegarlas al chasis"
+      ],
+      "pros": [
+        "Apenas añade 50 gramos al dispositivo",
+        "Agarre antideslizante cómodo con una sola mano"
+      ],
+      "cons": [
+        "Deja la pantalla E-Ink expuesta dentro de mochilas",
+        "Sin encendido y reposo automático al no tener tapa"
+      ],
+      "analysis": "La MoKo Clear Case es la referencia si buscas minimizar el peso de tu Kindle sin renunciar a proteger esquinas y trasera. Con unos 48 gramos en 6 pulgadas y cerca de 55 gramos en 7 pulgadas, mantiene el conjunto por debajo de los 270 gramos incluso en un Paperwhite 12ª Gen, evitando fatiga en muñeca y dedos.",
+      "queryES": "MoKo Clear Case funda transparente Kindle",
+      "queryUS": "MoKo Clear Case Kindle"
+    },
+    {
+      "name": "Amazon Oficial Tela",
+      "badge": "Equilibrio con Tapa Magnética",
+      "bestFor": "Protección completa de pantalla y trasera para transportar el lector a diario con peso contenido",
+      "compatibility": "Referencias dedicadas para Kindle 6\" (C2V2L3/RS23CV), Paperwhite 11ª (M2L3EK) y Paperwhite 12ª/Colorsoft 7\" (SA568B/SA569P)",
+      "material": "Tejido textil resistente al agua, forro de microfibra y cuna fina",
+      "weight": "78–118 g según generación",
+      "priceRange": "34–40 € / $34–$40",
+      "keySpecs": [
+        "Imán trasero que fija la tapa plegada hacia atrás al leer con una mano",
+        "Encendido y reposo magnético instantáneo sin botón inferior",
+        "Perfil fino calibrado al milímetro para carga Qi en modelos compatibles"
+      ],
+      "pros": [
+        "Protege la frágil pantalla de tinta electrónica con menos gramos que un folio con atril",
+        "Tacto cálido textil que no resbala con manos secas o húmedas"
+      ],
+      "cons": [
+        "Precio notablemente superior a alternativas ligeras de terceros",
+        "Suma unos 115–120 g al Paperwhite 12ª Gen frente a los 55 g de una trasera TPU"
+      ],
+      "analysis": "La funda Amazon Oficial Tela logra uno de los mejores compromisos entre blindaje de pantalla y ligereza dentro de las cubiertas tipo libro. En modelos de 7 pulgadas como el Paperwhite 12ª Gen (211 g) añade unos 115–120 gramos, dejando el conjunto cerca de 330 gramos con tapa imantada que no baila al doblarse hacia atrás.",
+      "queryES": "funda oficial tela Amazon Kindle",
+      "queryUS": "Amazon official fabric cover Kindle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "peso-real-segun-material-funda-kindle",
+      "heading": "Desglose por material: TPU transparente vs tela vs cuero vegano PU",
+      "level": 2,
+      "paragraphs": [
+        "Al calcular cuanto pesa una funda de kindle, el factor determinante no es solo el material exterior, sino si incorpora tapa frontal rígida y cuna trasera completa. Una carcasa trasera de TPU transparente prescinde de cubierta delantera, lámina rígida antiimpactos e imanes de cierre, por lo que apenas oscila entre 45 y 60 gramos en modelos de 6 a 7 pulgadas.",
+        "En cuanto añades tapa para proteger la pantalla de tinta electrónica, el peso se duplica como mínimo. Las fundas de tela tejida añaden entre 75 y 120 gramos según la diagonal, mientras que las de cuero vegano PU se mueven entre 95 y 140 gramos debido a la mayor densidad del poliuretano y al refuerzo de cartón técnico o policarbonato que evita que la tapa se doble sobre el panel."
+      ],
+      "bullets": [
+        "TPU transparente sin tapa: 45–60 g (mínimo volumen, cero protección frontal).",
+        "Tela tejida tipo libro: 75–120 g (tacto cálido, peso equilibrado para llevar a diario).",
+        "Cuero vegano PU estándar: 95–140 g (fácil de limpiar y buena rigidez de tapa).",
+        "Cuero PU con correa de mano o atril plegable: 135–165 g (mayor comodidad en mesa)."
+      ]
+    },
+    {
+      "id": "tabla-pesos-kindle-y-fundas-por-generacion",
+      "heading": "Peso total del Kindle con funda puesta según tu modelo exacto",
+      "level": 2,
+      "paragraphs": [
+        "Muchos lectores se sorprenden al notar que su Kindle con funda pesa casi como una tablet pequeña. Esto ocurre porque un Paperwhite 12ª generación parte de 211 gramos y un Colorsoft Signature Edition alcanza 219 gramos; si le colocas una funda pesada con correa elástica y pie abatible de 160 gramos, superas los 370 gramos en mano.",
+        "La siguiente tabla reúne los pesos reales del lector desnudo junto a las medidas exactas en milímetros y el peso aproximado que obtienes al combinarlo con cada categoría de funda."
+      ],
+      "table": {
+        "caption": "Peso aproximado del conjunto Kindle + funda por modelo y material",
+        "headers": [
+          "Modelo y Código",
+          "Medidas y Peso Desnudo",
+          "Con TPU Clear (+45–60 g)",
+          "Con Tela Oficial (+75–120 g)",
+          "Con Cuero PU / Correa (+95–165 g)"
+        ],
+        "rows": [
+          [
+            "Kindle 11ª / Matcha (C2V2L3, RS23CV)",
+            "157,8 × 108,6 × 8,0 mm · 158 g",
+            "~205–210 g",
+            "~235–248 g",
+            "~255–295 g"
+          ],
+          [
+            "Paperwhite 11ª 6.8\" (M2L3EK)",
+            "174,2 × 124,6 × 8,1 mm · 205 g",
+            "~255–260 g",
+            "~317 g",
+            "~318–355 g"
+          ],
+          [
+            "Paperwhite 12ª 7\" (SA568B)",
+            "176,7 × 127,6 × 7,8 mm · 211 g",
+            "~265–270 g",
+            "~326–331 g",
+            "~325–375 g"
+          ],
+          [
+            "Kindle Colorsoft 7\" (SA569P/SA56CP)",
+            "176,7 × 127,6 × 7,8 mm · 215–219 g",
+            "~270–275 g",
+            "~330–339 g",
+            "~330–380 g"
+          ],
+          [
+            "Kindle Scribe 10.2\" (C4A6T4)",
+            "196,3 × 229,6 × 5,8 mm · 433 g",
+            "No habitual",
+            "~631 g (Folio Tela)",
+            "~632–663 g (Folio Cuero)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ergonomia-una-mano-y-centro-de-gravedad",
+      "heading": "Por qué 50 gramos de diferencia se notan tanto al leer con una mano",
+      "level": 2,
+      "paragraphs": [
+        "La fatiga al leer no depende únicamente de la cifra en la báscula, sino de cómo se distribuye el peso cuando abres la tapa. En una funda tipo libro de cuero PU o tela, al doblar la cubierta frontal hacia atrás trasladas el peso de los imanes y la tapa hacia los dedos que sostienen la trasera, generando palanca sobre el meñique si apoyas ahí el borde inferior.",
+        "Por eso una carcasa TPU como la MoKo Clear Case resulta tan descansada en cama: no solo pesa la mitad, sino que mantiene el espesor en torno a 9,5 milímetros y deja el centro de gravedad pegado a la palma. Si prefieres tapa protectora para salir de casa pero sufres molestias en la muñeca, una funda con correa elástica trasera compensa sus gramos extra permitiendo relajar los dedos sin apretar el marco."
+      ],
+      "callout": {
+        "label": "Consejo de ergonomía",
+        "text": "Si lees tumbado boca arriba y quieres mantener tapa frontal, busca cubiertas con imán trasero (como la Amazon Oficial Tela) o correa de mano; evitan que la tapa abierta cuelgue o haga palanca."
+      }
+    },
+    {
+      "id": "peso-vs-proteccion-mochila-y-carga-qi",
+      "heading": "Cuándo compensa asumir más peso para proteger la pantalla E-Ink",
+      "level": 2,
+      "paragraphs": [
+        "Ahorrar sesenta gramos tiene un coste claro en transporte: las pantallas de tinta electrónica llevan una capa de vidrio o sustrato muy fina que sufre especialmente ante presión puntual dentro de mochilas o bolsos. Llevar una carcasa trasera TPU sin tapa junto a llaves, botellas o un portátil es la vía más rápida para encontrarse líneas muertas en el panel.",
+        "Además, el grosor y el peso de las fundas más complejas influyen en la carga inalámbrica Qi del Paperwhite Signature Edition y del Colorsoft. Las traseras finas de TPU y las cubiertas lisas de tela o cuero vegano dejan pasar la inducción sin problemas, mientras que los modelos gruesos con tarjetero, placas metálicas o doble capa suelen superar la distancia máxima entre bobinas."
+      ],
+      "bullets": [
+        "Para lectura exclusiva en sofá o mesilla: TPU transparente de 45–60 g.",
+        "Para trayectos diarios en bolso o metro: funda con tapa rígida de 85–120 g.",
+        "Alternativa ligera fuera de casa: TPU fina + bolsa acolchada (sleeve) independiente."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-peso-y-compatibilidad",
+      "heading": "Errores comunes al buscar fundas ligeras y códigos de modelo",
+      "level": 2,
+      "paragraphs": [
+        "El primer error habitual al buscar la funda más liviana posible es comprar la talla equivocada por milímetros casi idénticos. El Paperwhite 11ª generación de 6,8 pulgadas (M2L3EK, 174,2 × 124,6 × 8,1 mm) y el Paperwhite 12ª generación o Colorsoft de 7 pulgadas (SA568B/SA569P, 176,7 × 127,6 × 7,8 mm) se diferencian en apenas 2,5 milímetros de altura y 3 de ancho, suficientes para que una funda rígida ligera no encaje o deje suelto al lector.",
+        "El segundo fallo consiste en fiarse de fundas universales con gomas en las esquinas para ahorrar dinero. Aunque parezcan ligeras sobre el papel, suelen rozar los 140 gramos, tapan el botón de encendido inferior del Kindle y carecen de imán alineado con el sensor Hall, obligándote a encender y apagar manualmente en cada lectura."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la funda que menos peso añade a un Kindle?",
+      "answer": "Una carcasa trasera transparente de TPU flexible (como la MoKo Clear Case) es la opción más ligera del mercado, añadiendo entre 45 y 60 gramos según el tamaño del lector. No lleva tapa frontal ni imanes, pero protege esquinas y trasera."
+    },
+    {
+      "question": "¿Cuánto pesa un Kindle Paperwhite 12ª Gen con funda de tela oficial?",
+      "answer": "El Kindle Paperwhite 12ª generación pesa 211 gramos desnudo y su funda oficial de tela ronda los 115–120 gramos, dejando el peso total del conjunto alrededor de 326 a 331 gramos. Es unos 55–65 gramos más pesado que con una trasera de TPU."
+    },
+    {
+      "question": "¿Qué funda ligera protege la pantalla si llevo el Kindle en la mochila?",
+      "answer": "Las fundas tipo libro sin correa ni soporte plegable (como la Amazon Oficial Tela o cubiertas finas de cuero vegano PU) añaden entre 80 y 120 gramos pero blindan la pantalla E-Ink con tapa rígida. Otra opción es combinar una funda TPU de 50 g con un sleeve acolchado solo para viajar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-kindle-paperwhite-12-generacion-y-colorsoft",
+    "mejores-fundas-kindle-basico-11-generacion",
+    "mejores-fundas-kindle-scribe",
+    "mejores-fundas-cobak-y-ayotu-kindle"
+  ]
+}

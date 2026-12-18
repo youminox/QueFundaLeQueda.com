@@ -1,0 +1,222 @@
+{
+  "id": 102,
+  "slug": "que-lapices-funcionan-en-kobo-libra-colour",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fundas-kobo-ereaders",
+  "title": "Qué Lápices Funcionan en Kobo Libra Colour (MPP)",
+  "metaDescription": "Guía práctica sobre lapices compatibles kobo libra colour. Respuesta directa con medidas exactas en milímetros, códigos de modelo y consejos para.",
+  "primaryKeyword": "lapices compatibles kobo libra colour",
+  "secondaryKeywords": [
+    "lapices compatibles kobo libra colour guia",
+    "lapices compatibles kobo libra colour medidas",
+    "compatibilidad lapices compatibles kobo libra colour",
+    "evitar errores fundas kobo ereaders"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "Kobo Libra Colour (7\") — Incompatible con Kobo Clara Colour, Clara BW y Libra 2",
+    "modelCodes": "N428 (Kobo Libra Colour) · N367 / N365 (Clara, sin soporte táctil de lápiz)",
+    "screenSize": "7\"",
+    "dimensionsMm": "144,6 × 161,0 × 8,3 mm (Kobo Libra Colour N428, 199,5 g)",
+    "keyAlert": "Solo funcionan lápices activos con protocolo Microsoft Pen Protocol (MPP / MPP 2.0); no sirven Apple Pencil, S Pen ni lápices Wacom EMR de Kindle Scribe."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-21",
+  "publishedAt": "2027-01-21",
+  "updatedAt": "2027-01-21",
+  "readTime": "8 min de lectura",
+  "wordCount": 1585,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Kobo Libra Colour (código N428) funciona únicamente con lápices activos basados en el protocolo Microsoft Pen Protocol (MPP / MPP 2.0). Además del Kobo Stylus 2 oficial (154,6–156,6 × 8–9 mm), son totalmente compatibles alternativas como el Metapen M2 (149 × 9 mm), el Metapen M1 y los Microsoft Surface Pen MPP, aunque con cambios importantes en botones y encaje dentro de fundas con portalápiz.",
+  "products": [
+    {
+      "name": "Kobo Stylus 2",
+      "badge": "Oficial Kobo · Encaje Perfecto",
+      "bestFor": "Quienes buscan mapeo nativo de subrayado/borrador y ajuste exacto en la funda Notebook SleepCover",
+      "compatibility": "Kobo Libra Colour (N428), Kobo Elipsa 2E y Kobo Sage / Elipsa",
+      "material": "Cuerpo ligero mate con recarga USB-C bajo tapón superior",
+      "weight": "13,8 g (negro) / 14,5 g (blanco)",
+      "priceRange": "65–75 € / $69–$79",
+      "keySpecs": [
+        "4.096 niveles de sensibilidad a la presión y rechazo de palma",
+        "Botón lateral dedicado al subrayado y goma física en el extremo superior",
+        "Anclaje magnético lateral y compatibilidad milimétrica con Kobo Notebook SleepCover"
+      ],
+      "pros": [
+        "Controles naturales sin invertir funciones ni configuraciones extra",
+        "Cabe sin rozar en el hueco estrecho de las fundas SleepCover con portalápiz"
+      ],
+      "cons": [
+        "Precio elevado frente a lápices MPP 2.0 equivalentes en Amazon",
+        "Las puntas de repuesto originales son más caras que las de terceros"
+      ],
+      "analysis": "El Kobo Stylus 2 es la referencia oficial para el Kobo Libra Colour (N428). Mide entre 154,6 y 156,6 mm de largo por 8–9 mm de diámetro, integra carga USB-C y ofrece botón de subrayado más borrador trasero físico sin invertir controles, encajando al milímetro en la Notebook SleepCover.",
+      "queryES": "Kobo Stylus 2 lapiz oficial",
+      "queryUS": "Kobo Stylus 2 official pen"
+    },
+    {
+      "name": "Metapen M2",
+      "badge": "Mejor Alternativa MPP 2.0",
+      "bestFor": "Ahorrar más de la mitad respecto al lápiz oficial manteniendo 4.096 niveles de presión y USB-C",
+      "compatibility": "Kobo Libra Colour (N428) y dispositivos Windows con protocolo MPP 2.0",
+      "material": "Aleación de aluminio anodizado con perfil en forma de D antirodadura",
+      "weight": "14 g",
+      "priceRange": "28–36 € / $29–$39",
+      "keySpecs": [
+        "Protocolo MPP 2.0 con 4.096 niveles de presión y detección de inclinación",
+        "Carga rápida USB-C (1 hora para hasta 100 horas de autonomía)",
+        "Imanes laterales para sujetarse al borde del eReader sin funda"
+      ],
+      "pros": [
+        "Relación calidad-precio excelente y cuerpo metálico muy cómodo",
+        "Incluye puntas de repuesto económicas fáciles de encontrar"
+      ],
+      "cons": [
+        "El botón lateral borra y el extremo trasero subraya (orden inverso al oficial)",
+        "Su perfil en D de 9 mm queda algo justo en algunas fundas con ranura rígida"
+      ],
+      "analysis": "El Metapen M2 (modelo ME-MPP702) es el sustituto más popular entre usuarios de lapices compatibles kobo libra colour. Pesa apenas 14 gramos, mide 149 × 9 mm y escribe con la misma fluidez que el Kobo Stylus 2 vía MPP 2.0, asumiendo que el borrador va en el botón lateral.",
+      "queryES": "Metapen M2 lapiz MPP 2.0 Kobo",
+      "queryUS": "Metapen M2 MPP 2.0 stylus pen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "protocolo-mpp-kobo-libra-colour-y-modelos-compatibles",
+      "heading": "Por qué el Kobo Libra Colour usa protocolo MPP y qué implica al elegir lápiz",
+      "level": 2,
+      "paragraphs": [
+        "Para resolver con precisión qué lapices compatibles kobo libra colour funcionan de verdad, primero hay que mirar el estándar electrónico bajo la pantalla E Ink Kaleido 3 de 7 pulgadas. El Kobo Libra Colour (código trasero N428, 144,6 × 161,0 × 8,3 mm y 199,5 gramos) integra un digitalizador capacitivo activo basado en Microsoft Pen Protocol (MPP / MPP 2.0), con soporte para 4.096 niveles de presión y rechazo de palma al apoyar la mano.",
+        "Al usar el estándar abierto MPP 2.0, no estás atado exclusivamente al Kobo Stylus 2 oficial. Cualquier lápiz activo certificado MPP 2.0 —como el Metapen M2, el Metapen M1 o los Microsoft Surface Pen fabricados para Surface Pro 3 en adelante— permite escribir notas en cuadernos, dibujar y hacer anotaciones directas sobre libros EPUB o documentos PDF sin emparejamiento Bluetooth previo."
+      ],
+      "callout": {
+        "label": "Confusión habitual con Kobo Clara",
+        "text": "Ni el Kobo Clara Colour (N367) ni el Kobo Clara BW (N365) ni el antiguo Kobo Libra 2 llevan digitalizador activo. Aunque compres el Kobo Stylus 2 o un Metapen M2, no escribirán en ningún modelo de 6 pulgadas."
+      }
+    },
+    {
+      "id": "diferencias-botones-subrayador-y-borrador-en-terceros",
+      "heading": "Comportamiento real de botones, borrador y subrayado frente al Kobo Stylus 2",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la escritura y la latencia del trazo son prácticamente idénticas entre el Kobo Stylus 2 y alternativas MPP 2.0 como el Metapen M2, los botones físicos no se comportan igual. En el lápiz oficial de Kobo, el botón lateral activa el modo subrayador mientras mantienes pulsado, y el extremo trasero funciona como una goma de borrar tradicional al darle la vuelta.",
+        "En los lápices de terceros diseñados originalmente para portátiles Windows, esa asignación aparece invertida dentro del firmware del Kobo Libra Colour. En el Metapen M2 (modelo ME-MPP702), el botón lateral ejerce de borrador y la cola trasera hace de subrayador; en un Microsoft Surface Pen con un solo botón superior, perderás el atajo lateral dedicado al subrayado rápido y dependerás más del menú en pantalla."
+      ],
+      "bullets": [
+        "Kobo Stylus 2: botón lateral = subrayar; extremo trasero = goma de borrar.",
+        "Metapen M2 (MPP 2.0): botón lateral = borrar; extremo trasero = subrayador.",
+        "Microsoft Surface Pen: escritura y borrador trasero operativos, pero botón superior sin función de subrayado directo en Kobo."
+      ]
+    },
+    {
+      "id": "tabla-comparativa-lapices-compatibles-e-incompatibles",
+      "heading": "Tabla comparativa de lápices compatibles e incompatibles con Kobo N428",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar un lápiz suelto o reutilizar uno que ya tengas en casa, conviene cruzar su protocolo interno con sus medidas exactas en milímetros. Un par de milímetros adicionales de grosor pueden impedir que el lápiz entre en la ranura de tu funda.",
+        "Esta tabla reúne los modelos más consultados para el Kobo Libra Colour (N428) junto con sus dimensiones, peso, sistema de carga y advertencias reales."
+      ],
+      "table": {
+        "caption": "Compatibilidad, medidas y funciones de lápices en Kobo Libra Colour (N428)",
+        "headers": [
+          "Modelo de lápiz",
+          "Protocolo",
+          "Medidas y peso",
+          "Carga / Energía",
+          "Compatibilidad en Kobo N428"
+        ],
+        "rows": [
+          [
+            "Kobo Stylus 2",
+            "MPP 2.0 (nativo Kobo)",
+            "154,6–156,6 × 8–9 mm · 13,8–14,5 g",
+            "USB-C recargable",
+            "Total: subrayador lateral, goma trasera e imán exacto"
+          ],
+          [
+            "Metapen M2 (ME-MPP702)",
+            "MPP 2.0",
+            "149,0 × 9,0 mm · ~14 g",
+            "USB-C (hasta 100 h)",
+            "Total: escritura fluida; botón lateral borra y cola subraya"
+          ],
+          [
+            "Metapen M1",
+            "MPP 2.0",
+            "~149,0 × 9,0 mm · ~14 g",
+            "USB-C recargable",
+            "Compatible: opción económica sin cola de goma dedicada"
+          ],
+          [
+            "Microsoft Surface Pen",
+            "MPP / MPP 2.0",
+            "146,1 × 9,7 × 9,7 mm · ~20 g",
+            "Pila AAAA",
+            "Compatible: más grueso y pesado; botones menos adaptados"
+          ],
+          [
+            "Kobo Stylus 1 (antiguo)",
+            "MPP anterior (Elipsa 1)",
+            "~150 × 10 mm · pila AAAA",
+            "Pila AAAA",
+            "No recomendado: pensado para Elipsa/Sage, diseño voluminoso"
+          ],
+          [
+            "Apple Pencil / S Pen / Kindle Pen",
+            "Apple / Wacom EMR / USI",
+            "Varias medidas",
+            "Magnética o sin batería",
+            "Incompatible: la pantalla del Libra Colour no los detecta"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "medidas-y-encaje-en-fundas-para-kobo-libra-colour",
+      "heading": "Medidas en milímetros y cómo evitar errores con las fundas con portalápiz",
+      "level": 2,
+      "paragraphs": [
+        "El diámetro y la longitud del lápiz importan tanto como el protocolo electrónico cuando llega el momento de elegir funda protectora. Para evitar errores fundas kobo ereaders, recuerda que la Kobo Notebook SleepCover oficial del Libra Colour (N428) moldea su ranura interior alrededor del Kobo Stylus 2, cuyo cuerpo cilíndrico oscila entre 8 y 9 milímetros de grosor.",
+        "Si introduces un lápiz más ancho como el Microsoft Surface Pen (9,7 mm de ancho más clip metálico lateral) en una funda rígida pensada para el Stylus 2, la tapa frontal puede quedar abombada y no cerrar bien sobre los imanes de reposo. Con el Metapen M2 (9 mm en forma de D) entra en la mayoría de fundas con canal lateral amplio o banda elástica, pero conviene revisar siempre la anchura libre del alojamiento."
+      ],
+      "bullets": [
+        "Las fundas SleepCover básicas (sin apellido Notebook) no traen hueco interior para guardar ningún lápiz.",
+        "Los imanes del borde derecho del Kobo Libra Colour sujetan el Stylus 2 y el Metapen M2 sin funda, pero ceden fácil dentro de una mochila.",
+        "Si usas un Surface Pen o lápiz con clip, elige una funda con cinta elástica lateral flexible en vez de cuna rígida."
+      ]
+    },
+    {
+      "id": "que-lapiz-elegir-segun-tu-uso-y-presupuesto",
+      "heading": "Cómo acertar entre Kobo Stylus 2, Metapen M2 o reutilizar un Surface Pen",
+      "level": 2,
+      "paragraphs": [
+        "Si ya tienes en casa un Microsoft Surface Pen de generaciones anteriores, pruébalo antes de gastar dinero: te permitirá subrayar libros y rellenar cuadernos del Libra Colour sin coste adicional, asumiendo el peso de 20 gramos y la pila AAAA. Para quien parte de cero y prioriza ahorrar, el Metapen M2 ofrece la mejor relación prestaciones-precio gracias a su carga USB-C, su peso de 14 gramos y un trazo prácticamente idéntico al oficial.",
+        "Por su parte, el Kobo Stylus 2 sigue siendo la opción más cómoda si tomas apuntes a diario y quieres comprar la Kobo Notebook SleepCover oficial sin preocuparte por holguras, clips o botones invertidos. En cualquier caso, evita adquirir protectores de pantalla mate muy rugosos sin comprobar antes las puntas de repuesto disponibles, ya que aceleran el desgaste de la punta."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Funciona el lápiz del Kindle Scribe o un Samsung S Pen en el Kobo Libra Colour?",
+      "answer": "No. Tanto el lápiz del Kindle Scribe como los S Pen de Samsung utilizan tecnología electromagnética Wacom EMR sin batería, mientras que la pantalla del Kobo Libra Colour (N428) solo reconoce lápices activos compatibles con Microsoft Pen Protocol (MPP / MPP 2.0)."
+    },
+    {
+      "question": "¿El Metapen M2 cabe dentro de la funda Kobo Notebook SleepCover oficial?",
+      "answer": "Entra bastante justo debido a su cuerpo en forma de D de 9 milímetros de diámetro y unos 149 mm de longitud. Aunque el alojamiento de la Notebook SleepCover está calibrado para los 8–9 mm del Kobo Stylus 2, suele sujetarlo por imán, aunque con algo menos de margen que el oficial."
+    },
+    {
+      "question": "¿Por qué se invierten el borrador y el subrayador en el Metapen M2 con Kobo?",
+      "answer": "Porque los lápices MPP 2.0 pensados para Windows asignan el protocolo de botón y cola según el estándar de Microsoft, y el firmware de Kobo interpreta esas señales de forma inversa frente al Kobo Stylus 2: en el Metapen M2 el botón lateral borra y el extremo trasero subraya."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-kobo-clara-colour-y-bw",
+    "mejores-fundas-kobo-libra-colour",
+    "tudia-skn-flip-kobo-libra-colour-analisis",
+    "kobo-clara-colour-bw-sleepcover-oficial"
+  ]
+}

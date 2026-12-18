@@ -1,0 +1,215 @@
+{
+  "id": 153,
+  "slug": "diferencia-funda-ipad-10-vs-ipad-air-10-9",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fundas-ipad",
+  "title": "Por Qué iPad 10 e iPad Air 5 No Comparten Funda",
+  "metaDescription": "Guía práctica sobre diferencia funda ipad 10 y ipad air. Respuesta directa con medidas exactas en milímetros, códigos de modelo y consejos para evitar.",
+  "primaryKeyword": "diferencia funda ipad 10 y ipad air",
+  "secondaryKeywords": [
+    "diferencia funda ipad 10 y ipad air guia",
+    "diferencia funda ipad 10 y ipad air medidas",
+    "compatibilidad diferencia funda ipad 10 y ipad air",
+    "evitar errores fundas ipad"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "iPad 10.ª Gen (2022) e iPad 11.ª Gen A16 (2025) vs. iPad Air 5.ª Gen (2022) e iPad Air 4.ª Gen (2020)",
+    "modelCodes": "iPad 10: A2696, A2757, A2777 | iPad Air 5: A2588, A2589, A2591",
+    "screenSize": "10.9\"",
+    "dimensionsMm": "248.6 × 179.5 × 7.0 mm (iPad 10) frente a 247.6 × 178.5 × 6.1 mm (iPad Air 5)",
+    "keyAlert": "No son intercambiables: cambian 1 mm en alto y ancho, 0.9 mm de grosor, los botones de volumen, los altavoces y la posición del Smart Connector."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-22",
+  "publishedAt": "2027-02-22",
+  "updatedAt": "2027-02-22",
+  "readTime": "9 min de lectura",
+  "wordCount": 1796,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "No comparten funda. Aunque tanto el iPad 10 como el iPad Air 5 montan pantalla de 10.9 pulgadas y bordes planos, sus carcasas son incompatibles: el iPad 10 mide 248.6 × 179.5 × 7.0 mm y el iPad Air 5 mide 247.6 × 178.5 × 6.1 mm. Además, Apple movió los botones de volumen, el Smart Connector, los orificios de altavoces y eliminó la carga magnética lateral para Apple Pencil en el iPad 10.",
+  "products": [
+    {
+      "name": "ESR Rebound Funda para iPad 10.ª Generación (y 11.ª Gen A16)",
+      "badge": "Ajuste exacto iPad 10 / A16",
+      "bestFor": "Quienes buscan una funda tipo libro ligera con cierre magnético y ranura segura para stylus en iPad 10",
+      "compatibility": "iPad 10.ª Gen 2022 (A2696, A2757, A2777) e iPad 11.ª Gen A16 2025 (A3354, A3355, A3356)",
+      "material": "Poliuretano mate frontal con carcasa trasera flexible de TPU amortiguador",
+      "weight": "275 g",
+      "priceRange": "18–25 € / $19–$26",
+      "keySpecs": [
+        "Molde específico para chasis de 248.6 × 179.5 × 7.0 mm",
+        "Solapa magnética lateral para sujetar el Apple Pencil USB-C o 1.ª gen",
+        "Recorte exacto en el canto superior para Touch ID y botones desplazados"
+      ],
+      "pros": [
+        "Respeta la posición exacta de los botones de volumen y la cámara horizontal",
+        "Protege las cuatro esquinas sin bloquear el sensor de huellas"
+      ],
+      "cons": [
+        "No sirve para iPad Air 4, Air 5 ni Air 11 M2/M3",
+        "El soporte tríptico inclina menos sobre superficies blandas"
+      ],
+      "analysis": "La ESR Rebound para iPad 10 resuelve las particularidades físicas de este modelo: su carcasa de TPU respeta los 7.0 mm de grosor, deja libre el Touch ID superior y alinea los botones de volumen en la esquina derecha sin holguras. Resulta muy práctica si llevas un Apple Pencil USB-C o de primera generación en la mochila.",
+      "queryES": "ESR Rebound funda iPad 10 generacion",
+      "queryUS": "ESR Rebound case iPad 10th generation"
+    },
+    {
+      "name": "JETech Funda Slim para iPad Air 5 (y Air 4 / Air 11 M2)",
+      "badge": "Ajuste exacto iPad Air 5",
+      "bestFor": "Usuarios de iPad Air 5 que quieren proteger el cuerpo fino de 6.1 mm con carga magnética para Apple Pencil 2",
+      "compatibility": "iPad Air 5.ª Gen (A2588, A2589, A2591), iPad Air 4.ª Gen (A2316, A2072) y Air 11\" M2/M3",
+      "material": "Trasera de TPU translúcido flexible y tapa frontal de poliuretano suave con microfibra",
+      "weight": "295 g",
+      "priceRange": "13–18 € / $12–$17",
+      "keySpecs": [
+        "Perfil moldeado para 247.6 × 178.5 × 6.1 mm con portalápiz lateral",
+        "Soporte de carga y emparejamiento inalámbrico para Apple Pencil 2",
+        "Aberturas en ambos cantos para los cuatro orificios de altavoces"
+      ],
+      "pros": [
+        "Permite cargar el Apple Pencil 2 en el lateral sin quitar la carcasa",
+        "No tapa las rejillas acústicas dobles del chasis del Air 5"
+      ],
+      "cons": [
+        "Imposible encajar en un iPad 10 porque es 1 mm más estrecha y 0.9 mm más fina",
+        "La trasera translúcida puede mostrar pequeñas marcas de uso con el tiempo"
+      ],
+      "analysis": "Esta funda de JETech aprovecha la arquitectura del iPad Air 5 al milímetro: su rebaje lateral permite cargar magnéticamente el Apple Pencil de segunda generación y sus aberturas coinciden con el Smart Connector trasero y la doble hilera de altavoces. Es una compra económica y fiable siempre que confirmes el código A2588.",
+      "queryES": "JETech funda iPad Air 5 10.9",
+      "queryUS": "JETech case iPad Air 5 10.9"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-confunde-el-tamano-de-10-9-pulgadas",
+      "heading": "Por qué las 10.9 pulgadas engañan al comprar funda",
+      "level": 2,
+      "paragraphs": [
+        "La confusión sobre la diferencia funda ipad 10 y ipad air empieza en la propia ficha comercial de Apple: cuando salió en 2022, el iPad de décima generación adoptó el mismo diseño de marcos simétricos, esquinas redondeadas y pantalla Liquid Retina de 10.9 pulgadas que el iPad Air 5. A simple vista parecen gemelos idénticos, y muchas tiendas genéricas en línea aprovechan esa similitud para etiquetar estuches como compatibles con iPad 10.9 sin especificar la gama.",
+        "Sin embargo, bajo ese aspecto casi calcado hay un chasis completamente distinto. El iPad 10 es 1 milímetro más alto, 1 milímetro más ancho y casi 1 milímetro más grueso que el iPad Air 5. Puede parecer una cifra despreciable, pero en fundas rígidas de policarbonato, silicona moldeada o carcasas tipo libro con borde de TPU, un desfase de 0.9 a 1 milímetro impide que las esquinas encajen o provoca que la tableta quede suelta y termine dañando el marco de aluminio."
+      ],
+      "bullets": [
+        "Un milímetro extra de largo y ancho bloquea el cierre en carcasas rígidas diseñadas para el Air 5.",
+        "Si intentas meter un iPad Air 5 en una funda de iPad 10, los 0.9 mm menos de grosor dejan holgura lateral.",
+        "Las fundas con teclado tipo folio también fallan por el cambio de posición del Smart Connector."
+      ]
+    },
+    {
+      "id": "diferencia-funda-ipad-10-y-ipad-air-medidas",
+      "heading": "Medidas exactas en milímetros y códigos de modelo compatibles",
+      "level": 2,
+      "paragraphs": [
+        "Para comprobar la diferencia funda ipad 10 y ipad air medidas antes de añadir un producto al carrito, conviene revisar siempre el código de modelo grabado en la parte trasera inferior del chasis o dentro de Ajustes > General > Información. En el grupo del iPad básico entran los códigos A2696, A2757 y A2777 del iPad 10 (junto con el iPad 11 con chip A16 de 2025, que mantiene exactamente las mismas cotas externas), mientras que el iPad Air 5 corresponde a los códigos A2588, A2589 y A2591.",
+        "En la siguiente tabla comparativa tienes las dimensiones oficiales en milímetros y los detalles físicos que determinan qué accesorios comparten plataforma y cuáles resultan incompatibles."
+      ],
+      "table": {
+        "caption": "Comparativa de medidas y compatibilidad de fundas entre iPad 10, Air 5 y generaciones cercanas",
+        "headers": [
+          "Modelo de iPad",
+          "Códigos A",
+          "Medidas (mm)",
+          "Botones y Smart Connector",
+          "¿Comparte funda?"
+        ],
+        "rows": [
+          [
+            "iPad 10.ª Gen (2022)",
+            "A2696, A2757, A2777",
+            "248.6 × 179.5 × 7.0 mm",
+            "Volumen en borde derecho (arriba); Smart Connector lateral",
+            "Sí con iPad 11 (A16)"
+          ],
+          [
+            "iPad 11.ª Gen A16 (2025)",
+            "A3354, A3355, A3356",
+            "248.6 × 179.5 × 7.0 mm",
+            "Idéntica distribución al iPad 10; USB-C y cámara horizontal",
+            "100 % igual al iPad 10"
+          ],
+          [
+            "iPad Air 5.ª Gen (2022)",
+            "A2588, A2589, A2591",
+            "247.6 × 178.5 × 6.1 mm",
+            "Volumen en borde superior o lateral según orientación; conector trasero",
+            "Sí con Air 4 y Air 11 M2/M3"
+          ],
+          [
+            "iPad Air 4.ª Gen (2020)",
+            "A2316, A2324, A2325, A2072",
+            "247.6 × 178.5 × 6.1 mm",
+            "Mismo molde que Air 5; carga magnética Apple Pencil 2",
+            "100 % igual al Air 5"
+          ],
+          [
+            "iPad Air 11\" (M2 2024 / M3 2025)",
+            "A2902, A2903, A3266, A3267",
+            "247.6 × 178.5 × 6.1 mm",
+            "Cámara frontal horizontal; mantiene chasis del Air 5",
+            "Comparte carcasa con Air 5 (salvo micrófono)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "botones-volumen-camara-y-altavoces",
+      "heading": "Botones de volumen, altavoces y ubicación de la cámara frontal",
+      "level": 2,
+      "paragraphs": [
+        "Incluso si existiera una carcasa flexible capaz de estirarse ese milímetro adicional, la compatibilidad diferencia funda ipad 10 y ipad air se rompe de inmediato al mirar el contorno de los botones. En el iPad 10, Apple trasladó la cámara frontal de 12 MP al marco largo derecho para que quede centrada al hacer videollamadas en horizontal. Esa reubicación obligó a mover los botones de volumen al lateral superior derecho (junto a la esquina del Touch ID) o en disposición distinta respecto al Air 5.",
+        "También cambian los micrófonos y las rejillas acústicas. Aunque ambos ofrecen sonido estéreo en orientación horizontal, el iPad Air 5 perfora salidas de altavoz en ambos extremos de los bordes superior e inferior, mientras que el iPad 10 concentra sus rejillas visibles en un lateral y modifica la ubicación de los micrófonos. Si colocas una funda de Air 5 en un iPad 10, los botones quedan desalineados o presionados de forma continua y parte de los micrófonos termina tapada."
+      ],
+      "callout": {
+        "label": "Ojo con los protectores de pantalla",
+        "text": "Un cristal templado de iPad Air 5 tampoco queda perfecto en un iPad 10: el cambio de tamaño frontal de 1 mm puede dejar un borde sin cubrir o interferir con el recorte de la cámara frontal horizontal si el vidrio incluye muesca."
+      }
+    },
+    {
+      "id": "smart-connector-y-apple-pencil",
+      "heading": "Smart Connector y soporte magnético para el Apple Pencil",
+      "level": 2,
+      "paragraphs": [
+        "Otro punto decisivo que separa ambos ecosistemas es la posición de los tres pines magnéticos del Smart Connector. En el iPad Air 5, el Smart Connector va montado en la parte baja de la espalda trasera, pensado para acoplar el Magic Keyboard o el Smart Keyboard Folio. En cambio, el iPad 10 lleva el Smart Connector en el canto largo izquierdo, diseñado exclusivamente para su Magic Keyboard Folio de dos piezas.",
+        "A esto se suma el lápiz digital. El iPad Air 5 integra una banda de carga magnética inalámbrica en el lateral derecho para el Apple Pencil de segunda generación, por lo que sus fundas incluyen un rebaje fino o una pared abierta en ese borde para permitir el emparejamiento y la carga. El iPad 10 carece de esa bobina de carga lateral y solo admite el Apple Pencil USB-C o el de primera generación con adaptador, de modo que sus fundas apuestan por ranuras cerradas o solapas elásticas."
+      ],
+      "bullets": [
+        "Teclado Magic Keyboard del Air 5: no reconoce ni encaja en el iPad 10 por ubicación de pines e imanes.",
+        "Recorte lateral para Apple Pencil 2: innecesario en el iPad 10, donde el lápiz no carga por imán.",
+        "Fundas tipo bolsa o sleeve acolchada: es el único accesorio universal donde ambos caben sin problema."
+      ]
+    },
+    {
+      "id": "como-evitar-errores-al-comprar-funda",
+      "heading": "Consejos rápidos para evitar errores al comprar fundas de iPad",
+      "level": 2,
+      "paragraphs": [
+        "La regla más efectiva para evitar errores fundas ipad consiste en ignorar el tamaño en pulgadas del título comercial y filtrar únicamente por el número de modelo A o por el nombre exacto de la generación. Si ves un anuncio genérico en Amazon que promete compatibilidad simultánea para iPad 10 y iPad Air 5 en una carcasa rígida o de TPU ajustado, desconfía de inmediato porque físicamente es imposible que ajuste bien en ambos.",
+        "El único escenario donde ambos dispositivos coinciden son las fundas de transporte blandas con cremallera (sleeves de 11 pulgadas) o ciertos soportes universales de pinza para escritorio. En cualquier funda libro, carcasa antigolpes o funda con teclado, elige siempre un modelo específico para iPad 10 (y su sucesor iPad 11 A16) o uno dedicado a iPad Air 4/5/11 pulgadas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Le sirve la funda del iPad 10 al iPad Air 5 si es de silicona blanda?",
+      "answer": "No es recomendable. Aunque la silicona ceda ligeramente, el iPad Air 5 es 0.9 mm más fino y 1 mm más corto y estrecho, por lo que bailará dentro del marco. Además, los recortes de los botones de volumen y de las rejillas de altavoces quedarán desfasados, dificultando pulsar o escuchar con claridad."
+    },
+    {
+      "question": "¿Con qué otro modelo sí comparte funda el iPad 10 de 2022?",
+      "answer": "El iPad 10 comparte exactamente el mismo chasis de 248.6 × 179.5 × 7.0 mm con el iPad de 11.ª generación con chip A16 lanzado en 2025 (códigos A3354, A3355 y A3356). Todas las fundas libro, carcasas antigolpes y teclados para iPad 10 encajan sin cambios en el modelo A16."
+    },
+    {
+      "question": "¿Puedo usar un folio magnético sin bordes del iPad Air 5 en el iPad 10?",
+      "answer": "Tampoco funciona bien. Aunque un folio sin marco lateral evita el problema de los botones, Apple distribuyó los imanes traseros de forma distinta entre el iPad Air 5 y el iPad 10, además de variar en 1 mm el ancho y el alto. La tapa quedará desalineada y no sujetará con firmeza."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-ipad-10-y-11-generacion-a16",
+    "mejores-fundas-ipad-air-11-m2-m3",
+    "mejores-fundas-ipad-pro-11-y-13-m4",
+    "logitech-combo-touch-ipad-analisis-opiniones"
+  ]
+}

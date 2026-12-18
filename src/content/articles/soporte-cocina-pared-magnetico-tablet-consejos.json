@@ -1,0 +1,212 @@
+{
+  "id": 160,
+  "slug": "soporte-cocina-pared-magnetico-tablet-consejos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "teclados-y-soportes",
+  "title": "Soportes de Pared y Cocina para Tablet: Guía",
+  "metaDescription": "Guía práctica sobre soporte pared tablet cocina. Respuesta directa con medidas exactas en milímetros, códigos de modelo y consejos para evitar errores.",
+  "primaryKeyword": "soporte pared tablet cocina",
+  "secondaryKeywords": [
+    "soporte pared tablet cocina guia",
+    "soporte pared tablet cocina medidas",
+    "compatibilidad soporte pared tablet cocina",
+    "evitar errores teclados y soportes"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "iPad 10/11 A16, iPad Air/Pro 11\"–13\", Galaxy Tab S9/S10 y Lenovo Tab M11",
+    "modelCodes": "A2696, A3354, A2902, A2836, A2925, A2567 / SM-X710, SM-X510, TB330FU",
+    "screenSize": "7.9\" a 13\" (verificar lado corto de 122 a 220 mm)",
+    "dimensionsMm": "Pinza mueble 10–34 mm (HoverBar); mordaza tablet 122–220 mm y gancho de 15–18 mm",
+    "keyAlert": "No fijes un soporte adhesivo 3M VHB sobre juntas de azulejo ni cuelgues la tablet usando solo sus imanes internos en la cocina."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-26",
+  "publishedAt": "2027-02-26",
+  "updatedAt": "2027-02-26",
+  "readTime": "9 min de lectura",
+  "wordCount": 1744,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En la cocina conviene elegir entre una pinza bajo estante como Twelve South HoverBar Duo (mordaza de 10 a 34 mm sin taladros) o un soporte de pared atornillado o con adhesivo 3M VHB sobre azulejo liso desengrasado. Antes de comprar, mide el lado corto de la tablet con funda puesta: muchos brazos cierran en 220 mm y dejan fuera un iPad Pro 13\" (215.5 mm) con carcasa gruesa.",
+  "products": [
+    {
+      "name": "Twelve South HoverBar",
+      "badge": "Mejor Brazo Sin Taladros",
+      "bestFor": "Colgar el iPad bajo un armario alto de cocina o apoyarlo en la encimera lejos de salpicaduras",
+      "compatibility": "Tablets de 5\" a 13\" (127 a 220 mm en el lado corto): iPad mini (A2567) hasta iPad Pro 13\" M4 (A2925) con funda fina",
+      "material": "Brazo articulado de aluminio con pinza QuickSwitch y base metálica lastrada",
+      "weight": "~1,140 g con base · brazo de 380 mm",
+      "priceRange": "75–95 € / $79–$89",
+      "keySpecs": [
+        "Pinza de estante regulable entre 10 mm y 34 mm (0.4\" a 1.4\") de grosor",
+        "Mordaza de tablet de 127 a 220 mm compatible en vertical u horizontal",
+        "Sistema QuickSwitch para alternar entre mueble colgante y base de encimera"
+      ],
+      "pros": [
+        "Instala la tablet a la altura de los ojos sin agujerear azulejos ni muebles",
+        "Soporta el peso de modelos de hasta 13 pulgadas sin caer por gravedad"
+      ],
+      "cons": [
+        "Un estante de más de 34 mm de grosor impide cerrar la pinza",
+        "Con funda antigolpes gruesa, un iPad de 13\" supera los 220 mm máximos"
+      ],
+      "analysis": "El Twelve South HoverBar Duo (2.ª generación) resuelve el montaje en cocina sin taladrar: su mordaza de 10 a 34 mm se ancla bajo un mueble alto o repisa y eleva la pantalla hasta 380 mm fuera de la zona húmeda de la encimera, con opción de pasar a base de mesa en segundos.",
+      "queryES": "Twelve South HoverBar Duo soporte iPad",
+      "queryUS": "Twelve South HoverBar Duo iPad stand"
+    },
+    {
+      "name": "Lamicall Wall Mount",
+      "badge": "Soporte Ligero de Pared y Mueble",
+      "bestFor": "Fijar tablets de hasta 11–13 pulgadas en azulejos lisos, laterales de nevera o bordes de mesa en cocinas pequeñas",
+      "compatibility": "Smartphones y tablets de 4.7\" a 13\" (iPad 10 A2696, iPad Air A2902, Galaxy Tab S9 SM-X710, Lenovo Tab M11 TB330FU)",
+      "material": "Aleación de aluminio y polímero ABS con almohadillas antideslizantes de silicona",
+      "weight": "~280–650 g según variante (pared adhesiva/atornillada o pinza articulada)",
+      "priceRange": "18–32 € / $19–$34",
+      "keySpecs": [
+        "Rótula de 360° para girar recetas entre formato vertical y horizontal",
+        "Ganchos o pinzas con hueco útil de ~15–18 mm aptos para funda puesta",
+        "Opciones con placa de montaje rápido o pinza de sujeción sin obra"
+      ],
+      "pros": [
+        "Ahorra todo el espacio de encimera en cocinas estrechas",
+        "Ajuste rápido con una mano incluso al cocinar"
+      ],
+      "cons": [
+        "Los kits adhesivos fallan si se pegan sobre pintura plástica o vapor continuo",
+        "En brazos flexibles largos, tablets de más de 800 g vibran al tocar la pantalla"
+      ],
+      "analysis": "Las soluciones de pared y brazo de Lamicall destacan por su precio contenido y sus gomas protectoras anchas, capaces de alojar tablets con funda sin rayar el marco. En azulejos lisos ofrecen un punto fijo muy cómodo para seguir recetas o videollamadas siempre que respetes el peso máximo del modelo.",
+      "queryES": "Lamicall soporte pared tablet cocina pinza",
+      "queryUS": "Lamicall tablet wall mount kitchen holder"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tipos-de-fijacion-cocina-pinza-adhesivo-tornillo-imanes",
+      "heading": "Pinza bajo mueble, adhesivo 3M VHB, tornillos o imanes: qué sistema aguanta en cocina",
+      "level": 2,
+      "paragraphs": [
+        "Elegir un soporte de pared para tablet en la cocina exige pensar más allá de la estética, porque la combinación de grasa en suspensión, vapor y cambios de temperatura pone a prueba cualquier anclaje. Un sistema con pinza mecánica bajo estante —como el Twelve South HoverBar— resulta el más seguro en pisos de alquiler porque aprieta madera o melamina entre 10 y 34 mm mediante tornillo roscado, sin depender de colas.",
+        "Cuando no tienes un estante superior aprovechable y necesitas ir directo al frente de azulejo, toca decidir entre placa atornillada con tacos o cinta acrílica industrial tipo 3M VHB. El adhesivo funciona bien únicamente sobre cerámica vidriada lisa, vidrio o acero inoxidable tras limpiar con alcohol isopropílico y esperar 24 horas de curado antes de colgar la tablet. Sobre pared pintada, yeso o papel vinílico, la pintura acaba despegándose por el peso de 500 a 800 gramos de la tablet."
+      ],
+      "bullets": [
+        "Pinza bajo mueble (10–34 mm): cero obra, ideal para armarios altos sobre encimera.",
+        "3M VHB en azulejo liso: aguanta bien hasta ~1.5 kg si no pisa juntas ni recibe vapor directo.",
+        "Taco y tornillo (ø 6 mm): obligatorio en paredes pintadas, pladur con anclaje o ladrillo."
+      ]
+    },
+    {
+      "id": "tabla-comparativa-sistemas-soporte-cocina",
+      "heading": "Medidas reales, capacidad de carga y errores habituales por tipo de soporte",
+      "level": 2,
+      "paragraphs": [
+        "Antes de decidirte por un soporte magnético o de pinza, conviene comparar el peso real de tu equipo con la tolerancia del anclaje. Un iPad 10 (A2696) o iPad 11 A16 (A3354) pesa unos 477 g desnudo, pero con una funda protectora sube fácilmente a 680–750 g; un iPad Pro 13 M4 (A2925) alcanza 579 g desnudo y supera los 850 g con carcasa.",
+        "En esta tabla resumimos las cotas en milímetros, superficies compatibles y límites prácticos de los cuatro sistemas más habituales en cocina."
+      ],
+      "table": {
+        "caption": "Comparativa técnica de sistemas de montaje para tablet en pared y cocina",
+        "headers": [
+          "Tipo de montaje",
+          "Tolerancia en mm",
+          "Superficie apta",
+          "Carga segura",
+          "Error frecuente a evitar"
+        ],
+        "rows": [
+          [
+            "Pinza bajo estante (HoverBar)",
+            "Estante 10–34 mm · Tablet 127–220 mm",
+            "Baldas de madera, metal o encimera",
+            "Hasta ~1.2 kg",
+            "Intentar morder puertas con bisagra o moldura curva"
+          ],
+          [
+            "Placa pared 3M VHB",
+            "Gancho 15–18 mm · Base ≥ 60 × 60 mm",
+            "Azulejo liso, cristal, metal desengrasado",
+            "Hasta 1.0–1.5 kg",
+            "Pegar sobre la junta entre azulejos o usar antes de 24 h"
+          ],
+          [
+            "Soporte atornillado",
+            "Placa VESA/mural · Taco 6 × 30 mm",
+            "Azulejo, ladrillo, pladur con taco",
+            "2.0–5.0 kg",
+            "Taladrar sin comprobar conducciones de agua o luz"
+          ],
+          [
+            "Magnético de pared / nevera",
+            "Anillo metálico ≥ ø 55 mm · Imán N52",
+            "Nevera metálica o placa con imanes externos",
+            "Hasta 1.0 kg (con placa)",
+            "Confiar en los imanes internos de un iPad sin aro extra"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "peligro-de-soportes-magneticos-en-tablets",
+      "heading": "La verdad sobre el soporte magnético en cocina: imanes internos frente a placas reales",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios buscan un soporte magnético de pared pensando que el iPad Air M2/M3 (A2902) o el iPad Pro M4 (A2836) se pegarán solos a cualquier chapa metálica o a la puerta del frigorífico. Esto es un error peligroso: la matriz de imanes trasera de Apple está diseñada para sujetar fundas Folio en reposo o accesorios sobre un caballete inclinado, no para vencer la fuerza de cizalladura vertical cada vez que abres la nevera o tocas la pantalla con las manos húmedas.",
+        "Un soporte magnético seguro para pared de cocina requiere una base fija con imanes de neodimio N52 de gran superficie y una contraplaca o anillo metálico adherido a una funda rígida (nunca pegado directamente al aluminio de la tablet si quieres mantener compatibilidad con carga magnética o fundas futuras). Si el fabricante no declara al menos 1.5–2 kg de fuerza de retención vertical, descártalo para tablets de más de 10 pulgadas."
+      ],
+      "callout": {
+        "label": "Ojo con la puerta de la nevera",
+        "text": "Si colocas la tablet en la puerta del frigorífico con imanes débiles, el portazo al cerrarla genera un pico de aceleración que desliza la tablet hacia abajo en segundos."
+      }
+    },
+    {
+      "id": "medidas-exactas-ancho-grosor-funda-y-cable",
+      "heading": "Cómo medir el lado corto, la funda y el espacio del cable USB-C sin fallar",
+      "level": 2,
+      "paragraphs": [
+        "El fallo número uno al pedir un soporte de pared en Amazon es mirar solo las pulgadas diagonales y olvidar el ancho real del lado corto con funda. Un iPad 10 (A2696) mide 179.5 mm de ancho y una Lenovo Tab M11 (TB330FU) marca 166.3 mm, medidas que entran sobradas en mordazas estándar de 122 a 220 mm. Sin embargo, un iPad Pro 13 M4 (A2925) ya mide 215.5 mm desnudo: en cuanto le pones una funda rugosa con marco de 6 mm por lado, superas los 227 mm y la pinza ya no cierra.",
+        "Comprueba también dos cotas igual de críticas: el grosor de la pestaña y el paso del cable de carga. Si usas funda tipo libro o antigolpes, busca cunas o ganchos con al menos 15 a 18 mm de profundidad. Y si piensas dejar el cargador conectado durante recetas largas, asegúrate de que la mordaza deje libre el puerto USB-C lateral o añade un adaptador en codo de 90° que reduzca la salida de cable a unos 18 mm."
+      ],
+      "bullets": [
+        "iPad mini 6/7 (A2567, A2993): 134.8 mm ancho — cuidado con soportes mínimos de 140 mm.",
+        "Galaxy Tab S9 (SM-X710) y Tab S9 FE (SM-X510): 165.8 mm — encajan casi en cualquier pinza.",
+        "iPad Pro 13\" (A2925): 215.5 mm — mide con funda antes de comprar pinzas tope de 220 mm."
+      ]
+    },
+    {
+      "id": "ubicacion-segura-lejos-de-vapor-calor-y-grasa",
+      "heading": "Dónde colocar el soporte en la cocina para proteger batería, pantalla y altavoces",
+      "level": 2,
+      "paragraphs": [
+        "Apple y Samsung especifican una temperatura ambiente operativa de 0 °C a 35 °C para sus baterías de litio. Colgar el soporte justo encima de la placa de inducción, junto al fuego de gas o frente al chorro del hervidor de agua somete el panel y la batería a calor húmedo por encima de 45 °C, acelerando la degradación química y condensando humedad en los altavoces y en el puerto USB-C.",
+        "La ubicación ideal queda a un mínimo de 50 a 60 cm lateralmente respecto a los fogones, preferiblemente a la altura del pecho o los ojos bajo un mueble auxiliar o sobre la zona de preparación en seco. Si usas la tablet cerca de salpicaduras frecuentes, combina el soporte con un protector de pantalla de cristal templado y una funda de silicona fácil de limpiar tras cocinar."
+      ],
+      "callout": {
+        "label": "Evita este error de instalación",
+        "text": "En soportes adhesivos sobre azulejo, limpia primero con alcohol isopropílico (no con limpiacristales jabonoso), presiona 60 segundos y deja curar la cinta 24 horas sin la tablet colocada."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Aguanta de verdad un soporte adhesivo 3M VHB una tablet de 11 pulgadas en la cocina?",
+      "answer": "Sí, siempre que la base adhesiva mida al menos 60 × 60 mm, la pegues sobre azulejo liso o cristal sin grasa y evites pisar la línea de lechada entre baldosas. Tras presionarla fuerte un minuto, debes esperar 24 horas completas antes de colgar el iPad o Galaxy Tab."
+    },
+    {
+      "question": "¿Cabe un iPad con funda gruesa en soportes tipo HoverBar o Lamicall?",
+      "answer": "Depende de las dos medidas clave: el ancho del lado corto y el grosor. El HoverBar Duo admite hasta 220 mm de ancho (válido hasta un iPad de 11\" con funda gruesa, o 13\" con funda fina), mientras que las cunas Lamicall con gancho de 15–18 mm aceptan la mayoría de fundas antigolpes."
+    },
+    {
+      "question": "¿Qué distancia mínima debe haber entre el soporte de la tablet y los fogones?",
+      "answer": "Conviene dejar al menos 50 a 60 cm de distancia horizontal respecto a quemadores, inducción y salidas de vapor de ollas o hervidores. Así mantienes la tablet dentro de su rango térmico seguro (0–35 °C) y evitas condensación en el conector USB-C."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-con-teclado-ipad-calidad-precio",
+    "mejores-fundas-acolchadas-sleeves-y-soportes-tablet",
+    "fundas-con-teclado-espanol-letra-n-ipad-android",
+    "twelve-south-compass-pro-hoverbar-duo"
+  ]
+}

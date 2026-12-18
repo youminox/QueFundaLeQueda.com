@@ -1,0 +1,206 @@
+{
+  "id": 196,
+  "slug": "auto-reposo-no-funciona-xiaomi-pad-activar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fundas-xiaomi-pad",
+  "title": "Por Qué No Funciona el Auto-Reposo en Xiaomi Pad",
+  "metaDescription": "Guía práctica sobre auto reposo funda no funciona xiaomi. Respuesta directa con medidas exactas en milímetros, códigos de modelo y consejos para evitar.",
+  "primaryKeyword": "auto reposo funda no funciona xiaomi",
+  "secondaryKeywords": [
+    "auto reposo funda no funciona xiaomi guia",
+    "auto reposo funda no funciona xiaomi medidas",
+    "compatibilidad auto reposo funda no funciona xiaomi",
+    "evitar errores fundas xiaomi pad"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "Xiaomi Pad 7 / 7 Pro (11,2\"), Xiaomi Pad 6 (11\"), Xiaomi Pad 5 (11\"), Redmi Pad Pro (12,1\") y Redmi Pad SE (11\")",
+    "modelCodes": "2410CRP4CG, 24091RPADG (Pad 7/7 Pro) · 23043RP34G (Pad 6) · 21051182G (Pad 5) · 2405CRPFDG (Redmi Pad Pro) · 23073RPBFG (Redmi Pad SE)",
+    "screenSize": "11.0\" / 11.2\" / 12.1\"",
+    "dimensionsMm": "251,22 × 173,42 × 6,18 mm (Pad 7) · 253,95 × 165,18 × 6,51 mm (Pad 6) · 280,0 × 181,85 × 7,52 mm (Redmi Pad Pro)",
+    "keyAlert": "Una diferencia de pocos milímetros entre generaciones o tener desactivado el «Modo funda» en HyperOS impide que el imán active el sensor Hall."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-20",
+  "publishedAt": "2027-03-20",
+  "updatedAt": "2027-03-20",
+  "readTime": "8 min de lectura",
+  "wordCount": 1512,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando el auto reposo de la funda no funciona en Xiaomi Pad, la causa suele estar en uno de estos tres puntos: el «Modo funda» (Smart cover mode) está desactivado en Ajustes > Pantalla de bloqueo de HyperOS o MIUI, compraste una funda de otra generación que desplaza el imán respecto al sensor Hall, o tu cubierta genérica carece de imán calibrado.",
+  "products": [
+    {
+      "name": "Xiaomi Pad 7 Cover",
+      "badge": "Ajuste Oficial de Fábrica",
+      "bestFor": "Quienes tienen Xiaomi Pad 7 o 7 Pro y buscan encendido y reposo instantáneo sin holguras ni bloqueos fantasma",
+      "compatibility": "Xiaomi Pad 7 (2410CRP4CG) y Xiaomi Pad 7 Pro (24091RPADG) de 11,2 pulgadas",
+      "material": "Cuero sintético PU de tacto suave con anclaje magnético de doble cara",
+      "weight": "316 ± 5 g",
+      "priceRange": "29–45 € / $32–$49",
+      "keySpecs": [
+        "Activación y reposo magnético calibrado de fábrica en el sensor Hall",
+        "Soporte triangular compatible con orientación horizontal y vertical"
+      ],
+      "pros": [
+        "Cero errores de alineación ni apagados falsos al doblar la tapa",
+        "Acople magnético limpio sin añadir marcos gruesos alrededor de la pantalla"
+      ],
+      "cons": [
+        "Precio superior al de fundas de terceros y menor protección lateral ante caídas"
+      ],
+      "analysis": "La Xiaomi Pad 7 Cover oficial utiliza imanes posicionados y apantallados exactamente para la geometría de 251,22 × 173,42 mm de la serie Pad 7. Al cerrar la tapa la pantalla se suspende al instante y, al doblarla hacia atrás, evita el sangrado magnético que provoca apagados molestos en fundas genéricas.",
+      "queryES": "funda oficial Xiaomi Pad 7 Cover magnetica",
+      "queryUS": "Xiaomi Pad 7 official magnetic cover"
+    },
+    {
+      "name": "Dux Ducis Domo",
+      "badge": "Alternativa Fiable en Amazon",
+      "bestFor": "Proteger bordes y esquinas con TPU flexible manteniendo auto-reposo funcional y porta-lápiz a buen precio",
+      "compatibility": "Versiones diferenciadas para Xiaomi Pad 7/7 Pro, Xiaomi Pad 6, Redmi Pad Pro y Redmi Pad SE",
+      "material": "Tapa frontal de cuero sintético PU con interior de microfibra y carcasa trasera de TPU flexible",
+      "weight": "210–250 g según modelo",
+      "priceRange": "13–19 € / $14–$21",
+      "keySpecs": [
+        "Banda magnética integrada compatible con el modo funda de HyperOS",
+        "Soporte tríptico de dos ángulos y ranura para lápiz óptico según variante"
+      ],
+      "pros": [
+        "Amortigua golpes en las cuatro esquinas mejor que las tapas magnéticas abiertas",
+        "Imán consistente en la serie Domo cuando eliges el código exacto de tablet"
+      ],
+      "cons": [
+        "Es imprescindible verificar la referencia del chasis para no confundir Pad 6 con Pad 7"
+      ],
+      "analysis": "La Dux Ducis Domo es una de las opciones de terceros más consistentes para resolver fallos de auto-reposo en tablets Xiaomi y Redmi. Su carcasa de TPU fija bien las esquinas y alinea el imán delantero con el sensor Hall sin abultar, ofreciendo soporte tríptico y protección perimetral por menos de veinte euros.",
+      "queryES": "Dux Ducis Domo funda Xiaomi Pad auto reposo",
+      "queryUS": "Dux Ducis Domo case Xiaomi Pad"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-activar-modo-funda-hyperos-miui",
+      "heading": "Cómo activar el Modo funda en HyperOS y MIUI paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Antes de culpar a la funda cuando el auto reposo de la funda no funciona en Xiaomi, revisa la configuración del sistema operativo. Tanto en MIUI como en Xiaomi HyperOS, el detector magnético depende de un interruptor específico que a veces viene desactivado de fábrica o se restablece tras una actualización grande del sistema.",
+        "Para comprobarlo, entra en Ajustes, accede al apartado Pantalla de bloqueo (en algunas versiones aparece como Pantalla siempre encendida y pantalla de bloqueo) y busca la opción llamada Modo funda o Modo de cubierta inteligente (Smart cover mode). Activa el interruptor y prueba a cerrar la tapa durante dos segundos para verificar si la pantalla se bloquea automáticamente."
+      ],
+      "bullets": [
+        "Ruta habitual: Ajustes > Pantalla de bloqueo > Modo funda / Smart cover mode.",
+        "Si no ves la opción a simple vista, usa la lupa superior de Ajustes y escribe «funda» o «cover».",
+        "Comprueba también en Pantalla de bloqueo que no haya un conflicto con el desbloqueo facial inmediato tras abrir."
+      ]
+    },
+    {
+      "id": "que-hacer-si-no-aparece-opcion-modo-funda",
+      "heading": "Qué hacer si el interruptor Modo funda no aparece en tu menú",
+      "level": 2,
+      "paragraphs": [
+        "En ciertas compilaciones regionales de HyperOS o en tablets económicas como algunas variantes de Redmi Pad SE, Xiaomi oculta el interruptor visual del Modo funda en los menús estándar y deja el sensor Hall gestionado de forma automática en segundo plano. Si tu funda tiene el imán bien colocado, la pantalla se apagará igual aunque no veas el botón en pantalla.",
+        "Si la opción no aparece pero tu tablet sufre apagados aleatorios o no responde al cerrar la cubierta, verifica primero si tienes actualizaciones pendientes en Ajustes > Acerca de la tablet. En casos donde solo necesitas acceder al ajuste oculto del sistema, utilidades de Android como Hidden Settings permiten buscar la actividad de pantalla de bloqueo si la ROM la mantiene oculta, aunque nunca sustituyen a un imán ausente en la funda."
+      ],
+      "callout": {
+        "label": "Ojo con los protectores muy gruesos",
+        "text": "Un cristal templado mal pegado que levanta el marco o una tapa gruesa con tarjetas dentro impide que la cubierta cierre plana, alejando el imán esos 2 o 3 mm críticos para activar el sensor Hall."
+      }
+    },
+    {
+      "id": "medidas-exactas-codigos-sensor-hall-xiaomi",
+      "heading": "Medidas en milímetros y códigos de modelo: por qué falla la talla",
+      "level": 2,
+      "paragraphs": [
+        "El error más repetido al comprar fundas en Amazon para Xiaomi es pensar que todas las tablets de 11 pulgadas comparten chasis. Entre una Xiaomi Pad 6 (11 pulgadas) y una Xiaomi Pad 7 (11,2 pulgadas) cambia la relación de aspecto: la Pad 7 es más ancha y algo más corta (251,22 × 173,42 mm frente a 253,95 × 165,18 mm), lo que desplaza varios milímetros el sensor Hall del borde.",
+        "Lo mismo sucede entre la Xiaomi Pad 6 y la Redmi Pad SE: sus longitudes apenas difieren en 1,6 mm, pero la posición del módulo de cámaras, los botones de volumen y el sensor magnético son distintos. Revisa el código de modelo en Ajustes > Acerca de la tablet > Todas las especificaciones antes de descartar un fallo de hardware."
+      ],
+      "table": {
+        "caption": "Códigos de modelo, dimensiones exactas en milímetros y compatibilidad de sensor Hall en Xiaomi Pad y Redmi Pad",
+        "headers": [
+          "Modelo de tablet",
+          "Código de modelo",
+          "Pantalla",
+          "Medidas (mm)",
+          "Compatibilidad de auto-reposo"
+        ],
+        "rows": [
+          [
+            "Xiaomi Pad 7 / 7 Pro",
+            "2410CRP4CG / 24091RPADG",
+            "11,2\"",
+            "251,22 × 173,42 × 6,18",
+            "Exclusiva Pad 7 / 7 Pro; relación 3:2 incompatible con Pad 6"
+          ],
+          [
+            "Xiaomi Pad 6",
+            "23043RP34G",
+            "11,0\"",
+            "253,95 × 165,18 × 6,51",
+            "No intercambiable con Pad 5 ni Pad 7; requiere imán alineado"
+          ],
+          [
+            "Xiaomi Pad 5",
+            "21051182G",
+            "11,0\"",
+            "254,69 × 166,25 × 6,85",
+            "Chasis distinto en botones y sensor respecto a Pad 6"
+          ],
+          [
+            "Redmi Pad Pro",
+            "2405CRPFDG",
+            "12,1\"",
+            "280,0 × 181,85 × 7,52",
+            "Funda específica de 12,1\" compatible con Smart cover mode"
+          ],
+          [
+            "Redmi Pad SE",
+            "23073RPBFG",
+            "11,0\"",
+            "255,53 × 167,08 × 7,36",
+            "Integra sensor Hall; exige funda con imán dedicado para SE"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "prueba-iman-sensor-hall-y-apagados-fantasma",
+      "heading": "Cómo probar el sensor Hall con un imán y evitar apagados fantasma",
+      "level": 2,
+      "paragraphs": [
+        "Si el interruptor está activo y la funda corresponde a tu código exacto pero sigue sin suspender la tablet, puedes comprobar en diez segundos si falla el sensor Hall de tu Xiaomi Pad o la cubierta. Con la pantalla encendida, coge un imán suave de nevera y pásalo despacio a lo largo del bisel exterior derecho e izquierdo sin rayar el cristal.",
+        "Cuando el imán pase justo encima del sensor Hall interno, la pantalla se apagará de golpe y volverá a encenderse al retirarlo. Si la tablet responde al imán doméstico pero no a tu funda, el accesorio carece de imán o llegó desplazado de fábrica. En cambio, si la pantalla se apaga sola cuando doblas la tapa completamente hacia atrás para sujetarla con una mano, el problema es el contrario: la funda tiene un imán sin blindaje trasero que atraviesa el chasis."
+      ]
+    },
+    {
+      "id": "como-evitar-errores-al-elegir-funda-xiaomi",
+      "heading": "Consejos para evitar errores al comprar funda para Xiaomi Pad",
+      "level": 2,
+      "paragraphs": [
+        "Para evitar errores en fundas Xiaomi Pad y ahorrar devoluciones, desconfía de cualquier anuncio en Amazon que liste «universal para 11 pulgadas» o mezcle en el mismo título Xiaomi Pad 5, Pad 6 y Redmi Pad SE. Esas fundas suelen emplear bandas elásticas en las esquinas sin ningún imán de cierre o colocan la pastilla magnética en una zona aproximada que no coincide con tu modelo.",
+        "Apuesta siempre por cubiertas con molde dedicado al código exacto de tu tablet, como la Xiaomi Pad 7 Cover oficial si buscas anclaje magnético limpio, o la Dux Ducis Domo si prefieres protección de TPU alrededor de todo el marco con porta-lápiz integrado y respuesta Hall probada."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Todas las Xiaomi Pad y Redmi Pad tienen sensor para auto-reposo con funda?",
+      "answer": "Sí, tanto la familia Xiaomi Pad (5, 6, 7 y 7 Pro) como las Redmi Pad Pro y Redmi Pad SE integran sensor magnético Hall para suspender y despertar la pantalla. Eso sí, el sistema exige activar el Modo funda en Ajustes y usar una cubierta con el imán alineado en el punto exacto de tu generación."
+    },
+    {
+      "question": "¿Por qué se apaga mi Xiaomi Pad al doblar la tapa hacia la parte trasera?",
+      "answer": "Se debe a un fallo de apantallamiento magnético en fundas económicas. Cuando pliegas la solapa por completo detrás de la tablet, su imán queda muy cerca del chasis de apenas 6,2 a 7,5 mm de grosor y atraviesa la trasera activando el sensor Hall como si hubieras cerrado la pantalla."
+    },
+    {
+      "question": "¿Sirve una funda de Xiaomi Pad 6 para la Xiaomi Pad 7 con auto-reposo?",
+      "answer": "No. La Xiaomi Pad 6 mide 253,95 × 165,18 × 6,51 mm (11\") mientras que la Xiaomi Pad 7 mide 251,22 × 173,42 × 6,18 mm (11,2\"). Ese cambio de anchura y formato 3:2 impide que encaje el chasis y desalinea por completo el imán respecto al sensor."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-xiaomi-pad-7-y-7-pro",
+    "mejores-fundas-redmi-pad-pro-y-redmi-pad-se",
+    "fundas-rugerizadas-correa-mano-360-trabajo",
+    "fundas-infantiles-antigolpes-eva-con-asa-tablets"
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "id": 48,
+  "slug": "elegir-talla-funda-sleeve-tablet-con-funda-puesta",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "teclados-y-soportes",
+  "title": "Cómo Elegir Talla de Sleeve si Ya Llevas Funda",
+  "metaDescription": "Guía práctica sobre talla sleeve tablet con funda puesta. Respuesta directa con medidas exactas en milímetros, códigos de modelo y consejos para evitar.",
+  "primaryKeyword": "talla sleeve tablet con funda puesta",
+  "secondaryKeywords": [
+    "talla sleeve tablet con funda puesta guia",
+    "talla sleeve tablet con funda puesta medidas",
+    "compatibilidad talla sleeve tablet con funda puesta",
+    "evitar errores teclados y soportes"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "iPad 10/11 (A16), Air/Pro 11\" y 13\", Galaxy Tab S9/S10+ y Lenovo Tab M11",
+    "modelCodes": "A2696, A3354, A2902, A2898, A3268 / SM-X510, SM-X820 / TB330FU",
+    "screenSize": "10.9\" – 13\"",
+    "dimensionsMm": "Sumar +6 a +12 mm de ancho/alto y +10 a +18 mm de grosor con teclado o stylus",
+    "keyAlert": "Si llevas carcasa antigolpes, funda con teclado o lápiz imantado, el tamaño nominal en pulgadas falla: mide siempre el conjunto vestido y compara medidas internas."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-18",
+  "publishedAt": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "readTime": "9 min de lectura",
+  "wordCount": 1738,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para acertar la talla de un sleeve para tablet con funda puesta, olvida las pulgadas de la pantalla y mide tu equipo completo ya vestido: alto, ancho (incluyendo el lápiz acoplado) y grosor máximo en la bisagra o teclado. Suma entre 8 y 12 mm de holgura por cada lado y compáralo con las medidas internas del estuche, nunca con las externas. Una tablet de 11\" con teclado suele exigir un sleeve de 11\" amplio o saltar al formato de 12–13\".",
+  "products": [
+    {
+      "name": "Tomtoc Portfolio A13 (Serie PadFolio)",
+      "badge": "Ideal si llevas teclado o folio",
+      "bestFor": "Tablets de 11\" o 13\" que viajan con funda teclado, Magic Keyboard, stylus y cargador",
+      "compatibility": "Talla 11\" (interno 274 × 199 mm) y talla 13\" (interno 303 × 246 × 19 mm)",
+      "material": "Poliéster reciclado impermeable, carcasa semirrígida EVA y forro suave",
+      "weight": "430–590 g",
+      "priceRange": "36–49 € / $37–$50",
+      "keySpecs": [
+        "Compartimento específico con margen extra para funda tipo folio o teclado",
+        "Divisor acolchado central que separa el ratón o soporte de la pantalla",
+        "Esquinas reforzadas contra caídas y cremalleras YKK de cierre limpio"
+      ],
+      "pros": [
+        "Sus medidas internas permiten guardar el iPad con teclado y lápiz sin forzar la cremallera",
+        "La versión Plus alcanza 60 mm de fondo externo para adaptadores y cables"
+      ],
+      "cons": [
+        "Más voluminoso en mochila que un sobre fino de neopreno",
+        "Precio superior al de los sleeves básicos de tela"
+      ],
+      "analysis": "El Tomtoc Portfolio A13 (comercializado en su línea PadFolio B06/A06) resuelve el problema más habitual al elegir talla sleeve tablet con funda puesta: su ranura principal de 303 × 246 × 19 mm en 13\" o 274 × 199 mm en 11\" ya descuenta el volumen de una carcasa tipo libro o teclado acoplado.",
+      "queryES": "Tomtoc Portfolio PadFolio funda tablet 11 13 pulgadas",
+      "queryUS": "Tomtoc PadFolio portfolio case 11 13 inch tablet"
+    },
+    {
+      "name": "MoKo Sleeve 11-13 (Funda Acolchada con Asa)",
+      "badge": "Holgura económica para carcasas gruesas",
+      "bestFor": "Quienes usan fundas rugosas antigolpes y buscan espacio amplio a bajo coste",
+      "compatibility": "Versión 9–11\" (interno 272 × 190 × 20 mm) y versión 12.9–13\" (interno 330 × 240 × 20 mm)",
+      "material": "Poliéster antisalpicaduras con acolchado de espuma gruesa y forro de felpa",
+      "weight": "185–240 g",
+      "priceRange": "15–22 € / $16–$23",
+      "keySpecs": [
+        "Acolchado de 20 mm de profundidad útil para tabletas con carcasa gruesa",
+        "Bolsillo frontal con cremallera para cable, cargador plano o cuaderno",
+        "Asa superior ocultable cómoda para moverte por campus u oficina"
+      ],
+      "pros": [
+        "La espuma interior cede lo justo cuando la funda tiene esquinas reforzadas",
+        "La talla 12.9–13\" da margen de sobra para Galaxy Tab S10+ o iPad Air 13\" con teclado"
+      ],
+      "cons": [
+        "Sin refuerzo rígido contra aplastamiento fuerte en maletas llenas",
+        "Si tu tablet de 11\" lleva carcasa muy aparatosa, la versión 9–11\" puede quedar justa de alto"
+      ],
+      "analysis": "La MoKo Sleeve 11-13 es una alternativa práctica y económica cuando la tablet lleva protector robusto. En formato 12.9–13\" ofrece 330 × 240 × 20 mm reales, suficientes para alojar sin tirantez equipos grandes con funda teclado y lápiz lateral, mientras su versión 9–11\" rinde bien con carcasas tipo libro delgadas.",
+      "queryES": "MoKo funda acolchada sleeve tablet 11 13 pulgadas",
+      "queryUS": "MoKo tablet sleeve bag 11 13 inch"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-falla-talla-en-pulgadas",
+      "heading": "Por qué las pulgadas de pantalla engañan cuando ya llevas funda",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios compran un estuche guiándose por la etiqueta «para tablet de 11 pulgadas» y descubren en casa que la cremallera no cierra. Ese fallo tiene una explicación mecánica simple: los fabricantes de sleeves suelen calcular sus moldes sobre el chasis desnudo de un iPad Air o una Galaxy Tab, donde los bordes son mínimos y el grosor ronda los 6 milímetros.",
+        "En cuanto instalas una carcasa de poliuretano, una cubierta rugosa con esquinas de goma o un teclado magnético, el dispositivo deja de comportarse como una lámina plana. Además, los marcos de cada marca cambian mucho en proporción: una Lenovo Tab M11 mide 255,3 mm de largo frente a los 247,6 mm de un iPad Air 11\", casi un centímetro de diferencia antes siquiera de ponerles funda."
+      ],
+      "bullets": [
+        "La diagonal en pulgadas no refleja la relación de aspecto (4:3 en iPad frente a 16:10 en Samsung o Lenovo).",
+        "Las fundas con soporte trasero o teclado duplican o triplican el grosor original del chasis.",
+        "Un Apple Pencil Pro o S Pen acoplado en el lateral suma casi 9 mm extra al ancho total."
+      ]
+    },
+    {
+      "id": "cuantos-milimetros-sumar-segun-funda",
+      "heading": "Cuántos milímetros suma cada tipo de carcasa, teclado y lápiz",
+      "level": 2,
+      "paragraphs": [
+        "Para acertar con la talla sleeve tablet con funda puesta sin depender de conjeturas, conviene traducir cada accesorio a milímetros reales. Una funda tipo folio magnética añade poco volumen lateral porque se alinea al borde del aluminio, pero sí suma entre 3 y 5 mm de espesor entre la tapa frontal y la trasera. En cambio, una carcasa de TPU con parachoques antigolpes envuelve todo el perímetro y ensancha el equipo entre 6 y 10 mm tanto en altura como en anchura.",
+        "El salto mayor llega con los teclados acoplados como el Logitech Combo Touch o el Magic Keyboard. Además del espesor conjunto —que pasa de 6 mm a unos 14 o 17 mm—, la bisagra trasera suele sobresalir y volver rígida esa arista. Si a eso añades el lápiz óptico imantado en el canto superior (8,9 mm de diámetro en el Apple Pencil Pro), la altura total crece casi un centímetro adicional."
+      ],
+      "callout": {
+        "label": "Ojo con el lápiz imantado",
+        "text": "Si llevas el Apple Pencil o S Pen sujeto magnéticamente al borde, mide el ancho con el lápiz puesto o elige un sleeve con presilla interna; de lo contrario, se soltará cada vez que metas la tablet."
+      }
+    },
+    {
+      "id": "tabla-medidas-reales-tablet-con-funda",
+      "heading": "Tabla de medidas reales con funda puesta y talla de sleeve recomendada",
+      "level": 2,
+      "paragraphs": [
+        "Esta tabla cruza las dimensiones oficiales de seis tabletas muy habituales con el tamaño aproximado que alcanzan al montar una funda estándar o una funda con teclado. Así podrás ver de un vistazo qué medida interna mínima necesitas exigir en la ficha técnica de Amazon antes de pasar por caja.",
+        "Fíjate especialmente en los modelos Android de 12,4 pulgadas y en los iPad de 11 pulgadas con teclado: en ambos casos el margen de los sleeves básicos de 11\" se queda corto y resulta mucho más seguro buscar compartimentos internos holgados."
+      ],
+      "table": {
+        "caption": "Dimensiones desnuda vs. con funda puesta y medida interna mínima del sleeve",
+        "headers": [
+          "Tablet (Código)",
+          "Medida desnuda (mm)",
+          "Con funda / teclado aprox.",
+          "Mínimo interno sleeve",
+          "Talla recomendada"
+        ],
+        "rows": [
+          [
+            "iPad Air 11\" M2/M3 (A2902 / A3266)",
+            "247,6 × 178,5 × 6,1",
+            "254 × 192 × 16 mm",
+            "268 × 202 × 18 mm",
+            "Sleeve 11\" amplio (ej. PadFolio 11\")"
+          ],
+          [
+            "iPad 10/11 A16 (A2696 / A3354)",
+            "248,6 × 179,5 × 7,0",
+            "256 × 194 × 17 mm",
+            "270 × 204 × 19 mm",
+            "Sleeve 11\" amplio o 12\""
+          ],
+          [
+            "Galaxy Tab S9 FE (SM-X510)",
+            "254,3 × 165,8 × 6,5",
+            "260 × 176 × 15 mm",
+            "272 × 188 × 17 mm",
+            "Sleeve 11\" estándar o amplio"
+          ],
+          [
+            "Lenovo Tab M11 (TB330FU)",
+            "255,3 × 166,3 × 7,2",
+            "263 × 178 × 16 mm",
+            "274 × 190 × 18 mm",
+            "Sleeve 11\" amplio (cuidar largo)"
+          ],
+          [
+            "Galaxy Tab S10+ / S9+ (SM-X820)",
+            "285,4 × 185,4 × 5,6",
+            "290 × 198 × 15 mm",
+            "302 × 210 × 18 mm",
+            "Sleeve 13\" (no cabe en 12\" justo)"
+          ],
+          [
+            "iPad Air 13\" M2/M3 (A2898 / A3268)",
+            "280,6 × 214,9 × 6,1",
+            "288 × 228 × 17 mm",
+            "300 × 238 × 19 mm",
+            "Sleeve 13\" para tablet + teclado"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "medidas-externas-vs-internas-cremallera",
+      "heading": "Medidas externas frente a internas y el problema de la cremallera",
+      "level": 2,
+      "paragraphs": [
+        "El segundo motivo de devolución en Amazon es leer las dimensiones exteriores del maletín pensando que corresponden al hueco interior. Un sleeve bien protegido incorpora espuma de alta densidad, esquinas termoplásticas o carcasa semirrígida de EVA que restan entre 12 y 25 milímetros al tamaño útil. Por ejemplo, el Tomtoc PadFolio de 11\" mide 295 × 220 mm por fuera, pero su espacio interno real baja a 274 × 199 mm.",
+        "También debes contar con la curvatura de la cremallera. Aunque el alto interno coincida al milímetro con tu funda puesta, las cuatro esquinas de un sobre con cierre perimetral se estrechan en arco. Si la carcasa de tu tablet tiene esquinas cuadradas o refuerzos gruesos, los dientes de la cremallera rozarán el TPU al cerrar salvo que dejes al menos 10 mm extra tanto en el lado largo como en el corto."
+      ],
+      "callout": {
+        "label": "Regla de los 10 milímetros",
+        "text": "Si tu conjunto ya vestido mide 255 × 190 mm, busca un interior mínimo de 265 × 200 mm. Esa holgura impide que la cremallera muerda las esquinas y permite deslizar la tablet sin esfuerzo."
+      }
+    },
+    {
+      "id": "como-medir-tu-tablet-vestida-en-casa",
+      "heading": "Cómo medir tu tablet vestida en tres pasos antes de comprar",
+      "level": 2,
+      "paragraphs": [
+        "Antes de decidir entre dos tallas, dedica un minuto a tomar tres medidas sobre una mesa firme. Hazlo siempre con la configuración más voluminosa que vayas a transportar a diario: funda cerrada, teclado acoplado si lo usas y lápiz guardado en su soporte lateral o bolsillo trasero.",
+        "Con esas cifras anotadas, contrasta primero el grosor máximo (muchos sobres ultraligeros solo admiten 12 o 14 mm de profundidad) y después el ancho y el largo internos. Si estás entre una talla de 11 pulgadas muy ceñida y un modelo de 12 o 13 pulgadas diseñado para tablets con teclado, elige siempre el segundo cuando lleves funda protectora gruesa."
+      ],
+      "bullets": [
+        "Paso 1: Mide el largo máximo de esquina a esquina de la funda (no del chasis).",
+        "Paso 2: Mide el ancho incluyendo el stylus o la solapa magnética de cierre.",
+        "Paso 3: Apoya un libro encima para medir el grosor total en el punto más alto (bisagra o módulo de cámara) y exige al menos +3 mm extra en la ficha interna del sleeve."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cabe un iPad de 11 pulgadas con teclado en un sleeve de 11 pulgadas?",
+      "answer": "Depende de las medidas internas del sleeve, no del nombre comercial. En modelos amplios diseñados para tablets con teclado, como el Tomtoc PadFolio 11\" (274 × 199 mm internos), cabe con comodidad; en sobres finos pensados para iPad desnudo, la cremallera suele quedarse corta y conviene subir a 12 o 13 pulgadas."
+    },
+    {
+      "question": "¿Sirve un sleeve de portátil de 13 pulgadas para una tablet de 13\" con funda?",
+      "answer": "Físicamente suele caber, pero ten en cuenta la proporción de pantalla. Un portátil panorámico de 13,3\" es más alargado y estrecho, mientras un iPad Air o Pro de 13\" mide 214,9 mm de ancho desnudo y ronda 225–230 mm con funda y lápiz. Verifica que el ancho interno supere los 235 mm."
+    },
+    {
+      "question": "¿Cuánta holgura es demasiado espacio dentro de un sleeve?",
+      "answer": "Un margen ideal está entre 8 y 18 mm en largo y ancho. Si sobran más de 30 o 40 mm en algún eje, la tablet se deslizará dentro de la mochila y perderá parte de la protección de las esquinas acolchadas, salvo que el estuche incluya cinta elástica de sujeción o separador."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-con-teclado-ipad-calidad-precio",
+    "mejores-fundas-acolchadas-sleeves-y-soportes-tablet",
+    "apple-magic-keyboard-ipad-pro-m4-analisis",
+    "configurar-teclado-bluetooth-espanol-enie-ipad-android"
+  ]
+}

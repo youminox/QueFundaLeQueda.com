@@ -1,0 +1,204 @@
+{
+  "id": 180,
+  "slug": "funda-barata-mancha-aluminio-tablet-solucion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fundas-xiaomi-pad",
+  "title": "Por Qué Algunas Fundas Manchan el Aluminio",
+  "metaDescription": "Guía práctica sobre funda mancha aluminio tablet. Respuesta directa con medidas exactas en milímetros, códigos de modelo y consejos para evitar errores.",
+  "primaryKeyword": "funda mancha aluminio tablet",
+  "secondaryKeywords": [
+    "funda mancha aluminio tablet guia",
+    "funda mancha aluminio tablet medidas",
+    "compatibilidad funda mancha aluminio tablet",
+    "evitar errores fundas xiaomi pad"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "Xiaomi Pad 6, Xiaomi Pad 7 / 7 Pro, Redmi Pad SE, Redmi Pad Pro e iPad con chasis unibody metálico",
+    "modelCodes": "23043RP34G (Pad 6) · 2410CRP4CG / 24091RPADG (Pad 7 / Pro) · 23073RPBFG (Redmi Pad SE) · 2405CRPFDG (Redmi Pad Pro)",
+    "screenSize": "11.0\" / 11.2\" / 12.1\"",
+    "dimensionsMm": "253,95 × 165,18 (Pad 6) · 251,22 × 173,42 (Pad 7) · 255,53 × 167,08 (SE) · 280,00 × 181,85 (Pro)",
+    "keyAlert": "Los plastificantes del TPU barato, los tintes de gomas oscuras y la humedad atrapada atacan los microporos del aluminio anodizado y dejan cercos permanentes."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-10",
+  "publishedAt": "2027-03-10",
+  "updatedAt": "2027-03-10",
+  "readTime": "8 min de lectura",
+  "wordCount": 1537,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Que una funda manche el aluminio de tu tablet ocurre por tres causas combinadas: migración de plastificantes aceitosos en TPU de baja calidad, transferencia de tintes en gomas oscuras y corrosión química por humedad o calor atrapado contra los microporos del aluminio anodizado. Para evitarlo en modelos metálicos como Xiaomi Pad 6 (23043RP34G), Xiaomi Pad 7 (2410CRP4CG) o Redmi Pad Pro (2405CRPFDG), elige cubiertas con forro de microfibra curada o fundas sleeve acolchadas y limpia el chasis cada mes.",
+  "products": [
+    {
+      "name": "Apple Smart Folio",
+      "badge": "Referencia de interior en microfibra",
+      "bestFor": "Referencia de diseño magnético con forro suave para evitar contacto directo de plásticos aceitosos (exclusiva para iPad)",
+      "compatibility": "iPad Air y iPad Pro según generación (NO compatible con Xiaomi Pad ni Redmi Pad)",
+      "material": "Poliuretano exterior y forro interior completo de microfibra suave",
+      "weight": "210–300 g según talla",
+      "priceRange": "79–99 € / $79–$99",
+      "keySpecs": [
+        "Fijación magnética limpia sin marco de TPU barato alrededor de los cantos",
+        "Interior aterciopelado que separa la trasera de aluminio del polímero",
+        "Aberturas sin bordes cerrados que facilitan la ventilación térmica"
+      ],
+      "pros": [
+        "Cero migración de plastificantes sobre el acabado anodizado",
+        "No acumula arenilla en labios de goma apretados"
+      ],
+      "cons": [
+        "Solo funciona en iPad: no encaja ni alinea imanes en Xiaomi Pad o Redmi Pad",
+        "Deja los bordes laterales expuestos a golpes"
+      ],
+      "analysis": "La Apple Smart Folio ilustra por qué un forro integral de microfibra evita cercos en el aluminio. Aunque solo es válida para iPad, en Xiaomi Pad 7 (2410CRP4CG) o Pad 6 (23043RP34G) puedes replicar la misma protección eligiendo la Xiaomi Pad Cover oficial o fundas libro con trasera forrada en microfibra.",
+      "queryES": "Apple Smart Folio funda magnetica microfibra iPad",
+      "queryUS": "Apple Smart Folio magnetic microfiber iPad case"
+    },
+    {
+      "name": "Tomtoc Sleeve",
+      "badge": "Transporte sin marcas en aluminio",
+      "bestFor": "Quienes prefieren usar la Xiaomi Pad o Redmi Pad sin carcasa fija y proteger el aluminio solo al salir de casa",
+      "compatibility": "Talla 11\" para Xiaomi Pad 6, Pad 7/7 Pro y Redmi Pad SE; talla 12.9\"–13\" para Redmi Pad Pro (280 × 181,85 mm)",
+      "material": "Poliéster reciclado repelente al agua con forro interior de felpa suave y refuerzo CornerArmor",
+      "weight": "210–275 g",
+      "priceRange": "24–33 € / $25–$34",
+      "keySpecs": [
+        "Interior grueso de felpa libre de plastificantes líquidos o tintes inestables",
+        "Protección antigolpes de 360° en esquinas para mochilas cargadas",
+        "Bolsillo frontal para cargador, cable USB-C y stylus"
+      ],
+      "pros": [
+        "Permite disipar el calor y ventilar el chasis metálico al sacar la tablet",
+        "Cero riesgo de cercos de TPU pegado o roces en bordes"
+      ],
+      "cons": [
+        "No cubre la tablet mientras la sostienes en mano",
+        "Exige elegir bien la talla: 11\" queda pequeña para la Redmi Pad Pro de 12,1\""
+      ],
+      "analysis": "La Tomtoc Sleeve elimina de raíz el problema de la funda que mancha el aluminio porque la tableta nunca queda sellada durante semanas dentro de una goma blanda. En talla de 11\" aloja con holgura una Xiaomi Pad 7 (251,22 × 173,42 mm) o Pad 6 (253,95 × 165,18 mm); para Redmi Pad Pro debes subir a la versión de 12,9\"–13\".",
+      "queryES": "Tomtoc funda sleeve acolchada tablet 11 13 pulgadas",
+      "queryUS": "Tomtoc 360 protective tablet sleeve 11 13 inch"
+    }
+  ],
+  "sections": [
+    {
+      "id": "causa-quimica-plastificantes-y-aluminio-anodizado",
+      "heading": "Qué ocurre químicamente: plastificantes del TPU y microporos del aluminio",
+      "level": 2,
+      "paragraphs": [
+        "Cuando aparece una mancha oscura, amarillenta o con forma de huella permanente en la parte trasera de una tablet metálica, casi nunca se trata de simple suciedad superficial. Las fundas de TPU transparente o negro muy baratas incorporan altas dosis de plastificantes químicos —como ftalatos o adipatos de bajo peso molecular— para volver blando un polímero económico.",
+        "Con el paso de los meses y el calor generado por el procesador durante juegos, carga rápida o exposición al sol, esos plastificantes migran hacia la superficie de la funda en forma de película aceitosa. Al quedar presionados contra el aluminio anodizado —cuya capa de óxido tiene microporos microscópicos que en chasis de gama media no siempre están sellados de forma hermética—, el aceite y los tintes penetran en la textura mate del metal."
+      ],
+      "table": {
+        "caption": "Riesgo de manchas o corrosión en aluminio según el material de contacto de la funda",
+        "headers": [
+          "Material en contacto con el metal",
+          "Riesgo en aluminio",
+          "Causa principal",
+          "Recomendación práctica"
+        ],
+        "rows": [
+          [
+            "TPU blando transparente muy barato",
+            "Alto",
+            "Migración de plastificantes aceitosos y amarilleo térmico",
+            "Cambiar cada 6–9 meses o pasar a policarbonato con borde TPU curado"
+          ],
+          [
+            "Silicona o goma negra teñida",
+            "Medio-Alto",
+            "Transferencia de pigmentos oscuros y calor atrapado",
+            "Evitar siliconas sin marca; priorizar interior en microfibra"
+          ],
+          [
+            "Policarbonato rígido sin forro",
+            "Medio (mecánico)",
+            "Polvo y arenilla atrapados que pulen o marcan el anodizado",
+            "Limpiar mensualmente el interior con paño seco de microfibra"
+          ],
+          [
+            "Cubierta magnética con microfibra (tipo Smart Folio)",
+            "Muy bajo",
+            "Barrera textil suave sin aceites migratorios",
+            "Ideal para uso en mesa si se acompaña de cuidado en caídas"
+          ],
+          [
+            "Sleeve acolchado de felpa (tipo Tomtoc Sleeve)",
+            "Nulo",
+            "Sin contacto prolongado ni sellado de humedad",
+            "Mejor solución para conservar el aluminio impecable en viajes"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "humedad-calor-y-corrosión-en-xiaomi-y-redmi-pad",
+      "heading": "Humedad atrapada y polvo: por qué empeora en Xiaomi Pad 6, Pad 7 y Redmi Pad",
+      "level": 2,
+      "paragraphs": [
+        "Además de los plastificantes, una funda cerrada actúa como cámara hermética donde se acumulan sudor de las manos, condensación ambiental y motas minerales de polvo. Cuando la humedad queda atrapada entre el chasis de una Xiaomi Pad 6, Xiaomi Pad 7 o Redmi Pad SE y un polímero en degradación, los subproductos ácidos atacan lentamente la fina capa anodizada.",
+        "Al mismo tiempo, si compraste una funda genérica que queda ligeramente holgada en lugar de respetar los milímetros exactos del chasis, cada micromovimiento dentro de la mochila hace que los granos de polvo actúen como lija fina. Eso explica los típicos cercos brillantes o blanquecinos alrededor del módulo de cámara y en las esquinas."
+      ],
+      "bullets": [
+        "Las fundas transparentes que amarillean rápido suelen liberar antes sus plastificantes sobre la trasera.",
+        "Cargar la tablet dentro de una carcasa gruesa acelera la migración química por temperatura.",
+        "Los climas húmedos o guardar la tablet recién salida de la mochila fría agravan la condensación interna."
+      ]
+    },
+    {
+      "id": "diferenciar-mancha-superficial-tinte-y-picadura",
+      "heading": "Cómo distinguir entre mancha superficial, transferencia de tinte y corrosión",
+      "level": 2,
+      "paragraphs": [
+        "No todas las marcas en la parte trasera tienen el mismo pronóstico. Si al pasar el dedo notas un tacto ligeramente grasiento o pegajoso y el tono se atenúa al frotar con suavidad, estás ante residuos de plastificante acumulado sobre el recubrimiento exterior, algo recuperable en la mayoría de casos si actúas a tiempo.",
+        "En cambio, si la marca tiene el dibujo exacto de la textura interna de la funda (por ejemplo, un patrón de panal o los relieves del logo interior) y no presenta relieve alguno al tacto, puede tratarse de tinte migrado o de un ataque químico al tinte del anodizado. Cuando ves puntos blanquecinos ásperos o pequeñas picaduras, el óxido superficial ya se ha alterado de forma permanente."
+      ]
+    },
+    {
+      "id": "como-limpiar-manchas-aluminio-sin-estropearlo",
+      "heading": "Cómo limpiar el aluminio manchado sin dañar el acabado mate",
+      "level": 2,
+      "paragraphs": [
+        "Empieza siempre por el método menos agresivo: apaga la tablet, retira la funda y pasa un paño de microfibra ligeramente humedecido en agua tibia con una gota mínima de jabón neutro para manos o lavavajillas suave. Seca de inmediato con otro paño limpio para evitar nuevas marcas minerales.",
+        "Si persiste un cerco aceitoso de TPU, aplica alcohol isopropílico al 70 % sobre el paño —nunca directamente sobre el chasis ni cerca de altavoces o puertos— y frota en círculos suaves sin apretar. Quedan totalmente desaconsejados estropajos, borradores mágicos de melamina, acetona o pulimentos abrasivos, porque pulen el aluminio mate y dejan un parche brillante imposible de igualar."
+      ],
+      "callout": {
+        "label": "Ojo con la compatibilidad",
+        "text": "Nunca utilices acetona, lejía ni esponjas abrasivas sobre aluminio anodizado de Xiaomi Pad, Redmi Pad o iPad: eliminan la capa protectora y dejan manchas metálicas irreversibles."
+      }
+    },
+    {
+      "id": "medidas-exactas-elegir-funda-segura-xiaomi-pad",
+      "heading": "Cómo evitar que vuelva a ocurrir: ajuste exacto por código y milímetros",
+      "level": 2,
+      "paragraphs": [
+        "La prevención combina buenos materiales con un ajuste exacto que impida la entrada de arenilla. Evita carcasas universales o fundas sin marca que mezclen modelos parecidos: una Xiaomi Pad 6 (código 23043RP34G) mide 253,95 × 165,18 × 6,51 mm, mientras que una Xiaomi Pad 7 (2410CRP4CG) cambia a formato 3:2 con 251,22 × 173,42 × 6,18 mm.",
+        "En la gama Redmi pasa lo mismo: la Redmi Pad SE (23073RPBFG) alcanza 255,53 × 167,08 × 7,36 mm y la Redmi Pad Pro (2405CRPFDG) sube a 280,00 × 181,85 × 7,52 mm. Si quieres olvidarte por completo de marcas químicas, combina una limpieza mensual del chasis con fundas forradas en microfibra o usa una bolsa acolchada tipo Tomtoc Sleeve de la talla exacta para el transporte."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se quitan las manchas que deja una funda barata en el aluminio de la tablet?",
+      "answer": "Depende de si la marca es superficial o química. Si proviene de grasa o plastificantes recientes, suele salir con un paño de microfibra y jabón neutro o alcohol isopropílico al 70 %. Si el plástico ácido o la humedad ya atacaron los microporos del anodizado, la decoloración queda permanente en el metal."
+    },
+    {
+      "question": "¿Las fundas transparentes de TPU manchan siempre la Xiaomi Pad o el iPad?",
+      "answer": "No todas, pero las carcasas transparentes muy económicas suelen usar TPU blando cargado de plastificantes inestables que amarillean y sudan con el calor en pocos meses. Si te gusta ver la trasera metálica, busca carcasas híbridas con panel trasero de policarbonato duro (PC) y limpia el interior cada tres o cuatro semanas."
+    },
+    {
+      "question": "¿Qué tamaño de Tomtoc Sleeve necesito para Xiaomi Pad 7 y Redmi Pad Pro?",
+      "answer": "Para la Xiaomi Pad 7 (251,22 × 173,42 mm), Xiaomi Pad 6 (253,95 × 165,18 mm) o Redmi Pad SE (255,53 × 167,08 mm) sirve la talla de 11 pulgadas. Para la Redmi Pad Pro de 12,1 pulgadas (280,00 × 181,85 mm) necesitas la versión de 12,9 o 13 pulgadas para que la cremallera no roce las esquinas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-xiaomi-pad-7-y-7-pro",
+    "mejores-fundas-redmi-pad-pro-y-redmi-pad-se",
+    "fundas-infantiles-antigolpes-eva-con-asa-tablets",
+    "poetic-turtleskin-antigolpes-tablets-android"
+  ]
+}

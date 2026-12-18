@@ -1,0 +1,253 @@
+{
+  "id": 42,
+  "slug": "tabla-compatibilidad-apple-pencil-cada-ipad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "protectores-y-lapices",
+  "title": "Compatibilidad del Apple Pencil con Cada iPad",
+  "metaDescription": "Guía práctica sobre compatibilidad apple pencil por ipad. Respuesta directa con medidas exactas en milímetros, códigos de modelo y consejos para evitar.",
+  "primaryKeyword": "compatibilidad apple pencil por ipad",
+  "secondaryKeywords": [
+    "compatibilidad apple pencil por ipad guia",
+    "compatibilidad apple pencil por ipad medidas",
+    "compatibilidad compatibilidad apple pencil por ipad",
+    "evitar errores protectores y lapices"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "iPad 9/10/11 (A16), Air 4/5/M2/M3, Pro M1-M4 y mini 6/7 (A17 Pro)",
+    "modelCodes": "A2602, A2696, A3354, A2902, A3266, A2836, A2925, A2993",
+    "screenSize": "8.3\" / 10.2\" / 10.9\" / 11\" / 12.9\" / 13\"",
+    "dimensionsMm": "155–175.7 × 8.9 mm (lápices) | 195.4–281.6 mm (iPad)",
+    "keyAlert": "Los iPad Air M2/M3, Pro M4 y mini A17 Pro no admiten Apple Pencil 2: solo funcionan con Pencil Pro o Pencil USB-C."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-18",
+  "publishedAt": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "readTime": "7 min de lectura",
+  "wordCount": 1351,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La compatibilidad apple pencil por ipad depende de los imanes internos, no del puerto USB-C ni de las pulgadas. Los iPad Pro M4, Air M2/M3 y mini A17 Pro solo funcionan con Apple Pencil Pro (A2538) o Apple Pencil USB-C (A3085). Los Air 4/5, Pro M1/M2 y mini 6 usan Pencil 2 (A2051) o USB-C, y los iPad 10 y 11 A16 admiten Pencil USB-C o Pencil 1 con adaptador.",
+  "products": [
+    {
+      "name": "Apple Pencil Pro (A2538)",
+      "badge": "Máxima compatibilidad moderna",
+      "bestFor": "Ilustradores y usuarios de iPad Pro M4, Air M2/M3 y mini A17 Pro",
+      "compatibility": "iPad Pro 11\"/13\" M4 (A2836, A2925), Air 11\"/13\" M2/M3 (A2902, A3266, A3268), mini A17 Pro (A2993)",
+      "material": "Policarbonato mate con punta intercambiable y motor háptico",
+      "weight": "19.15 g (166 × 8.9 mm)",
+      "priceRange": "135–149 € / $119–$129",
+      "keySpecs": [
+        "Giroscopio y rotación de pincel",
+        "Gesto apretar háptico",
+        "Carga magnética lateral"
+      ],
+      "pros": [
+        "Localizable en app Buscar",
+        "Latencia mínima",
+        "Encaje en fundas abiertas"
+      ],
+      "cons": [
+        "No sirve en Air 4/5 ni Pro M1/M2",
+        "Precio superior al modelo USB-C"
+      ],
+      "analysis": "El Apple Pencil Pro (166 × 8.9 mm) es obligatorio para tener presión y carga magnética en iPad Air M2/M3, Pro M4 y mini A17 Pro. Su largo coincide con el Pencil 2, así que encaja en estuches con ranura abierta que respeten la nueva matriz de imanes.",
+      "queryES": "Apple Pencil Pro",
+      "queryUS": "Apple Pencil Pro"
+    },
+    {
+      "name": "Logitech Crayon USB-C",
+      "badge": "Alternativa universal sin Bluetooth",
+      "bestFor": "Estudiantes y toma de apuntes en varios iPad desde 2018",
+      "compatibility": "iPad 10/11 A16, iPad 9, Air 4/5/M2/M3, Pro USB-C/M4 y mini 6/7",
+      "material": "Cuerpo plano de aluminio con capuchón PC+ABS",
+      "weight": "20 g (159 × 12 × 8 mm)",
+      "priceRange": "65–79 € / $59–$69",
+      "keySpecs": [
+        "Tecnología Apple Pencil sin Bluetooth",
+        "Inclinación y rechazo de palma",
+        "Resistencia a caídas de 1.2 m"
+      ],
+      "pros": [
+        "Conexión instantánea en varios iPad",
+        "Perfil plano antivuelco",
+        "Carga por cable USB-C"
+      ],
+      "cons": [
+        "Sin sensibilidad a la presión",
+        "Su ancho de 12 mm exige presilla ancha"
+      ],
+      "analysis": "El Logitech Crayon es muy práctico si compartes varios iPad sin emparejar Bluetooth. Mide 159 × 12 × 8 mm, por lo que conviene verificar que la presilla de tu carcasa admita un cuerpo plano más ancho que el cilíndrico de Apple.",
+      "queryES": "Logitech Crayon USB-C iPad",
+      "queryUS": "Logitech Crayon USB-C iPad"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-todos-los-apple-pencil-sirven",
+      "heading": "Por qué un Apple Pencil no funciona en todos los iPad aunque se parezcan",
+      "level": 2,
+      "paragraphs": [
+        "Al buscar compatibilidad apple pencil por ipad suele creerse que todo lápiz magnético sirve para cualquier tablet moderna de bordes planos. El problema surgió cuando Apple movió la cámara frontal al borde largo en los iPad Air M2/M3 y Pro M4, obligando a reubicar las bobinas de carga inductiva y la polaridad de los imanes.",
+        "Por esa razón física, el Apple Pencil de 2.ª generación (A2051) no enlaza ni carga en los modelos con chip M2, M3, M4 o A17 Pro. Antes de comprar un lápiz o estuche con ranura lateral, comprueba el código A de tu iPad y el modelo del stylus."
+      ],
+      "bullets": [
+        "Pencil 1 (A1603): 175.7 × 8.9 mm, 20.7 g, Lightning.",
+        "Pencil 2 (A2051): 166 × 8.9 mm, 18.2 g, carga magnética clásica.",
+        "Pencil USB-C (A3085): 155 × 8.9 mm, 20.5 g, imán pasivo.",
+        "Pencil Pro (A2538): 166 × 8.9 mm, 19.15 g, carga magnética nueva."
+      ]
+    },
+    {
+      "id": "tabla-maestra-compatibilidad-apple-pencil-ipad",
+      "heading": "Tabla maestra de compatibilidad por código A y generación",
+      "level": 2,
+      "paragraphs": [
+        "La forma más rápida de evitar errores es cruzar el código A de cuatro cifras (en Ajustes > General > Información al tocar «Número de modelo») con los cuatro Apple Pencil oficiales. Tablets iguales por fuera, como el Air 5 y el Air 11 M2, exigen lápices distintos.",
+        "Esta tabla reúne cada familia de iPad con sus códigos A, el lápiz recomendado y el detalle clave para elegir funda."
+      ],
+      "table": {
+        "caption": "Compatibilidad exacta entre modelos de iPad (códigos A) y Apple Pencil",
+        "headers": [
+          "Modelo de iPad",
+          "Códigos A",
+          "Lápiz recomendado",
+          "Alternativa compatible",
+          "Detalle de carga y funda"
+        ],
+        "rows": [
+          [
+            "iPad 9.ª gen (10.2\")",
+            "A2602, A2603, A2604",
+            "Pencil 1 (A1603)",
+            "Logitech Crayon USB-C",
+            "Lightning; usa presilla cerrada"
+          ],
+          [
+            "iPad 10.ª gen (10.9\")",
+            "A2696, A2757, A2777",
+            "Pencil USB-C (A3085)",
+            "Pencil 1 + adaptador",
+            "Sin carga por imán; canal de 8.9 mm"
+          ],
+          [
+            "iPad 11.ª A16 (11\")",
+            "A3354, A3355, A3356",
+            "Pencil USB-C (A3085)",
+            "Pencil 1 + adaptador",
+            "248.6 × 179.5 mm; sin carga lateral"
+          ],
+          [
+            "iPad mini 6.ª (8.3\")",
+            "A2567, A2568, A2569",
+            "Pencil 2 (A2051)",
+            "Pencil USB-C (A3085)",
+            "Carga magnética en alto de 195.4 mm"
+          ],
+          [
+            "iPad mini A17 Pro (8.3\")",
+            "A2993, A2995, A2996",
+            "Pencil Pro (A2538)",
+            "Pencil USB-C (A3085)",
+            "No admite Pencil 2 (195.4 × 134.8 mm)"
+          ],
+          [
+            "iPad Air 4 y 5 (10.9\")",
+            "A2316, A2588, A2589",
+            "Pencil 2 (A2051)",
+            "Pencil USB-C (A3085)",
+            "Carga lateral; admite canal fino"
+          ],
+          [
+            "iPad Air 11\" M2/M3",
+            "A2902, A2903, A3266",
+            "Pencil Pro (A2538)",
+            "Pencil USB-C (A3085)",
+            "Imanes nuevos; no carga Pencil 2"
+          ],
+          [
+            "iPad Air 13\" M2/M3",
+            "A2898, A2899, A3268",
+            "Pencil Pro (A2538)",
+            "Pencil USB-C (A3085)",
+            "Apto para láminas mate o vidrio 0.33 mm"
+          ],
+          [
+            "iPad Pro 11\"/12.9\" M1-M2",
+            "A2377, A2759, A2378",
+            "Pencil 2 (A2051)",
+            "Pencil USB-C (A3085)",
+            "Puntero flotante en modelos M2"
+          ],
+          [
+            "iPad Pro 11\"/13\" M4",
+            "A2836, A2925, A2926",
+            "Pencil Pro (A2538)",
+            "Pencil USB-C (A3085)",
+            "5.3 y 5.1 mm; requiere borde delgado"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diferencias-pencil-pro-vs-usbc-vs-2",
+      "heading": "Diferencias reales entre Pencil Pro, Pencil USB-C y 2.ª generación",
+      "level": 2,
+      "paragraphs": [
+        "Aunque comparten un diámetro de 8.9 mm, su función varía mucho. El Apple Pencil Pro (166 mm) y el Pencil 2 (166 mm) ofrecen presión, doble toque y carga magnética. El Pro añade giroscopio para rotar pinceles, gesto de apretado háptico y rastreo en la app Buscar.",
+        "El Apple Pencil USB-C mide 155 mm y prescinde de sensibilidad a la presión y carga inalámbrica: se carga por cable deslizando su tapa trasera. Mantiene baja latencia, inclinación y rechazo de palma, ideal para apuntes o firmar PDF sin pagar funciones de ilustración."
+      ],
+      "callout": {
+        "label": "Ojo con el iPad 10 y el iPad 11 A16",
+        "text": "Aunque el Apple Pencil USB-C se pega magnéticamente al lateral del iPad 10 y del iPad 11 A16 para transportarlo, nunca se carga por imán en esos modelos ni tiene presión; si necesitas presión en ellos, tu única vía es el Pencil 1 con adaptador."
+      }
+    },
+    {
+      "id": "como-afectan-fundas-y-protectores-al-lapiz",
+      "heading": "Cómo influyen las fundas y protectores de pantalla en el lápiz",
+      "level": 2,
+      "paragraphs": [
+        "Un fallo habitual tras confirmar el lápiz es elegir una funda que bloquea su carga. Si el lateral de TPU o policarbonato supera 1.5 mm de grosor, el campo magnético pierde fuerza y el Apple Pencil Pro o 2 deja de cargar o se suelta en la mochila.",
+        "El Apple Pencil USB-C de 155 mm queda algo holgado en canales diseñados para lápices de 166 mm, mientras que un stylus plano como el Logitech Crayon (12 × 8 mm) exige presillas elásticas o solapas anchas."
+      ],
+      "bullets": [
+        "Busca fundas con borde lateral rebajado o canal magnético delgado para Air M2/M3 y Pro M4.",
+        "Con cristal templado de 0.33 mm el trazo lento puede mostrar leve ondulación diagonal si dibujas sin regla.",
+        "Las láminas mate con textura papel mejoran la fricción, pero desgastan la punta oficial más rápido."
+      ]
+    },
+    {
+      "id": "pasos-para-evitar-errores-de-compra",
+      "heading": "Checklist en 30 segundos antes de pedir tu lápiz o estuche",
+      "level": 2,
+      "paragraphs": [
+        "Antes de añadir un Apple Pencil o un estuche a tu carrito, verifica tres datos clave. Primero, anota el código A exacto desde Ajustes o el grabado trasero; nunca compres guiándote solo por «Air» o «11 pulgadas».",
+        "Segundo, decide si dibujas con presión o solo tomas apuntes: si no necesitas presión ni carga magnética, el Apple Pencil USB-C (A3085) o el Logitech Crayon cubren casi todos los iPad desde 2018. Por último, elige una funda con solapa de cierre si llevas el equipo en mochila."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El Apple Pencil 2 funciona en el iPad Air M2, M3 o iPad Pro M4?",
+      "answer": "No. Apple cambió la posición interna de los imanes y bobinas al trasladar la cámara frontal al borde largo. Los iPad Air M2/M3, iPad Pro M4 y iPad mini A17 Pro solo son compatibles con Apple Pencil Pro (A2538) o Apple Pencil USB-C (A3085)."
+    },
+    {
+      "question": "¿Qué Apple Pencil sirve para el iPad 10 (A2696) y el iPad 11 A16 (A3354)?",
+      "answer": "Ambos miden 248.6 × 179.5 × 7.0 mm y funcionan de forma nativa con el Apple Pencil (USB-C) y con el Apple Pencil de 1.ª generación mediante el adaptador USB-C a Apple Pencil. Ninguno incluye carga magnética lateral."
+    },
+    {
+      "question": "¿Afecta un cristal templado o lámina papel al Apple Pencil Pro?",
+      "answer": "Un cristal templado de 0.33 mm o una lámina mate tipo papel conservan la presión, el apretado háptico y el puntero flotante. Si notas leve ondulación en trazos lentos con vidrio grueso, sube la estabilización en apps como Procreate."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-protectores-pantalla-textura-papel-ipad-tablets",
+    "mejores-lapices-digitales-ipad-y-tablets-amazon",
+    "paperlike-2-1-ipad-analisis-opiniones",
+    "como-poner-cristal-templado-tablet-sin-burbujas"
+  ]
+}

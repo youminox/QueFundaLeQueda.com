@@ -1,0 +1,211 @@
+{
+  "id": 162,
+  "slug": "comparten-funda-tab-a7-lite-y-tab-a9",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fundas-samsung-tab",
+  "title": "¿Comparten Funda Galaxy Tab A7 Lite y Tab A9?",
+  "metaDescription": "Guía práctica sobre funda tab a7 lite sirve tab a9. Respuesta directa con medidas exactas en milímetros, códigos de modelo y consejos para evitar errores.",
+  "primaryKeyword": "funda tab a7 lite sirve tab a9",
+  "secondaryKeywords": [
+    "funda tab a7 lite sirve tab a9 guia",
+    "funda tab a7 lite sirve tab a9 medidas",
+    "compatibilidad funda tab a7 lite sirve tab a9",
+    "evitar errores fundas samsung tab"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "Samsung Galaxy Tab A7 Lite (8.7\") y Samsung Galaxy Tab A9 (8.7\")",
+    "modelCodes": "SM-T220, SM-T225, SM-T227 (A7 Lite) / SM-X110, SM-X115, SM-X117 (A9)",
+    "screenSize": "8.7\"",
+    "dimensionsMm": "212,5 × 124,7 × 8,0 mm (A7 Lite) vs 211,0 × 124,7 × 8,0 mm (A9)",
+    "keyAlert": "No comparten funda: la Tab A9 es 1,5 mm más corta y mueve el jack de auriculares de la esquina derecha a la izquierda."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-27",
+  "publishedAt": "2027-02-27",
+  "updatedAt": "2027-02-27",
+  "readTime": "6 min de lectura",
+  "wordCount": 1133,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "No, una funda de Galaxy Tab A7 Lite no sirve para la Galaxy Tab A9. Aunque ambas tienen pantalla de 8,7 pulgadas, 124,7 mm de ancho y 8,0 mm de grosor, la Tab A9 mide 1,5 mm menos de alto (211,0 frente a 212,5 mm) y traslada el conector jack de 3,5 mm de la esquina inferior derecha a la izquierda.",
+  "products": [
+    {
+      "name": "Fintie Slim Shell para Samsung Galaxy Tab A9 (8.7\")",
+      "badge": "Funda Libro Ligera Tab A9",
+      "bestFor": "Quienes buscan un estuche delgado y exacto para SM-X110/SM-X115",
+      "compatibility": "Samsung Galaxy Tab A9 8.7\" (SM-X110, SM-X115, SM-X117)",
+      "material": "Cuero sintético PU exterior, microfibra y carcasa de policarbonato",
+      "weight": "145–170 g",
+      "priceRange": "13–19 € / $14–$20",
+      "keySpecs": [
+        "Tapa tríptica con dos ángulos de apoyo",
+        "Recorte exacto para jack izquierdo y USB-C",
+        "Encendido y reposo magnético automático"
+      ],
+      "pros": [
+        "Ajuste firme en los 211,0 mm de alto",
+        "Ligera para bolso o mochila diaria",
+        "Varios colores disponibles en Amazon"
+      ],
+      "cons": [
+        "Protección básica frente a caídas altas",
+        "Cuidado en el selector con la A9+ de 11\""
+      ],
+      "analysis": "La Fintie Slim Shell específica para Galaxy Tab A9 de 8,7 pulgadas encaja sin holguras sobre los 211,0 × 124,7 mm del chasis SM-X110. Deja libres el puerto de auriculares inferior izquierdo, el USB-C central y los botones derechos con mínimo peso.",
+      "queryES": "Fintie funda Samsung Galaxy Tab A9 8.7 SM-X110",
+      "queryUS": "Fintie slim shell case Samsung Galaxy Tab A9 8.7"
+    },
+    {
+      "name": "Poetic TurtleSkin para Samsung Galaxy Tab A9 (8.7\")",
+      "badge": "Protección Infantil Silicona",
+      "bestFor": "Uso infantil y resistencia diaria ante golpes",
+      "compatibility": "Samsung Galaxy Tab A9 8.7\" (SM-X110, SM-X115, SM-X117)",
+      "material": "Silicona gruesa no tóxica con relieve antideslizante",
+      "weight": "220–260 g",
+      "priceRange": "17–24 € / $18–$25",
+      "keySpecs": [
+        "Esquinas perforadas amortiguadoras de impactos",
+        "Canales acústicos frontales para los altavoces",
+        "Relieve interior para disipar calor"
+      ],
+      "pros": [
+        "Agarre antideslizante muy seguro",
+        "Bisel alto para proteger la pantalla",
+        "Acceso despejado al jack izquierdo"
+      ],
+      "cons": [
+        "Sin tapa frontal ni soporte plegable",
+        "Stock más limitado que la talla A9+ 11\""
+      ],
+      "analysis": "La Poetic TurtleSkin dedicada para SM-X110 protege la Galaxy Tab A9 frente a caídas en manos de niños mediante silicona gruesa y esquinas reforzadas. Respeta el jack inferior izquierdo y los altavoces estéreo, siempre que elijas la variante de 8,7 pulgadas.",
+      "queryES": "Poetic TurtleSkin Samsung Galaxy Tab A9 8.7 SM-X110",
+      "queryUS": "Poetic TurtleSkin case Galaxy Tab A9 8.7"
+    }
+  ],
+  "sections": [
+    {
+      "id": "medidas-milimetros-tab-a7-lite-vs-tab-a9",
+      "heading": "Medidas exactas en milímetros: por qué no comparten carcasa",
+      "level": 2,
+      "paragraphs": [
+        "La duda sobre si una funda de Tab A7 Lite sirve para la Tab A9 nace porque ambas tabletas comparten pantalla de 8,7 pulgadas (800 × 1340 píxeles), ancho exacto de 124,7 mm y grosor de 8,0 mm. A simple vista parecen idénticas y muchas tiendas confunden ambas generaciones.",
+        "Sin embargo, Samsung acortó 1,5 mm el chasis en la generación 2023: la Galaxy Tab A7 Lite mide 212,5 mm de alto y la Galaxy Tab A9 baja a 211,0 mm. Ese margen provoca holguras en carcasas viejas o impide encajar las esquinas en fundas rígidas modernas."
+      ],
+      "table": {
+        "caption": "Medidas en milímetros, códigos SM y ubicación del jack: Tab A7 Lite vs Tab A9",
+        "headers": [
+          "Modelo",
+          "Códigos SM",
+          "Pantalla",
+          "Medidas (mm)",
+          "Peso y jack 3,5 mm"
+        ],
+        "rows": [
+          [
+            "Galaxy Tab A7 Lite Wi-Fi",
+            "SM-T220",
+            "8,7\" (5:3)",
+            "212,5 × 124,7 × 8,0",
+            "366 g · Jack abajo derecha"
+          ],
+          [
+            "Galaxy Tab A7 Lite LTE",
+            "SM-T225 / SM-T227",
+            "8,7\" (5:3)",
+            "212,5 × 124,7 × 8,0",
+            "371 g · Jack abajo derecha"
+          ],
+          [
+            "Galaxy Tab A9 Wi-Fi",
+            "SM-X110",
+            "8,7\" (5:3)",
+            "211,0 × 124,7 × 8,0",
+            "332 g · Jack abajo izquierda"
+          ],
+          [
+            "Galaxy Tab A9 LTE",
+            "SM-X115 / SM-X117",
+            "8,7\" (5:3)",
+            "211,0 × 124,7 × 8,0",
+            "333 g · Jack abajo izquierda"
+          ],
+          [
+            "Galaxy Tab A9+ (otra talla)",
+            "SM-X210 / SM-X216",
+            "11,0\" (16:10)",
+            "257,1 × 168,7 × 6,9",
+            "480 g · Mucho mayor"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bloqueo-de-jack-botones-y-altavoces",
+      "heading": "El cambio del jack de 3,5 mm, botonera y altavoces",
+      "level": 2,
+      "paragraphs": [
+        "El obstáculo definitivo está en el borde inferior. Aunque ambas conservan el puerto USB-C en el centro y la bandeja microSD en el canto izquierdo, Samsung movió la toma de auriculares de 3,5 mm: en la Tab A7 Lite está abajo a la derecha y en la Tab A9 pasa abajo a la izquierda.",
+        "Si colocas una Tab A9 en un estuche de Tab A7 Lite, la goma tapará por completo el conector de auriculares. Además, aunque encendido y volumen siguen en el borde derecho, cambian ligeramente su separación y la posición exacta de las rejillas estéreo superior e inferior."
+      ],
+      "bullets": [
+        "Tab A7 Lite (SM-T220/T225): conector jack en la esquina inferior derecha.",
+        "Tab A9 (SM-X110/X115): conector jack trasladado a la esquina inferior izquierda."
+      ]
+    },
+    {
+      "id": "camara-trasera-y-cristal-templado",
+      "heading": "Cámara trasera y compatibilidad con cristal templado",
+      "level": 2,
+      "paragraphs": [
+        "Por detrás, ambos modelos llevan una única cámara de 8 megapíxeles en la esquina superior, pero el acortamiento vertical de la Tab A9 y el rediseño del aro provocan desajustes en los recortes rígidos de fundas anteriores.",
+        "En cambio, muchos cristales templados y micas planas sí se venden con doble compatibilidad entre Tab A7 Lite y Tab A9. Al compartir pantalla de 8,7 pulgadas, ancho de 124,7 mm y cámara selfie centrada arriba, un vidrio con margen de seguridad cubre el área útil sin estorbar."
+      ],
+      "callout": {
+        "label": "Ojo con los protectores",
+        "text": "Un cristal templado plano con ligero margen puede servir en ambas, pero una funda trasera moldeada nunca encajará bien."
+      }
+    },
+    {
+      "id": "como-comprobar-tu-codigo-sm",
+      "heading": "Cómo verificar tu código SM-T220 o SM-X110 antes de comprar",
+      "level": 2,
+      "paragraphs": [
+        "Para comprobar la compatibilidad exacta entra en Ajustes > Acerca de la tablet > Número de modelo. Los códigos SM-T220, SM-T225 y SM-T227 corresponden a la Tab A7 Lite; los códigos SM-X110, SM-X115 y SM-X117 identifican la Tab A9 de 8,7 pulgadas.",
+        "Este vistazo rápido evita además el tropiezo más repetido en Amazon: confundir la Galaxy Tab A9 de 8,7 pulgadas con la Galaxy Tab A9+ (SM-X210 / SM-X216) de 11 pulgadas, cuyas carcasas son mucho mayores y comparten diseño visual en las fotos."
+      ]
+    },
+    {
+      "id": "consejos-para-evitar-errores-en-amazon",
+      "heading": "Consejos para evitar errores en fundas Samsung Tab",
+      "level": 2,
+      "paragraphs": [
+        "Evita anuncios que prometen encaje universal «Tab A7 Lite / Tab A9» en carcasas rígidas o de silicona ajustada; si buscas algo reutilizable, solo una bolsa acolchada tipo sleeve de 9 pulgadas acepta ambas.",
+        "Para proteger una Tab A9 real sin devoluciones, elige moldes dedicados a SM-X110: la Fintie Slim Shell ofrece ligereza con tapa tríptica para estudio y viaje, mientras que la Poetic TurtleSkin brinda silicona gruesa antigolpes pensada para niños."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo forzar una funda de silicona de Tab A7 Lite en una Galaxy Tab A9?",
+      "answer": "No conviene hacerlo. Aunque la silicona blanda ceda sobre los 1,5 mm de diferencia en altura, la pared de la funda tapará el conector jack de 3,5 mm en la esquina inferior izquierda y desalineará los botones laterales y altavoces."
+    },
+    {
+      "question": "¿Sirve el cristal templado de la Tab A7 Lite para la Tab A9?",
+      "answer": "En la mayoría de marcas sí, porque ambas comparten panel de 8,7 pulgadas (800 × 1340), ancho de 124,7 mm y cámara frontal centrada arriba. Solo verifica que el vidrio deje un mínimo margen perimetral para no sobresalir."
+    },
+    {
+      "question": "¿En qué se diferencian la Tab A9 (SM-X110) y la Tab A9+ (SM-X210)?",
+      "answer": "Cambian completamente de tamaño: la Galaxy Tab A9 mide 8,7 pulgadas (211,0 × 124,7 mm), mientras que la Tab A9+ sube a 11 pulgadas (257,1 × 168,7 mm). Confirma siempre tu código SM en el selector de compra."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-samsung-galaxy-tab-a9-plus",
+    "mejores-fundas-samsung-galaxy-tab-s9-fe",
+    "mejores-fundas-samsung-galaxy-tab-s10-plus-y-ultra",
+    "mejores-fundas-samsung-galaxy-tab-a9"
+  ]
+}

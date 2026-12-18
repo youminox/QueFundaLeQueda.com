@@ -1,0 +1,205 @@
+{
+  "id": 238,
+  "slug": "pegar-popsocket-en-funda-transparente-kindle",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fundas-kindle",
+  "title": "Dónde Pegar un PopSocket en tu Kindle sin Dañarlo",
+  "metaDescription": "Guía práctica sobre como poner popsocket en kindle. Respuesta directa con medidas exactas en milímetros, códigos de modelo y consejos para evitar errores.",
+  "primaryKeyword": "como poner popsocket en kindle",
+  "secondaryKeywords": [
+    "como poner popsocket en kindle guia",
+    "como poner popsocket en kindle medidas",
+    "compatibilidad como poner popsocket en kindle",
+    "evitar errores fundas kindle"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "Kindle Básico 11ª Gen/Matcha, Paperwhite 11ª Gen, Paperwhite 12ª Gen, Colorsoft y Kindle Scribe",
+    "modelCodes": "C2V2L3, RS23CV (Básico 11) · M2L3EK, M2L4EK (PW 11) · SA568B, SA569P (PW 12) · SA59CP (Colorsoft) · C4A6T4 (Scribe)",
+    "screenSize": "6.0\" / 6.8\" / 7.0\" / 10.2\"",
+    "dimensionsMm": "157.8×108.6×8.0 mm (Básico 11) · 174.2×124.6×8.1 mm (PW 11) · 176.7×127.6×7.8 mm (PW 12/Colorsoft)",
+    "keyAlert": "Nunca pegues el adhesivo directo al chasis del Kindle: usa una Clear Case de TPU y evita tapar la bobina Qi trasera en Signature Edition y Colorsoft."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-16",
+  "publishedAt": "2027-04-16",
+  "updatedAt": "2027-04-16",
+  "readTime": "6 min de lectura",
+  "wordCount": 1256,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para saber cómo poner un PopSocket en un Kindle sin dañar la carcasa ni bloquear la carga inalámbrica, pégalo siempre sobre una funda transparente de TPU (como la MoKo Clear Case) y nunca directo al plástico mate del lector. Coloca el centro de la base de 39 mm entre 48 y 60 mm desde el borde inferior, descentrado hacia tu mano dominante en pantallas de 6.8\" o 7.0\".",
+  "products": [
+    {
+      "name": "MoKo Clear Case Kindle Paperwhite / Básico",
+      "badge": "Base ideal para PopSocket",
+      "bestFor": "Lectores que personalizan su Kindle con pegatinas y buscan una base plana para el agarre",
+      "compatibility": "Tallas exactas para Kindle 11ª Gen (C2V2L3/RS23CV), Paperwhite 11 (M2L3EK) y PW 12 / Colorsoft (SA568B/SA59CP)",
+      "material": "TPU transparente flexible de 1.2–1.5 mm",
+      "weight": "40–50 g",
+      "priceRange": "10–15 € / $11–$16",
+      "keySpecs": [
+        "Grosor ligero de ~1.3 mm con esquinas reforzadas",
+        "Trasera lisa para adhesivos 3M o anillos MagSafe",
+        "Borde elevado de 1 mm alrededor del marco"
+      ],
+      "pros": [
+        "Protege el acabado mate del Kindle frente al pegamento",
+        "Permite cambiar pegatinas dentro sin despegar el grip",
+        "Recortes exactos para USB-C y botón de encendido"
+      ],
+      "cons": [
+        "Deja el frontal libre sin tapa",
+        "El TPU puede amarillear con el sol"
+      ],
+      "analysis": "La MoKo Clear Case actúa como capa protectora reemplazable: su trasera de TPU de 1.3 mm soporta PopSockets o anillos MagSafe mientras guardas pegatinas sueltas en el interior.",
+      "queryES": "MoKo Clear Case funda transparente Kindle Paperwhite",
+      "queryUS": "MoKo Clear Case Kindle Paperwhite 12th gen"
+    },
+    {
+      "name": "PopSockets PopGrip para MagSafe (con anillo adaptador)",
+      "badge": "Agarre magnético desmontable",
+      "bestFor": "Dueños de Paperwhite Signature Edition o Colorsoft que usan carga Qi o sleeves ajustadas",
+      "compatibility": "Cualquier Kindle con funda trasera lisa mediante el anillo adaptador magnético incluido",
+      "material": "Policarbonato, imanes de neodimio y acordeón TPU",
+      "weight": "18 g (7–7.7 mm plegado)",
+      "priceRange": "28–35 € / $29–$35",
+      "keySpecs": [
+        "Base circular de 39 mm acoplada por imán al anillo",
+        "Desmontable al instante para carga Qi o funda sleeve",
+        "Grosor plegado de ~7.5 mm (2.6 mm en versión Low-Pro)"
+      ],
+      "pros": [
+        "Compatible con bases de carga Qi en SA569P y SA59CP",
+        "Facilita guardar el Kindle plano en bolsas acolchadas",
+        "Tapa intercambiable sin despegar el soporte"
+      ],
+      "cons": [
+        "Precio superior al modelo adhesivo básico",
+        "El anillo metálico fijo mide ~58 mm"
+      ],
+      "analysis": "Combinado con una Clear Case, el PopSockets MagSafe resuelve el mayor límite del agarre fijo: puedes retirarlo en un segundo para cargar sin cables o deslizar el lector en una sleeve.",
+      "queryES": "PopSockets PopGrip MagSafe anillo adaptador",
+      "queryUS": "PopSockets PopGrip for MagSafe with adapter ring"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-pegar-popsocket-directo-al-kindle",
+      "heading": "Por qué nunca debes pegar un PopSocket directo en la trasera del Kindle",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común al buscar cómo poner un PopSocket en un Kindle es retirar el plástico del adhesivo 3M y pegarlo directo al eReader. Tanto el Paperwhite 11ª y 12ª generación como el Kindle Básico llevan un acabado mate suave que puede mancharse o pelarse si intentas despegarlo meses después.",
+        "Además, un agarre fijo de 7.5 mm de grosor impide usar fundas tipo libro o sleeves estrechas. Montarlo sobre una funda transparente de TPU como la MoKo Clear Case mantiene intacto el chasis y te permite cambiar de configuración en segundos."
+      ],
+      "bullets": [
+        "El adhesivo 3M alcanza su fuerza máxima a las 24 horas y puede dañar el recubrimiento mate.",
+        "Con una Clear Case, cualquier desgaste o residuo queda sobre una funda económica.",
+        "Coloca las pegatinas sin despegar su papel entre el Kindle y la funda, nunca bajo el PopSocket."
+      ]
+    },
+    {
+      "id": "medidas-exactas-segun-modelo-y-tamano-de-mano",
+      "heading": "Medidas exactas en milímetros para colocar el PopSocket según tu Kindle",
+      "level": 2,
+      "paragraphs": [
+        "El punto ideal varía según la anchura: un Kindle de 6 pulgadas mide 108.6 mm de ancho y un Paperwhite 12 sube a 127.6 mm. Si colocas el disco de 39 mm muy arriba, la parte inferior cabecea; si lo bajas demasiado, tropieza con el reborde del TPU y acaba despegándose.",
+        "En el Kindle Básico (C2V2L3 o RS23CV) centrarlo horizontalmente a ~54 mm suele resultar cómodo. En Paperwhite 11 (124.6 mm) y Paperwhite 12 o Colorsoft (127.6 mm), desplazarlo hacia tu mano dominante evita forzar el pulgar al pasar página."
+      ],
+      "table": {
+        "caption": "Distancias en milímetros desde los bordes de la funda al centro del PopSocket",
+        "headers": [
+          "Modelo Kindle y código",
+          "Medidas (mm)",
+          "Altura desde abajo",
+          "Posición lateral",
+          "Nota de compatibilidad"
+        ],
+        "rows": [
+          [
+            "Kindle Básico 11ª Gen / Matcha (C2V2L3 / RS23CV)",
+            "157.8 × 108.6 × 8.0",
+            "48–55 mm al centro",
+            "Centrado (~54 mm) o 40 mm del borde",
+            "Deja libre USB-C y botón inferior"
+          ],
+          [
+            "Paperwhite 11ª Gen (M2L3EK / M2L4EK)",
+            "174.2 × 124.6 × 8.1",
+            "52–58 mm al centro",
+            "42–48 mm desde el lateral dominante",
+            "M2L4EK incluye carga Qi trasera"
+          ],
+          [
+            "Paperwhite 12ª Gen y Colorsoft (SA568B / SA569P / SA59CP)",
+            "176.7 × 127.6 × 7.8",
+            "54–60 mm al centro",
+            "44–50 mm desde el lateral dominante",
+            "SA569P y SA59CP llevan bobina Qi central"
+          ],
+          [
+            "Kindle Scribe 2022 / 2024 (C4A6T4)",
+            "229.6 × 196.3 × 5.8",
+            "70–80 mm al centro",
+            "45–55 mm desde el bisel de agarre",
+            "Pesa 433 g: mejor doble agarre o folio"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "carga-inalambrica-qi-y-popsockets-magsafe",
+      "heading": "Carga inalámbrica Qi y modelos Signature Edition: ventaja del MagSafe",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los descuidos clave para evitar errores en fundas Kindle aparece en Paperwhite Signature Edition (M2L4EK, SA569P) y Kindle Colorsoft (SA59CP). Todos integran la bobina de carga inalámbrica Qi en el centro de la trasera.",
+        "Un PopSocket adhesivo fijo bloquea la base de inducción por sus 7.5 mm de altura. Con un PopSockets MagSafe sobre la MoKo Clear Case, retiras el agarre con un giro lateral para cargar sin cables, aunque conviene centrar el anillo metálico sobre la bobina o usar USB-C."
+      ],
+      "callout": {
+        "label": "Alineación con carga Qi",
+        "text": "Un anillo metálico descentrado sobre la bobina Qi puede generar calor durante la carga inalámbrica. Si cargas por base a diario, alinea el anillo en el centro geométrico o retira la Clear Case al cargar."
+      }
+    },
+    {
+      "id": "como-pegar-paso-a-paso-sin-que-se-despegue",
+      "heading": "Pasos para pegarlo en TPU sin burbujas ni despegues prematuros",
+      "level": 2,
+      "paragraphs": [
+        "El TPU flexible de las carcasas transparentes suele conservar aceites de las manos o restos de molde de fábrica. Si pegas la base directamente sin limpiar, las esquinas del disco de 39 mm pueden levantarse en pocos días.",
+        "Limpia el exterior de la MoKo Clear Case con alcohol isopropílico y espera dos minutos a que evapore. Prueba primero la postura sin quitar el protector del adhesivo, marca el contorno con cinta de pintor, presiona 30 segundos y deja curar 24 horas antes de tirar del agarre."
+      ]
+    },
+    {
+      "id": "alternativas-si-cambias-de-mano-o-usas-sleeve",
+      "heading": "Qué elegir si alternas de mano al leer o guardas el Kindle en sleeve",
+      "level": 2,
+      "paragraphs": [
+        "Quien busca medidas exactas sobre cómo poner un PopSocket en un Kindle suele dudar entre descentrarlo para leer con una mano en el metro o centrarlo para cambiar de postura en la cama. En un Paperwhite 12 (127.6 mm de ancho), un agarre centrado a 63.8 mm queda algo lejos para manos pequeñas; en ese caso rinde mejor una correa elástica diagonal o dos agarres simétricos.",
+        "Si transportas el eReader dentro de una bolsa acolchada estrecha, el formato MagSafe vuelve a ganar: quitas el pomo de 18 g en un segundo y el Kindle entra plano solo con el anillo fino de la funda."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede quitar un PopSocket de una funda transparente de Kindle sin romperla?",
+      "answer": "Sí. Con la funda quitada del Kindle, pasa hilo dental suavemente bajo la base con movimiento de sierra o templa ligeramente el TPU con aire tibio; después retira cualquier resto de adhesivo con alcohol isopropílico."
+    },
+    {
+      "question": "¿La posición centrada funciona igual en Kindle Paperwhite 12ª Gen que en Kindle Básico?",
+      "answer": "En el Kindle Básico (108.6 mm de ancho), centrarlo a 48–55 mm desde abajo resulta natural. En Paperwhite 12 o Colorsoft (127.6 mm), las manos medianas o pequeñas alcanzan mejor la pantalla si lo descentran a 44–50 mm del borde de su mano dominante."
+    },
+    {
+      "question": "¿Puedo meter pegatinas dentro de la MoKo Clear Case si llevo PopSocket?",
+      "answer": "Sí. Coloca las pegatinas sin retirar su lámina trasera entre el eReader y la funda transparente, y pega el PopSocket o el anillo MagSafe siempre por la cara exterior de la MoKo Clear Case."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-kindle-paperwhite-12-generacion-y-colorsoft",
+    "mejores-fundas-kindle-basico-11-generacion",
+    "mejores-fundas-kindle-scribe",
+    "mejores-fundas-cobak-y-ayotu-kindle"
+  ]
+}

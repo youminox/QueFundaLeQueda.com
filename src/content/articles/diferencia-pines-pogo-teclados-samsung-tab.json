@@ -1,0 +1,219 @@
+{
+  "id": 194,
+  "slug": "diferencia-pines-pogo-teclados-samsung-tab",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fundas-samsung-tab",
+  "title": "Pines Pogo Samsung Tab: Qué Teclados Son Iguales",
+  "metaDescription": "Guía práctica sobre pines pogo teclados samsung tab. Respuesta directa con medidas exactas en milímetros, códigos de modelo y consejos para evitar errores.",
+  "primaryKeyword": "pines pogo teclados samsung tab",
+  "secondaryKeywords": [
+    "pines pogo teclados samsung tab guia",
+    "pines pogo teclados samsung tab medidas",
+    "compatibilidad pines pogo teclados samsung tab",
+    "evitar errores fundas samsung tab"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "Galaxy Tab S7–S10+, S9 FE / S10 FE (3 pines POGO) · Tab S6 / S5e (4 pines) · Tab A9+ / S6 Lite (sin POGO)",
+    "modelCodes": "SM-T870, SM-X700, SM-X710, SM-X510, SM-X810, SM-X820, SM-X910, SM-X920 / Teclados EF-DT870, EF-DX715, EF-DX815, EF-DX915",
+    "screenSize": "10.9\" / 11\" / 12.4\" / 13.1\" / 14.6\"",
+    "dimensionsMm": "254.3×165.8×5.9–6.5 mm (11\" S9/FE) · 285.4×185.4×5.6–6.5 mm (12.4\" Plus) · 326.4×208.6×5.4–5.5 mm (14.6\" Ultra)",
+    "keyAlert": "Tener 3 pines POGO no garantiza compatibilidad total: cambian la talla, el grosor y el hueco de cámara entre Tab S7/S8 y Tab S9/S10; la Tab A9+ carece de pines."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-19",
+  "publishedAt": "2027-03-19",
+  "updatedAt": "2027-03-19",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Desde la Galaxy Tab S7 hasta las series Tab S9, S9 FE, S10+ y S10 Ultra, Samsung usa un conector inferior de 3 pines POGO que transmite energía y datos sin Bluetooth. Sin embargo, solo comparten teclado exactamente las tallas equivalentes con módulo de cámara compatible: Tab S9/S9 FE/S10 FE (11\", EF-DX715/725), Tab S9+/S9 FE+/S10+ (12.4\", EF-DX815/825) y Tab S9/S10 Ultra (14.6\", EF-DX915/925). La Tab S6 usa 4 pines y la Tab A9+ no lleva pines.",
+  "products": [
+    {
+      "name": "Samsung Book Cover Keyboard",
+      "badge": "Original POGO · 3 Pines",
+      "bestFor": "Escribir y usar Samsung DeX al instante sin cargar batería extra ni emparejar Bluetooth",
+      "compatibility": "Modelos dedicados por talla: EF-DX715/725 (11\"), EF-DX815/825 (12.4\" Plus) y EF-DX915/925 (14.6\" Ultra)",
+      "material": "Policarbonato rígido mate, imanes de neodimio y bisagra regulable trasera",
+      "weight": "~400–620 g según diagonal",
+      "priceRange": "139–349 € / $139–$349",
+      "keySpecs": [
+        "Conexión directa por 3 pines POGO sin batería propia",
+        "Diseño en dos piezas separables con atril trasero continuo y compartimento S Pen"
+      ],
+      "pros": [
+        "Latencia cero y activación automática de pantalla y modo DeX",
+        "Existe en versión con trackpad (EF-DXx15) y Slim sin trackpad (EF-DXx10)"
+      ],
+      "cons": [
+        "Precio oficial elevado y cantos laterales más expuestos",
+        "Incompatible con Tab A9+ o Tab S6 Lite al carecer de conector POGO"
+      ],
+      "analysis": "El Samsung Book Cover Keyboard aprovecha los 3 pines POGO inferiores para alimentarse directamente de la tablet, olvidándote de cables o emparejamientos. Elige la referencia exacta según tu talla: EF-DX715 para 11\", EF-DX815 para 12.4\" Plus y EF-DX915 para 14.6\" Ultra.",
+      "queryES": "Samsung Book Cover Keyboard Galaxy Tab español",
+      "queryUS": "Samsung Book Cover Keyboard Galaxy Tab"
+    },
+    {
+      "name": "Dexnor Keyboard",
+      "badge": "Alternativa Flotante Bluetooth",
+      "bestFor": "Trabajar sobre el regazo con brazo flotante en Tab S9, S9 FE, S8 o S10+ gastando menos",
+      "compatibility": "Versiones específicas para 11\" (S9/S9 FE/S7/S8) y 12.4\" (S9+/S9 FE+/S10+/S8+)",
+      "material": "Cuero vegano exterior, aleación de aluminio en bisagra y policarbonato",
+      "weight": "~680–950 g según talla",
+      "priceRange": "95–139 € / $99–$139",
+      "keySpecs": [
+        "No utiliza pines POGO: conecta por Bluetooth con batería recargable USB-C",
+        "Brazo magnético flotante con trackpad multitáctil y teclas retroiluminadas"
+      ],
+      "pros": [
+        "Estabilidad superior sobre las piernas frente al soporte trasero de Samsung",
+        "Mayor margen entre generaciones al no depender de contactos físicos POGO"
+      ],
+      "cons": [
+        "Peso elevado y necesidad de cargar el teclado por separado",
+        "Verifica distribución española con Ñ antes de comprar en Amazon"
+      ],
+      "analysis": "Aunque imita el acople magnético del teclado oficial, el Dexnor Keyboard prescinde de los 3 pines POGO y trabaja vía Bluetooth con batería propia. Eso le permite ofrecer soporte flotante tipo portátil y abarcar varias generaciones por talla, vigilando siempre el hueco de cámara.",
+      "queryES": "Dexnor teclado magnetico Galaxy Tab español",
+      "queryUS": "Dexnor Floating Keyboard Case Samsung Galaxy Tab"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funcionan-los-pines-pogo-en-samsung-galaxy-tab",
+      "heading": "Cómo funcionan los pines POGO de Samsung y qué generaciones los llevan",
+      "level": 2,
+      "paragraphs": [
+        "Los pines pogo teclados samsung tab son esos tres pequeños contactos metálicos dorados alineados junto a dos muescas guía en el canto largo inferior de las Galaxy Tab de gama alta. Mediante resortes internos, transmiten alimentación eléctrica y datos en paralelo en cuanto los imanes encajan la tablet sobre el teclado, sin necesidad de batería propia ni Bluetooth.",
+        "Esta arquitectura de 3 pines POGO debutó en la serie Galaxy Tab S7 (2020) y se ha mantenido en las generaciones S8, S9, S9 FE, S10+, S10 Ultra y S10 FE. Antes de 2020, modelos como la Galaxy Tab S6 (SM-T860) y la Tab S5e usaban un conector de 4 pines totalmente incompatible; mientras que las económicas Tab A9+ y Tab S6 Lite directamente eliminan los pines POGO."
+      ],
+      "bullets": [
+        "3 pines POGO (2020–actualidad): Tab S7, S7+, S7 FE, S8, S8+, S8 Ultra, S9, S9+, S9 Ultra, S9 FE, S9 FE+, S10+, S10 Ultra, S10 FE y S10 FE+.",
+        "4 pines POGO (incompatibles): Galaxy Tab S6 (10.5\") y Galaxy Tab S5e.",
+        "Sin pines POGO (solo Bluetooth): Galaxy Tab A9+, Tab A9, Tab A8 y todas las Tab S6 Lite."
+      ]
+    },
+    {
+      "id": "tabla-medidas-codigos-y-teclados-compatibles",
+      "heading": "Tabla de medidas exactas en milímetros, códigos y teclados POGO iguales",
+      "level": 2,
+      "paragraphs": [
+        "Que dos tablets compartan 3 pines POGO no significa que puedas intercambiar sus fundas teclado sin problemas. La compatibilidad real depende de tres factores físicos: el ancho total del chasis en milímetros, la altura de la cámara trasera (que impide cerrar la tapa trasera entre generaciones antiguas y nuevas) y el grosor.",
+        "En esta tabla puedes comprobar de un vistazo las dimensiones oficiales en milímetros y qué referencias de Samsung Book Cover Keyboard (tanto la versión con trackpad como la Slim) coinciden entre sí:"
+      ],
+      "table": {
+        "caption": "Compatibilidad física y electrónica de pines POGO por familia Galaxy Tab",
+        "headers": [
+          "Familia y modelos (Wi-Fi)",
+          "Medidas exactas (mm)",
+          "Pines POGO",
+          "Teclado Samsung compatible",
+          "Cruce entre generaciones"
+        ],
+        "rows": [
+          [
+            "Tab S7 / S8 11\" (SM-T870, SM-X700)",
+            "253.8 × 165.3 × 6.3 mm",
+            "3 pines",
+            "EF-DT870 / EF-DT630 (Slim)",
+            "Solo entre S7 y S8 (cámara plana)"
+          ],
+          [
+            "Tab S9 / S9 FE / S10 FE 11\" (SM-X710, SM-X510)",
+            "254.3 × 165.8 × 5.9–6.5 mm",
+            "3 pines",
+            "EF-DX715, EF-DX725 / EF-DX710 (Slim)",
+            "Comparten teclado S9, S9 FE y S10 FE (ojo grosor 6.5 mm)"
+          ],
+          [
+            "Tab S7+ / S7 FE / S8+ 12.4\" (SM-T970, SM-X800)",
+            "285.0 × 185.0 × 5.7–6.3 mm",
+            "3 pines",
+            "EF-DT970 / EF-DT730 (Slim)",
+            "Entre sí; en S9+ choca el módulo de cámara"
+          ],
+          [
+            "Tab S9+ / S9 FE+ / S10+ 12.4\" (SM-X810, SM-X610, SM-X820)",
+            "285.4 × 185.4 × 5.6–6.5 mm",
+            "3 pines",
+            "EF-DX815, EF-DX825 / EF-DX810 (Slim)",
+            "Plena entre S9+, S9 FE+ y S10+ (y S8+ sin tapa ajustada)"
+          ],
+          [
+            "Tab S8 / S9 / S10 Ultra 14.6\" (SM-X900, SM-X910, SM-X920)",
+            "326.4 × 208.6 × 5.4–5.5 mm",
+            "3 pines",
+            "EF-DX915, EF-DX925 / EF-DX910 (Slim)",
+            "Plena entre S9 Ultra y S10 Ultra"
+          ],
+          [
+            "Tab S10 FE+ 13.1\" vs Tab A9+ 11\" (SM-X210)",
+            "300+ mm (S10 FE+) / 257.1 × 168.7 × 6.9 mm (A9+)",
+            "3 pines (FE+) / Sin pines (A9+)",
+            "EF-DX625 (FE+) / Solo Bluetooth (A9+)",
+            "Ningún cruce: nueva talla 13.1\" en FE+ y sin POGO en A9+"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-teclados-s7-s8-no-encajan-bien-en-s9-y-s10",
+      "heading": "Por qué un teclado de Tab S7/S8 falla físicamente en Tab S9 aunque tenga 3 pines",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios prueban un teclado EF-DT870 de Galaxy Tab S7/S8 en una Tab S9 (SM-X710) y comprueban que la parte inferior imanta y escribe, pero la funda no cierra bien. El culpable no está en los pines POGO ni en el protocolo eléctrico, sino en dos cambios mecánicos introducidos en 2023.",
+        "Por un lado, la Tab S9 pasó de 253.8 × 165.3 mm a 254.3 × 165.8 mm y sustituyó el módulo plano de cámara por lentes circulares más grandes y salientes. Por otro, Samsung desplazó ligeramente los imanes traseros y añadió en la S9 FE (6.5 mm) seis décimas más de grosor que en la S9 AMOLED (5.9 mm), de modo que la pieza trasera del S7/S8 queda desalineada frente a las cámaras."
+      ],
+      "callout": {
+        "label": "Diferencia entre Slim y Trackpad",
+        "text": "Los teclados Slim de una sola pieza (EF-DX710, EF-DX810) envuelven todo el lomo y son aún más sensibles al grosor exacto que los modelos de dos piezas con atril independiente (EF-DX715, EF-DX815)."
+      }
+    },
+    {
+      "id": "teclados-s9-fe-s10-fe-y-el-salto-de-s10-fe-plus",
+      "heading": "Qué pasa con las Galaxy Tab S9 FE, S10 FE y el cambio de talla en S10 FE+",
+      "level": 2,
+      "paragraphs": [
+        "En la gama media con S Pen hay una buena noticia y una trampa importante. La Galaxy Tab S9 (11\", SM-X710), la Tab S9 FE (10.9\", SM-X510) y la Tab S10 FE (11\") mantienen el chasis de 254.3 × 165.8 mm, por lo que comparten los teclados oficiales EF-DX715 y EF-DX725 (este último añade la tecla dedicada de Galaxy AI).",
+        "Sin embargo, no ocurre lo mismo en la diagonal grande de la serie FE. Mientras la Tab S9 FE+ (SM-X610) conservaba las medidas de 12.4 pulgadas (285.4 × 185.4 mm) compatibles con la Tab S9+ y S10+, la nueva Tab S10 FE+ da el salto a una pantalla de 13.1 pulgadas y requiere su propio teclado dedicado (serie EF-DX625), incompatible con fundas anteriores."
+      ]
+    },
+    {
+      "id": "teclados-pogo-vs-teclados-magneticos-bluetooth",
+      "heading": "Teclados oficiales por POGO frente a fundas magnéticas Bluetooth de terceros",
+      "level": 2,
+      "paragraphs": [
+        "Fuera del catálogo oficial de Samsung, casi ningún fabricante usa el conector POGO de 3 pines por cuestiones de licencia y tolerancias mecánicas. Marcas populares en Amazon como Dexnor o Logitech en sus líneas Bluetooth aprovechan imanes traseros para sujetar la tablet en voladizo, pero transmiten las pulsaciones de forma inalámbrica mediante Bluetooth y batería USB-C.",
+        "Esto explica por qué una funda teclado Dexnor para 11 pulgadas suele anunciarse simultáneamente para Tab S9, S9 FE, S8 y S7 mediante un recorte de cámara más amplio: al no depender del encaje milimétrico de los 3 pines inferiores, admite pequeñas variaciones de grosor sin perder la conexión."
+      ],
+      "bullets": [
+        "Elige POGO oficial (EF-DX...) si buscas peso mínimo, cero carga adicional y respuesta inmediata.",
+        "Elige Bluetooth flotante (Dexnor) si quieres bisagra rígida para el regazo y ahorro frente al oficial."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve el teclado de la Samsung Galaxy Tab S9 en la Tab S9 FE y en la S10 FE?",
+      "answer": "Sí. Los tres modelos comparten la huella externa de 254.3 × 165.8 mm y la posición exacta de los 3 pines POGO, por lo que los teclados oficiales EF-DX715, EF-DX725 y EF-DX710 funcionan entre ellos. Solo vigila que en la S9 FE (6.5 mm) la carcasa trasera sea oficial multiposición y no un molde rígido exclusivo para los 5.9 mm de la S9."
+    },
+    {
+      "question": "¿Tiene pines POGO la Samsung Galaxy Tab A9+ para poner teclado oficial?",
+      "answer": "No. La Galaxy Tab A9+ (SM-X210 / SM-X216B, 257.1 × 168.7 × 6.9 mm) carece de conector POGO en el marco inferior. Ningún Book Cover Keyboard de la gama Tab S encajará ni enviará pulsaciones en ella; necesitas obligatoriamente un teclado Bluetooth."
+    },
+    {
+      "question": "¿Qué diferencia hay entre los teclados EF-DX715/815/915 y los EF-DX725/825/925?",
+      "answer": "Comparten las mismas medidas físicas, imanes y pines POGO de 3 contactos dentro de cada talla (11\", 12.4\" Plus y 14.6\" Ultra). La serie terminada en 25 (lanzada junto a la generación Tab S10) sustituye una tecla secundaria por el botón dedicado de Galaxy AI manteniendo retrocompatibilidad con la serie Tab S9."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-samsung-galaxy-tab-a9-plus",
+    "mejores-fundas-samsung-galaxy-tab-s9-fe",
+    "mejores-fundas-samsung-galaxy-tab-s10-plus-y-ultra",
+    "samsung-book-cover-keyboard-vs-dexnor"
+  ],
+  "wordCount": 1573,
+  "readTime": "8 min de lectura"
+}

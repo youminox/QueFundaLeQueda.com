@@ -1,0 +1,206 @@
+{
+  "id": 89,
+  "slug": "por-que-fundas-ipad-pro-anterior-no-sirven-m4",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fundas-ipad",
+  "title": "Por Qué las Fundas del iPad Pro No Sirven en el M4",
+  "metaDescription": "Guía práctica sobre fundas ipad pro anteriores no sirven m4. Respuesta directa con medidas exactas en milímetros, códigos de modelo y consejos para.",
+  "primaryKeyword": "fundas ipad pro anteriores no sirven m4",
+  "secondaryKeywords": [
+    "fundas ipad pro anteriores no sirven m4 guia",
+    "fundas ipad pro anteriores no sirven m4 medidas",
+    "compatibilidad fundas ipad pro anteriores no sirven m4",
+    "evitar errores fundas ipad"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "iPad Pro 11\" y 13\" (M4, 2024) vs iPad Pro 11\" y 12.9\" (2018–2022)",
+    "modelCodes": "A2836, A2837, A3006 / A2925, A2926, A3007 vs A2759, A2435, A2436, A2764",
+    "screenSize": "11\" / 13\" (M4) vs 11\" / 12.9\" (M1/M2)",
+    "dimensionsMm": "249.7 × 177.5 × 5.3 mm (11\" M4) | 281.6 × 215.5 × 5.1 mm (13\" M4)",
+    "keyAlert": "Ninguna funda ni teclado de iPad Pro 2018–2022 sirve en los M4: cambian milímetros, matriz magnética, cámara horizontal y Smart Connector."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-13",
+  "publishedAt": "2027-01-13",
+  "updatedAt": "2027-01-13",
+  "readTime": "8 min de lectura",
+  "wordCount": 1563,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las fundas de iPad Pro anteriores no sirven en el M4 porque Apple rediseñó por completo el chasis de 2024. El 11\" M4 baja a 5,3 mm de grosor (frente a 5,9 mm) y crece a 249,7 × 177,5 mm, mientras el 13\" M4 mide 281,6 × 215,5 × 5,1 mm frente a los 6,4 mm del 12,9\". Además cambian los imanes, la cámara frontal horizontal, el módulo trasero y el Smart Connector.",
+  "products": [
+    {
+      "name": "Pitaka MagEZ Folio 2 para iPad Pro M4",
+      "badge": "Magnética ultraligera M4",
+      "bestFor": "Quienes buscan una funda fina con imanes recalibrados para M4 y soporte vertical y horizontal",
+      "compatibility": "Versiones exclusivas iPad Pro 11\" M4 (A2836/A2837) e iPad Pro 13\" M4 (A2925/A2926)",
+      "material": "Cuero sintético PU, placa de fibra de vidrio y forro de microfibra",
+      "weight": "240 g (11\" M4) / 325 g (13\" M4)",
+      "priceRange": "55–65 € / $55–$65",
+      "keySpecs": [
+        "Matriz magnética exclusiva para el chasis M4",
+        "Cuatro ángulos de apoyo en horizontal y vertical",
+        "Correa magnética oculta para Apple Pencil Pro"
+      ],
+      "pros": [
+        "Alineación magnética firme pese a los 5,1–5,3 mm del chasis",
+        "Sujeta el Apple Pencil Pro sin tapar su zona de carga"
+      ],
+      "cons": [
+        "Los bordes quedan expuestos ante caídas laterales",
+        "No sirve para generaciones M1 o M2 anteriores"
+      ],
+      "analysis": "La Pitaka MagEZ Folio 2 ilustra bien por qué necesitas molde específico para M4: su placa interna respeta la nueva distribución de imanes y evita el contorno del módulo de cámara trasero, logrando cuatro posiciones estables sin añadir grosor excesivo.",
+      "queryES": "Pitaka MagEZ Folio 2 iPad Pro M4",
+      "queryUS": "Pitaka MagEZ Folio 2 iPad Pro M4"
+    },
+    {
+      "name": "Spigen Rugged Armor Pro para iPad Pro M4",
+      "badge": "Protección envolvente M4",
+      "bestFor": "Usuarios que quieren carcasa antigolpes con tapa frontal y soporte seguro para Apple Pencil Pro",
+      "compatibility": "Modelos dedicados para iPad Pro 11\" M4 (A2836) e iPad Pro 13\" M4 (A2925)",
+      "material": "TPU flexible con tecnología Air Cushion y tapa de poliuretano con acabado carbono",
+      "weight": "330 g (11\" M4) / 442 g (13\" M4)",
+      "priceRange": "45–60 € / $45–$60",
+      "keySpecs": [
+        "Molde ceñido a 5,1 mm y 5,3 mm sin holguras",
+        "Compatible con carga magnética del Apple Pencil Pro",
+        "Recortes exactos para los 4 altavoces y módulo único"
+      ],
+      "pros": [
+        "Absorbe impactos en las cuatro esquinas y protege la pantalla",
+        "Cierre magnético con soporte plegable integrado"
+      ],
+      "cons": [
+        "Aumenta bastante el grosor respecto a llevar el M4 desnudo",
+        "Incompatible con Magic Keyboard sin retirar la funda"
+      ],
+      "analysis": "La Spigen Rugged Armor Pro para iPad Pro M4 sustituye los antiguos moldes de 5,9 y 6,4 mm por una cuna de TPU mucho más estrecha. Así impide que el M4 baile dentro del estuche y libera la nueva posición de la cámara horizontal.",
+      "queryES": "Spigen Rugged Armor Pro iPad Pro M4",
+      "queryUS": "Spigen Rugged Armor Pro iPad Pro M4"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cambio-de-medidas-y-grosor-m4",
+      "heading": "Diferencias exactas en milímetros entre iPad Pro M4 y modelos anteriores",
+      "level": 2,
+      "paragraphs": [
+        "El motivo más evidente por el que las fundas ipad pro anteriores no sirven m4 está en la regla. Entre 2018 y 2022, Apple mantuvo unas cotas casi idénticas en sus modelos de 11 y 12,9 pulgadas, lo que permitía reutilizar carcasas y protectores durante cuatro generaciones. Con el salto a la pantalla Tandem OLED en 2024, el fabricante rehízo la carcasa de aluminio desde cero para convertirla en su dispositivo más delgado.",
+        "En el modelo de 11 pulgadas M4 (A2836, A2837 y A3006), el grosor cae de 5,9 mm a 5,3 mm, pero además el chasis crece 2,1 mm de alto y se estrecha 1 mm de ancho. Una funda rígida de M1 o M2 ni siquiera cierra sobre el marco; y una de silicona queda deformada o suelta. En el formato grande ocurre lo mismo: el 13 pulgadas M4 (A2925, A2926 y A3007) pasa de 6,4 mm a 5,1 mm y suma 1 mm de alto y 0,6 mm de ancho frente al 12,9 pulgadas M2."
+      ],
+      "table": {
+        "caption": "Comparativa física de iPad Pro M4 (2024) frente a iPad Pro M1/M2 (2021–2022)",
+        "headers": [
+          "Modelo",
+          "Códigos A",
+          "Dimensiones (mm)",
+          "Cámara frontal y trasera",
+          "Compatibilidad de funda"
+        ],
+        "rows": [
+          [
+            "iPad Pro 11\" M4 (2024)",
+            "A2836, A2837, A3006",
+            "249.7 × 177.5 × 5.3",
+            "Frontal horizontal / 1 trasera 12 MP",
+            "Solo fundas etiquetadas M4 11\""
+          ],
+          [
+            "iPad Pro 11\" M1/M2 (2021–2022)",
+            "A2377, A2759, A2435",
+            "247.6 × 178.5 × 5.9",
+            "Frontal vertical / 2 traseras + LiDAR",
+            "Incompatibles con M4 (más grueso y corto)"
+          ],
+          [
+            "iPad Pro 13\" M4 (2024)",
+            "A2925, A2926, A3007",
+            "281.6 × 215.5 × 5.1",
+            "Frontal horizontal / 1 trasera 12 MP",
+            "Solo fundas etiquetadas M4 13\""
+          ],
+          [
+            "iPad Pro 12.9\" M1/M2 (2021–2022)",
+            "A2378, A2436, A2764",
+            "280.6 × 214.9 × 6.4",
+            "Frontal vertical / 2 traseras + LiDAR",
+            "Incompatibles con M4 (1,3 mm más grueso)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "matriz-magnetica-y-fundas-folio",
+      "heading": "Por qué tampoco encajan las fundas magnéticas sin bordes",
+      "level": 2,
+      "paragraphs": [
+        "Quien piensa en usar un Smart Folio antiguo sobre el nuevo modelo porque no tiene marco de plástico se encuentra con otro muro: la distribución interna de imanes cambió por completo. Apple recolocó los puntos de polaridad en la trasera para sostener un cuerpo más fino y hacer hueco a los componentes desplazados en el borde largo.",
+        "Al apoyar una funda magnética de iPad Pro M1 o M2 sobre un M4, algunos imanes se repelen y otros quedan desplazados varios milímetros. El resultado es una sujeción inestable donde la tableta puede deslizarse y caer al levantarla por la tapa, además de fallar el encendido y apagado automático al cerrar la cubierta."
+      ],
+      "callout": {
+        "label": "Ojo con los soportes magnéticos de escritorio",
+        "text": "Los brazos y peanas magnéticas flotantes diseñados para iPad Pro 11\" o 12,9\" M1/M2 tampoco alinean con la placa trasera del M4; comprueba siempre que el anuncio mencione explícitamente los códigos A2836 o A2925."
+      }
+    },
+    {
+      "id": "camara-horizontal-microfonos-y-modulo-trasero",
+      "heading": "Cámara horizontal, módulo trasero y rejillas de sonido",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los cambios más prácticos del M4 está en el marco delantero: la cámara TrueDepth y los sensores de Face ID pasaron del borde corto superior al borde largo horizontal. Esto obliga a que cualquier carcasa o lámina protectora de pantalla deje libre esa zona central en apaisado; una mica o funda antigua tapa los sensores infrarrojos o bloquea el encuadre en videollamadas.",
+        "En la parte trasera desaparece la segunda lente ultra gran angular, quedando una cámara gran angular de 12 MP junto al escáner LiDAR y el flash True Tone adaptativo. Además, el conjunto pasa de cinco micrófonos en los M2 a cuatro en los M4, y el fresado de los cuatro altavoces cambia ligeramente de patrón, por lo que una carcasa previa puede amortiguar el sonido o dejar holguras feas alrededor de la isla óptica."
+      ],
+      "bullets": [
+        "Face ID en el borde largo: los cristales templados previos sin recorte superior horizontal cubren los sensores o distorsionan la cámara.",
+        "Módulo trasero actualizado: aunque la isla conserva forma cuadrada, el espesor de 5,1 a 5,3 mm altera el relieve protector del bisel."
+      ]
+    },
+    {
+      "id": "apple-pencil-pro-y-smart-connector",
+      "heading": "Apple Pencil Pro y desplazamiento del Smart Connector",
+      "level": 2,
+      "paragraphs": [
+        "La mudanza de la cámara frontal al lateral largo tuvo un efecto dominó directo sobre la bobina de carga inductiva del lápiz. Para hacer sitio al módulo TrueDepth en ese mismo borde, Apple reubicó los imanes y la electrónica de carga del nuevo Apple Pencil Pro. Por eso un Apple Pencil de 2.ª generación ni se acopla ni carga en el M4, y las fundas con ranura lateral pensadas para modelos anteriores desalinean el encaje o estorban al cargar el lápiz.",
+        "Lo mismo ocurre con el Smart Connector de tres pines en la espalda del chasis. Aunque mantiene su función eléctrica de datos y alimentación sin batería ni Bluetooth, su posición exacta y los imanes de anclaje cambiaron respecto a los modelos de 2018–2022. Por tanto, un Magic Keyboard o una Logitech Combo Touch de generación M2 no conectan ni cierran con un iPad Pro M4."
+      ]
+    },
+    {
+      "id": "como-evitar-errores-al-comprar-funda-ipad-pro-m4",
+      "heading": "Cómo verificar que compras una funda compatible con tu iPad Pro",
+      "level": 2,
+      "paragraphs": [
+        "Antes de añadir una funda o teclado al carrito en Amazon, olvídate de buscar solo por «iPad Pro 11» o «iPad Pro 13». Muchos vendedores siguen titulando anuncios con listas confusas que mezclan generaciones. La regla fiable consiste en mirar el reverso de tu tablet o entrar en Ajustes > General > Información y tocar sobre el número de modelo hasta ver el código A de cuatro cifras.",
+        "Si el identificador es A2836, A2837 o A3006 (11 pulgadas) o bien A2925, A2926 o A3007 (13 pulgadas), filtra únicamente accesorios marcados como «iPad Pro M4 (2024)» o «7.ª generación». Si en cambio ves A2759, A2435, A2436 o A2764, tienes un M2 y cualquier funda M4 te quedará grande y suelta."
+      ],
+      "bullets": [
+        "Comprueba el código A antes de pedir funda, teclado o cristal templado.",
+        "Desconfía de anuncios genéricos que prometen compatibilidad simultánea con M2 y M4: físicamente es imposible."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve una funda de iPad Pro 11 M2 en un iPad Pro 11 M4?",
+      "answer": "No. Aunque ambos comparten diagonal de 11 pulgadas, el M4 mide 249,7 × 177,5 × 5,3 mm frente a los 247,6 × 178,5 × 5,9 mm del M2. Es más alto, más estrecho y 0,6 mm más fino, además de cambiar la cámara frontal al borde horizontal y reubicar imanes, botones y Smart Connector."
+    },
+    {
+      "question": "¿Puedo usar mi antiguo Magic Keyboard con el iPad Pro M4?",
+      "answer": "No es compatible. Apple modificó el grosor del chasis, desplazó el Smart Connector de tres pines y reorganizó la matriz magnética trasera. Al intentar acoplar un Magic Keyboard de 2020–2022 en un M4, los pines no hacen contacto fiable y la tapa no cierra sobre la pantalla."
+    },
+    {
+      "question": "¿Qué pasa si pongo una funda de iPad Pro 12,9 pulgadas en el de 13 pulgadas M4?",
+      "answer": "Tampoco encaja. El iPad Pro de 13\" M4 mide 281,6 × 215,5 × 5,1 mm, es decir, 1 mm más alto, 0,6 mm más ancho y 1,3 mm más delgado que el 12,9\" M2 (280,6 × 214,9 × 6,4 mm). Una carcasa rígida no entra y una magnética queda descentrada y con riesgo de caída."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-ipad-10-y-11-generacion-a16",
+    "mejores-fundas-ipad-air-11-m2-m3",
+    "mejores-fundas-ipad-pro-11-y-13-m4",
+    "logitech-combo-touch-ipad-analisis-opiniones"
+  ]
+}

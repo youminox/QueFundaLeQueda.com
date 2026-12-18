@@ -1,0 +1,243 @@
+{
+  "id": 31,
+  "slug": "como-identificar-modelo-lenovo-tab-codigo-tb",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fundas-lenovo-huawei",
+  "title": "Cómo Identificar tu Lenovo Tab por Código TB",
+  "metaDescription": "Guía práctica sobre como saber modelo lenovo tab tb. Respuesta directa con medidas exactas en milímetros, códigos de modelo y consejos para evitar errores.",
+  "primaryKeyword": "como saber modelo lenovo tab tb",
+  "secondaryKeywords": [
+    "como saber modelo lenovo tab tb guia",
+    "como saber modelo lenovo tab tb medidas",
+    "compatibilidad como saber modelo lenovo tab tb",
+    "evitar errores fundas lenovo huawei"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "Lenovo Tab M9, M10 (HD/FHD/Gen 3), M10 Plus (2ª/3ª Gen), M11, K11, P11 (Gen 1/2) y P12",
+    "modelCodes": "TB310FU, TB-X306F, TB328FU, TB-X606F, TB125FU, TB128FU, TB330FU, TB350FU, TB370FU",
+    "screenSize": "9.0\" / 10.1\" / 10.3\" / 10.61\" / 11.0\" / 11.5\" / 12.7\"",
+    "dimensionsMm": "Desde 215,4 × 136,8 mm (M9) hasta 293,4 × 190,8 mm (P12)",
+    "keyAlert": "Busca el código TB de hardware (como TB330FU o TB125FU), nunca la referencia comercial ZA: dos Lenovo de 10\" u 11\" cambian medidas y botones."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-18",
+  "publishedAt": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "wordCount": 1257,
+  "readTime": "6 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para saber qué modelo de Lenovo Tab tienes, entra en Ajustes > Sistema > Información de la tablet (o Acerca de la tablet) y mira «Modelo»: ahí aparece el código TB exacto, como TB330FU o TB125FU. También está grabado en la parte trasera inferior y en la caja junto al código ZA. Confirmar ese código TB y sus milímetros evita comprar fundas incompatibles.",
+  "products": [
+    {
+      "name": "Fintie Hybrid Slim para Lenovo Tab M11 (TB330FU / TB330XU)",
+      "badge": "Ajuste exacto Tab M11",
+      "bestFor": "Quienes confirmaron el código TB330FU o TB330XU",
+      "compatibility": "Lenovo Tab M11 (TB330FU / TB330XU) y Tab K11 LTE",
+      "material": "Borde de TPU, trasera transparente de PC y tapa PU",
+      "weight": "265 g",
+      "priceRange": "15–22 € / $16–$24",
+      "keySpecs": [
+        "Encendido automático magnético",
+        "Ranura para Lenovo Tab Pen",
+        "Soporte plegable en dos ángulos"
+      ],
+      "pros": [
+        "Esquinas protegidas con TPU",
+        "Recortes exactos de altavoces"
+      ],
+      "cons": [
+        "Trasera transparente marca huellas",
+        "No sirve en M10 Plus ni P11"
+      ],
+      "analysis": "La Fintie Hybrid Slim ilustra por qué debes confirmar tu código TB antes de pedir. Moldeada solo para los 255,26 × 166,31 mm de los códigos TB330FU y TB330XU, su marco de TPU y hueco para lápiz encajan sin tapar sensores ni forzar botones.",
+      "queryES": "Fintie funda Lenovo Tab M11 TB330FU",
+      "queryUS": "Fintie case Lenovo Tab M11 TB330FU"
+    },
+    {
+      "name": "ProCase Smart Cover para Lenovo Tab M10 Plus 3ª Gen (TB125FU / TB128FU)",
+      "badge": "Ultrafina 10,61\"",
+      "bestFor": "Códigos TB125FU, TB128FU o TB128XU que priorizan ligereza",
+      "compatibility": "Lenovo Tab M10 Plus 3ª Gen: TB125FU, TB128FU, TB128XU",
+      "material": "Policarbonato trasero mate y tapa de cuero sintético PU",
+      "weight": "215 g",
+      "priceRange": "13–19 € / $14–$20",
+      "keySpecs": [
+        "Perfil fino acorde a los 7,45 mm",
+        "Cierre magnético reposo/activación",
+        "Tapa plegable en tres pliegues"
+      ],
+      "pros": [
+        "Acabado mate que evita huellas",
+        "Muy ligera para mochilas"
+      ],
+      "cons": [
+        "Amortiguación justa en esquinas",
+        "Sin presilla para lápiz óptico"
+      ],
+      "analysis": "ProCase fabrica esta carcasa rígida únicamente para los chasis TB125FU y TB128FU de 251,2 × 158,8 mm. Al no ser elástica, no tolera errores de generación: si tienes un TB-X606F de 2ª generación o un TB330FU de Tab M11, no cerrará en las esquinas.",
+      "queryES": "ProCase funda Lenovo Tab M10 Plus 3 gen TB125FU",
+      "queryUS": "ProCase case Lenovo Tab M10 Plus 3rd Gen TB125FU"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ver-codigo-tb-en-ajustes-android",
+      "heading": "Cómo ver el código TB en Ajustes de Android paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Si la tablet enciende con normalidad, entrar en los ajustes del sistema es la vía más fiable para resolver como saber modelo lenovo tab tb. Las tiendas suelen agrupar generaciones distintas bajo nombres comerciales casi idénticos como «Tab M10» o «Tab P11», pero cada revisión cambia milímetros, altavoces y ubicación de la cámara.",
+        "Aunque el menú varía levemente según la versión de Android o ZUI, la ruta es directa: abre Ajustes, baja al final del panel y entra en «Sistema» o «Información de la tablet». En el campo «Modelo» verás la clave técnica que empieza por TB (por ejemplo, TB330FU, TB125FU o TB-X606F)."
+      ],
+      "bullets": [
+        "Entra en Ajustes > Sistema > Información de la tablet.",
+        "Lee el campo «Modelo» y anota el código TB completo.",
+        "Fíjate en las letras finales (FU o XU) para distinguir Wi-Fi de LTE."
+      ]
+    },
+    {
+      "id": "etiqueta-trasera-caja-y-diferencia-codigo-za",
+      "heading": "Dónde leer el código TB en carcasa y caja, y diferencia con ZA",
+      "level": 2,
+      "paragraphs": [
+        "Si la pantalla no enciende o está dañada, busca el código grabado en el borde inferior de la trasera, bajo el logotipo de Lenovo o junto al marcado CE. En chasis metálicos viene serigrafiado con láser en letra diminuta, por lo que conviene hacer una foto con zoom para leer bien «Model: TB...».",
+        "En la pegatina de la caja o factura verás otra referencia que empieza por ZA (como ZADA0023ES): ese es el código comercial o Machine Type (SKU) que define color, memoria y país. Para comprar fundas y cristales templados, la referencia válida es siempre el código TB de hardware."
+      ],
+      "callout": {
+        "label": "Si solo tienes el código ZA",
+        "text": "Introduce el código ZA (como ZADA o ZAAJ) o el número de serie S/N en la web oficial de soporte Lenovo para ver al instante su código TB exacto."
+      }
+    },
+    {
+      "id": "tabla-codigos-tb-y-medidas-lenovo-tab",
+      "heading": "Tabla maestra de códigos TB y medidas exactas en milímetros",
+      "level": 2,
+      "paragraphs": [
+        "En el catálogo Lenovo conviven diagonales muy próximas —10,1, 10,3, 10,61 y 11 pulgadas— cuyas dimensiones cambian en cada generación. Apenas tres milímetros de diferencia bastan para que una funda rígida presione el cristal o tape el micrófono.",
+        "Contrasta tu código TB con las dimensiones oficiales de la tabla inferior antes de hacer un pedido. Ten en cuenta que los modelos antiguos llevan guion (TB-X606F) y los recientes suelen prescindir de él (TB330FU o TB370FU)."
+      ],
+      "table": {
+        "caption": "Códigos TB de Lenovo Tab, pantalla y dimensiones oficiales en mm",
+        "headers": [
+          "Modelo comercial",
+          "Código TB (Wi-Fi / LTE)",
+          "Pantalla",
+          "Medidas (mm)"
+        ],
+        "rows": [
+          [
+            "Lenovo Tab M9",
+            "TB310FU / TB310XU",
+            "9,0\"",
+            "215,43 × 136,76 × 7,99"
+          ],
+          [
+            "Lenovo Tab M10 HD (2ª Gen)",
+            "TB-X306F / TB-X306X",
+            "10,1\"",
+            "241,54 × 149,38 × 8,25"
+          ],
+          [
+            "Lenovo Tab M10 (3ª Gen)",
+            "TB328FU / TB328XU",
+            "10,1\"",
+            "239,84 × 158,62 × 8,5"
+          ],
+          [
+            "Lenovo Tab M10 FHD Plus (2ª Gen)",
+            "TB-X606F / TB-X606X",
+            "10,3\"",
+            "244,2 × 153,3 × 8,15"
+          ],
+          [
+            "Lenovo Tab M10 Plus (3ª Gen)",
+            "TB125FU / TB128FU / TB128XU",
+            "10,61\"",
+            "251,2 × 158,8 × 7,45"
+          ],
+          [
+            "Lenovo Tab M11 / K11",
+            "TB330FU / TB330XU",
+            "11,0\"",
+            "255,26 × 166,31 × 7,15"
+          ],
+          [
+            "Lenovo Tab P11 / P11 Plus",
+            "TB-J606F / TB-J616F",
+            "11,0\"",
+            "258,4 × 163,0 × 7,5"
+          ],
+          [
+            "Lenovo Tab P11 (2ª Gen)",
+            "TB350FU / TB350XU",
+            "11,5\"",
+            "269,1 × 169,4 × 7,4"
+          ],
+          [
+            "Lenovo Tab P12",
+            "TB370FU",
+            "12,7\"",
+            "293,37 × 190,76 × 6,9"
+          ],
+          [
+            "Lenovo Tab P12 Pro",
+            "TB-Q706F",
+            "12,6\"",
+            "285,61 × 184,53 × 5,63"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "errores-comunes-variantes-wifi-lte-y-generaciones",
+      "heading": "Errores frecuentes entre generaciones, versiones LTE y modelos similares",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más repetido ocurre entre la Tab M10 3ª Gen (TB328FU, 10,1\") y la Tab M10 Plus 3ª Gen (TB125FU, 10,61\"), o entre la Tab P11 (TB-J606F) y la Tab M11 (TB330FU): aunque varias rondan las 10 u 11 pulgadas, ninguna comparte carcasa.",
+        "También conviene distinguir las terminaciones «FU/F» (Wi-Fi) y «XU/X» (4G/LTE). El chasis suele coincidir dentro del mismo año, pero algunas fundas cubren la bandeja SIM o cambian en variantes chinas como Xiaoxin Pad 2024 (TB331FC)."
+      ],
+      "bullets": [
+        "TB125FU y TB128FU comparten idénticas fundas en la M10 Plus 3ª Gen.",
+        "Ninguna funda de Tab M10 Plus sirve para la Tab M11 (TB330FU).",
+        "Huawei MatePad usa códigos propios (como BTK-W09) y nunca coincide."
+      ]
+    },
+    {
+      "id": "consejos-para-acertar-con-funda-y-lapiz",
+      "heading": "Consejos prácticos para acertar con tu funda y lápiz óptico en Amazon",
+      "level": 2,
+      "paragraphs": [
+        "Tras confirmar el código TB en el título del anuncio, inspecciona siempre las fotos de los recortes de cámara trasera y botones de volumen. Muchos vendedores reutilizan imágenes antiguas cuando actualizan listados genéricos.",
+        "Si usas stylus —Lenovo Tab Pen en la M11 o Precision Pen 2 en M10 Plus 3ª Gen y P11 Gen 2—, comprueba que el estuche incluya presilla elástica o canal lateral libre para guardarlo sin perderlo."
+      ],
+      "callout": {
+        "label": "Búsqueda infalible",
+        "text": "Busca «funda Lenovo + tu código TB» (por ejemplo, «funda Lenovo TB330FU») y confirma que esa referencia aparece escrita en la tabla de compatibilidad."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre TB125FU y TB128FU en la Lenovo Tab M10 Plus 3ª Gen?",
+      "answer": "Ambos pertenecen exactamente al mismo chasis de Tab M10 Plus 3ª Gen (251,2 × 158,8 × 7,45 mm). Cambia solo el procesador interno: MediaTek Helio G80 en TB125FU y Snapdragon 680 en TB128FU/TB128XU. Usan las mismas fundas y cristales."
+    },
+    {
+      "question": "¿Las fundas de Lenovo Tab M11 (TB330FU) valen para la Tab K11 o la P11?",
+      "answer": "Sí coinciden con la Lenovo Tab K11 LTE de 2024 porque comparte las medidas de 255,26 × 166,31 × 7,15 mm. En cambio, no valen para la Tab P11 (TB-J606F, 258,4 × 163 mm) ni para la P11 Gen 2 (TB350FU, 269,1 × 169,4 mm)."
+    },
+    {
+      "question": "¿Cómo sé qué código TB tengo si la pantalla está negra y tiré la caja?",
+      "answer": "Revisa el borde trasero inferior con buena luz o usando el zoom del móvil para leer el texto grabado «Model: TB...». Si está borrado, introduce el número de serie o el código ZA de tu factura en el portal de soporte de Lenovo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-lenovo-tab-m11",
+    "mejores-fundas-huawei-matepad-11-5-papermatte",
+    "seymac-stock-rugged-360-analisis",
+    "sirve-funda-lenovo-m10-plus-en-tab-m11"
+  ]
+}

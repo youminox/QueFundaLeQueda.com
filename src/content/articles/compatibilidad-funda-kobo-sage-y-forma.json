@@ -1,0 +1,204 @@
+{
+  "id": 150,
+  "slug": "compatibilidad-funda-kobo-sage-y-forma",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fundas-kobo-ereaders",
+  "title": "Kobo Sage vs Kobo Forma: ¿Usan la Misma Funda?",
+  "metaDescription": "Guía práctica sobre funda kobo sage compatible forma. Respuesta directa con medidas exactas en milímetros, códigos de modelo y consejos para evitar.",
+  "primaryKeyword": "funda kobo sage compatible forma",
+  "secondaryKeywords": [
+    "funda kobo sage compatible forma guia",
+    "funda kobo sage compatible forma medidas",
+    "compatibilidad funda kobo sage compatible forma",
+    "evitar errores fundas kobo ereaders"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "Kobo Sage (8\") y Kobo Forma (8\")",
+    "modelCodes": "N778 (Kobo Sage) · N782 (Kobo Forma)",
+    "screenSize": "8\" (ambos modelos)",
+    "dimensionsMm": "160,5 × 181,4 × 7,6 mm (Sage) · 160 × 177,7 × 8,5 mm en cuña hasta 4,2 mm (Forma)",
+    "keyAlert": "Incompatibles al 100 % en fundas ajustadas y SleepCover: difieren en altura, perfil, puerto (USB-C vs micro-USB), posición del botón de encendido y pines magnéticos traseros."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-20",
+  "publishedAt": "2027-02-20",
+  "updatedAt": "2027-02-20",
+  "readTime": "6 min de lectura",
+  "wordCount": 1106,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "No existe una funda kobo sage compatible forma en formato rígido o SleepCover ajustado: aunque ambos lectores tienen pantalla de 8 pulgadas y botones laterales, sus carcasas son incompatibles. El Kobo Sage (N778) mide 160,5 × 181,4 × 7,6 mm con trasera plana y puerto USB-C, mientras que el Kobo Forma (N782) mide 160 × 177,7 × 8,5 mm con perfil en cuña, micro-USB y botón en el borde. Solo comparten fundas tipo sobre universales de 8 pulgadas.",
+  "products": [
+    {
+      "name": "Kobo Sage SleepCover",
+      "badge": "Oficial Exclusiva Sage",
+      "bestFor": "Proteger un Kobo Sage (N778) mediante fijación magnética sin marco grueso",
+      "compatibility": "Solo Kobo Sage (N778) de 160,5 × 181,4 × 7,6 mm; incompatible con Forma",
+      "material": "Cuero vegano con forro de microfibra y imanes traseros",
+      "weight": "140 g aprox.",
+      "priceRange": "39–45 € / $39–$45",
+      "keySpecs": [
+        "Acoplamiento magnético directo a la espalda plana del Sage",
+        "Reposo y encendido automático al abrir la tapa"
+      ],
+      "pros": [
+        "Deja libres los bordes junto a los botones físicos",
+        "Se pliega como atril estable sobre la mesa"
+      ],
+      "cons": [
+        "No se sujeta ni encaja en el Kobo Forma (N782)"
+      ],
+      "analysis": "La Kobo Sage SleepCover oficial se adhiere magnéticamente a la espalda del modelo N778 sin envolver sus cantos en plástico. Por eso resulta imposible usarla en un Kobo Forma, que carece de imanes traseros compatibles y mide 3,7 mm menos de alto.",
+      "queryES": "Kobo Sage SleepCover funda oficial",
+      "queryUS": "Kobo Sage SleepCover official case"
+    },
+    {
+      "name": "MoKo Sleeve 8\"",
+      "badge": "Única Opción Compartida",
+      "bestFor": "Transportar un Kobo Sage o un Kobo Forma en una bolsa acolchada común",
+      "compatibility": "Lectores de 7\" a 8\" incluyendo Kobo Sage (N778) y Kobo Forma (N782)",
+      "material": "Poliéster o neopreno acolchado resistente a salpicaduras",
+      "weight": "95–120 g",
+      "priceRange": "13–18 € / $14–$19",
+      "keySpecs": [
+        "Cremallera superior y forro interior suave antiarañazos",
+        "Bolsillo extra para cable USB-C, micro-USB o lápiz"
+      ],
+      "pros": [
+        "Válida si conviven ambos lectores o actualizas de Forma a Sage",
+        "Permite leer en casa con el eReader ligero y sin funda"
+      ],
+      "cons": [
+        "No protege el lector mientras lo sujetas durante la lectura"
+      ],
+      "analysis": "La MoKo Sleeve 8\" es la única alternativa práctica válida para ambos modelos. Al elegirla, verifica que el ancho interior supere los 168 mm para que la empuñadura asimétrica del Sage y del Forma entre sin forzar la cremallera.",
+      "queryES": "MoKo Sleeve 8 pulgadas funda eReader",
+      "queryUS": "MoKo 8 inch e-reader sleeve"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-de-medidas-entre-kobo-sage-y-forma",
+      "heading": "Medidas exactas en milímetros: por qué 3,7 mm impiden el encaje",
+      "level": 2,
+      "paragraphs": [
+        "La duda sobre una funda kobo sage compatible forma surge porque ambos eReaders montan pantalla de 8 pulgadas y comparten una silueta asimétrica con empuñadura de botones. Sin embargo, sus cotas exteriores no coinciden: el Kobo Sage (N778) mide 160,5 × 181,4 × 7,6 mm y luce una espalda totalmente plana.",
+        "El Kobo Forma (N782) mide 160 × 177,7 × 8,5 mm, pero su grosor se estrecha en forma de cuña hasta unos 4,2 mm en el borde opuesto. Esos 3,7 milímetros menos de altura y el chasis inclinado hacen que una funda rígida de Forma no abrace al Sage y una de Sage deje suelto al Forma."
+      ]
+    },
+    {
+      "id": "tabla-comparativa-kobo-sage-vs-forma",
+      "heading": "Tabla técnica: Kobo Sage (N778) frente a Kobo Forma (N782)",
+      "level": 2,
+      "paragraphs": [
+        "Esta comparativa resume las diferencias físicas y de conectividad que bloquean cualquier compatibilidad entre sus fundas moldeadas y tapas magnéticas."
+      ],
+      "table": {
+        "caption": "Comparativa de medidas, puertos y anclajes entre Kobo Sage y Kobo Forma",
+        "headers": [
+          "Dato técnico",
+          "Kobo Sage (N778)",
+          "Kobo Forma (N782)",
+          "Efecto en la funda"
+        ],
+        "rows": [
+          [
+            "Dimensiones",
+            "160,5 × 181,4 × 7,6 mm",
+            "160 × 177,7 × 8,5 mm (4,2 mm borde)",
+            "Incompatibles en carcasas rígidas y TPU"
+          ],
+          [
+            "Perfil trasero",
+            "Plano uniforme",
+            "Angular en cuña",
+            "La cuna trasera no asienta igual"
+          ],
+          [
+            "Peso oficial",
+            "240,8 g",
+            "197 g",
+            "El Sage exige imanes más potentes"
+          ],
+          [
+            "Puerto USB",
+            "USB-C",
+            "Micro-USB",
+            "Recorte inferior desalineado"
+          ],
+          [
+            "Botón encendido",
+            "En la espalda superior",
+            "En el canto lateral",
+            "Queda tapado si cruzas fundas"
+          ],
+          [
+            "Pines pogo",
+            "Sí (para PowerCover)",
+            "No dispone",
+            "Solo el Sage acepta funda con batería"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "puerto-botones-y-pines-pogo-que-bloquean-las-fundas",
+      "heading": "Puerto USB-C, botón de encendido y pines pogo del Sage",
+      "level": 2,
+      "paragraphs": [
+        "Incluso en fundas blandas de silicona, los accesos físicos no coinciden. El Kobo Forma mantiene un puerto micro-USB y coloca el botón de encendido en el canto superior de la empuñadura, mientras que el Kobo Sage da el salto al USB-C y traslada el botón de encendido a la parte trasera.",
+        "Además, el Kobo Sage integra cuatro pines pogo metálicos e imanes traseros diseñados para acoplar la Kobo Sage PowerCover (con batería integrada) y la Kobo Sage SleepCover oficial. El Forma carece de esa electrónica trasera, por lo que sus fundas usan siempre una carcasa perimetral tradicional."
+      ],
+      "callout": {
+        "label": "Cuidado con títulos ambiguos",
+        "text": "Si una tienda online anuncia una funda rígida válida a la vez para \"Kobo Sage y Kobo Forma\", es un error de ficha o una bolsa universal tipo sobre."
+      }
+    },
+    {
+      "id": "como-identificar-tu-kobo-8-pulgadas-antes-de-comprar",
+      "heading": "Cómo saber en diez segundos si tienes un N778 o un N782",
+      "level": 2,
+      "paragraphs": [
+        "Si adquiriste tu lector de segunda mano, basta mirar el conector inferior y la espalda para salir de dudas. Un puerto ovalado USB-C combinado con el botón de encendido en la parte posterior identifica al Kobo Sage (N778); un conector trapezoidal micro-USB y el botón en el lateral corresponden al Kobo Forma (N782).",
+        "También puedes verificar el código exacto de cuatro caracteres entrando en Más, Configuración y Acerca del dispositivo en el menú de Kobo, o revisando el grabado fino junto al borde inferior trasero."
+      ],
+      "bullets": [
+        "N778 = Kobo Sage (2021, USB-C, trasera plana, compatible con Kobo Stylus).",
+        "N782 = Kobo Forma (2018, micro-USB, 197 g, empuñadura inclinada en cuña)."
+      ]
+    },
+    {
+      "id": "alternativas-si-no-encuentras-funda-kobo-forma",
+      "heading": "Qué funda comprar si tienes un Kobo Forma descatalogado",
+      "level": 2,
+      "paragraphs": [
+        "Mientras el Kobo Sage sigue contando con SleepCover oficial y repuestos en Amazon, localizar carcasas ajustadas nuevas para el Kobo Forma (N782) resulta cada vez más complicado. En ningún caso compres una funda de Sage pensando en recortarla: ni el cierre magnético ni los botones encajarán.",
+        "La alternativa más práctica hoy es leer en casa con el Forma desnudo y protegerlo durante los trayectos dentro de una funda universal tipo sobre de 8 pulgadas como la MoKo Sleeve 8\". Con unas dimensiones exteriores de 160 × 177,7 mm, entra holgadamente en bolsas acolchadas con al menos 168 mm de ancho interior."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿La Kobo Sage SleepCover magnética se pega al Kobo Forma?",
+      "answer": "No. La Kobo Sage SleepCover utiliza imanes traseros alineados con la espalda plana del Kobo Sage (N778). El Kobo Forma (N782) no tiene esa disposición magnética ni coincide en altura, por lo que la tapa se soltaría de inmediato."
+    },
+    {
+      "question": "¿Pueden compartir una funda tipo sobre (sleeve) de 8 pulgadas?",
+      "answer": "Sí, siempre que revises el ancho interior útil y no solo las pulgadas. Al tener empuñadura lateral de botones, ambos superan los 160 mm de ancho, así que busca un sobre con al menos 168 × 190 mm interiores."
+    },
+    {
+      "question": "¿Sirve la Kobo Sage PowerCover en el Kobo Forma?",
+      "answer": "No. La PowerCover transmite energía mediante los cuatro pines pogo traseros exclusivos del Kobo Sage (N778). El Kobo Forma (N782) no tiene pines pogo ni soporte de carga por funda."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-kobo-clara-colour-y-bw",
+    "mejores-fundas-kobo-libra-colour",
+    "fundas-impermeables-ipx8-playa-piscina-tablet-ereader",
+    "kwmobile-funda-ereader-kobo-analisis"
+  ]
+}

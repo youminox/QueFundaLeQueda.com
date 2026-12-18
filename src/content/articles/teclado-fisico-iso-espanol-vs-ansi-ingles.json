@@ -1,0 +1,224 @@
+{
+  "id": 96,
+  "slug": "teclado-fisico-iso-espanol-vs-ansi-ingles",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "teclados-y-soportes",
+  "title": "Teclado ISO Español vs ANSI Inglés: Qué Cambia",
+  "metaDescription": "Guía práctica sobre diferencia teclado iso español y ansi. Respuesta directa con medidas exactas en milímetros, códigos de modelo y consejos para.",
+  "primaryKeyword": "diferencia teclado iso español y ansi",
+  "secondaryKeywords": [
+    "diferencia teclado iso español y ansi guia",
+    "diferencia teclado iso español y ansi medidas",
+    "compatibilidad diferencia teclado iso español y ansi",
+    "evitar errores teclados y soportes"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "iPad (10ª gen, A16, Air M2/M3, Pro M4) y tablets Android o Windows",
+    "modelCodes": "A2696, A3354, A2902, A2836 / SM-X510, SM-X710 / TB330FU",
+    "screenSize": "10.9\" / 11\" / 12.4\" / 13\"",
+    "dimensionsMm": "1u = 19.05 mm | Shift izq.: 23.81 mm (ISO 1.25u) vs 42.86 mm (ANSI 2.25u)",
+    "keyAlert": "ISO español añade una tecla de 19.05 mm (< >) junto al Shift izquierdo y usa Intro en L de dos filas; ANSI tiene Intro plano horizontal y 104 teclas."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-17",
+  "publishedAt": "2027-01-17",
+  "updatedAt": "2027-01-17",
+  "readTime": "7 min de lectura",
+  "wordCount": 1279,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia teclado iso español y ansi está en el troquelado físico y el número de teclas. El estándar ISO español suma 105 teclas en formato completo, tiene un Intro vertical en forma de L de dos filas y un Shift izquierdo corto (1.25u o 23.81 mm) con la tecla extra < > a su lado. El ANSI estadounidense tiene 104 teclas, Intro horizontal plano (2.25u o 42.86 mm) y Shift izquierdo largo sin tecla < >.",
+  "products": [
+    {
+      "name": "Logitech Combo Touch (Español QWERTY ISO)",
+      "badge": "Funda ISO oficial iPad",
+      "bestFor": "Quienes buscan funda protectora iPad con trackpad, Ñ física e Intro en L",
+      "compatibility": "Versiones específicas para iPad 10/11 A16 (A2696, A3354), Air (A2902) y Pro M4 (A2836)",
+      "material": "Tejido técnico o polímero suave con teclado desmontable por Smart Connector",
+      "weight": "474 g (Pro 11\" M4) / 610 g (iPad 10)",
+      "priceRange": "159–239 € / $159–$229",
+      "keySpecs": [
+        "Diseño ISO Español con Ñ, Ç y tecla < >",
+        "Conexión directa Smart Connector sin batería",
+        "254.1 × 189.4 × 13.5 mm (Pro 11\" M4)"
+      ],
+      "pros": [
+        "Mapeo exacto en iPadOS con Español - ISO",
+        "Teclado desmontable y soporte hasta 60°",
+        "Retroiluminado y sin carga aparte"
+      ],
+      "cons": [
+        "Exclusivo para cada código A de iPad",
+        "Precio superior a fundas Bluetooth"
+      ],
+      "analysis": "En Amazon conviene comprobar que el selector indique ES QWERTY, porque Logitech usa fotos de catálogo en ANSI inglés. La variante española respeta el estándar ISO con Intro en L y tecla < > junto al Shift izquierdo.",
+      "queryES": "Logitech Combo Touch teclado español iPad",
+      "queryUS": "Logitech Combo Touch iPad keyboard case"
+    },
+    {
+      "name": "Logitech K380s Pebble Keys 2 (Español ISO)",
+      "badge": "Bluetooth ISO universal",
+      "bestFor": "Combinar cualquier tablet y funda folio con un teclado español independiente",
+      "compatibility": "iPadOS, Android (SM-X510, SM-X710, TB330FU), Windows y macOS (Easy-Switch 3 equipos)",
+      "material": "Plástico reciclado con teclas redondas silenciosas de tijera",
+      "weight": "415 g (con pilas)",
+      "priceRange": "38–55 € / $39–$49",
+      "keySpecs": [
+        "ISO Español auténtico con Ñ y tecla < >",
+        "Medidas exactas: 279 × 124 × 16 mm",
+        "Hasta 36 meses con 2 pilas AAA"
+      ],
+      "pros": [
+        "Compatible aunque cambies de tablet",
+        "Doble serigrafía Windows/Android y Mac/iPad",
+        "Ligero para llevar con funda acolchada"
+      ],
+      "cons": [
+        "Sin retroiluminación ni trackpad",
+        "Teclas redondas requieren adaptación"
+      ],
+      "analysis": "Con 279 × 124 × 16 mm y 415 g, el Logitech K380s en edición española elimina el riesgo de equivocarse de talla de funda. Mantiene Ñ, tildes e Intro vertical ISO reales y alterna entre iPad y Android con un toque.",
+      "queryES": "Logitech K380s Pebble Keys 2 español",
+      "queryUS": "Logitech Pebble Keys 2 K380s Bluetooth"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-cambia-fisicamente-entre-iso-y-ansi",
+      "heading": "Diferencia física entre teclado ISO español y ANSI inglés: Intro y Shift",
+      "level": 2,
+      "paragraphs": [
+        "Aunque comparten base QWERTY, un teclado ISO y uno ANSI cambian el molde físico del chasis. A la derecha del bloque alfabético, ISO europeo monta una tecla Intro vertical en forma de L de dos filas, mientras ANSI estadounidense usa un Intro horizontal plano de una fila.",
+        "Al bajar esa tecla Intro en L, la barra invertida (\\ |) se reubica y obliga a acortar el Shift izquierdo. Así aparece una tecla extra (< >) antes de la Z en el diseño español, sumando 105 teclas frente a las 104 de ANSI."
+      ],
+      "bullets": [
+        "Intro ISO: vertical en L de 2 filas (1.5u arriba y 1.25u abajo).",
+        "Intro ANSI: barra plana horizontal de 1 fila (2.25u).",
+        "Shift izquierdo ISO: corto de 1.25u (23.81 mm) con tecla < > al lado.",
+        "Shift izquierdo ANSI: largo de 2.25u (42.86 mm) pegado a la Z."
+      ]
+    },
+    {
+      "id": "medidas-exactas-unidades-u-y-milimetros",
+      "heading": "Medidas exactas en unidades (u) y milímetros: ISO vs ANSI",
+      "level": 2,
+      "paragraphs": [
+        "En teclados de tamaño estándar, una tecla alfabética (1 unidad o 1u) mide 19.05 mm entre centros. En fundas teclado para tablets de 10.9 a 11 pulgadas (iPad 10 A2696, iPad A16 A3354 o Galaxy Tab S9 SM-X710, de 248–254 mm de largo), el paso suele comprimirse a 17–18 mm para no sobresalir del marco.",
+        "Conocer la diferencia teclado iso español y ansi medidas evita errores al pedir recambios de teclas o láminas protectoras de silicona, ya que una funda de silicona ANSI jamás ajusta sobre un Intro en L ni sobre un Shift corto."
+      ],
+      "table": {
+        "caption": "Comparativa de medidas y teclas entre ISO Español, ANSI Inglés y Latinoamérica",
+        "headers": [
+          "Elemento",
+          "ISO Español",
+          "ANSI Inglés (EE. UU.)",
+          "Español Latinoamérica"
+        ],
+        "rows": [
+          [
+            "Total teclas (100%)",
+            "105 teclas",
+            "104 teclas",
+            "104 (ANSI) o 105 (ISO)"
+          ],
+          [
+            "Forma de Intro",
+            "Vertical en L (2 filas)",
+            "Horizontal (1 fila)",
+            "Horizontal o en L según marca"
+          ],
+          [
+            "Tamaño Intro",
+            "1.5u / 1.25u (~28.6 / 23.8 mm)",
+            "2.25u (~42.86 mm)",
+            "2.25u (ANSI) o L (ISO)"
+          ],
+          [
+            "Shift izquierdo",
+            "1.25u (~23.81 mm)",
+            "2.25u (~42.86 mm)",
+            "1.25u (ISO) o 2.25u (ANSI)"
+          ],
+          [
+            "Tecla extra < >",
+            "Sí, 1u (~19.05 mm)",
+            "No existe",
+            "Solo en versiones ISO"
+          ],
+          [
+            "Tecla junto a la L",
+            "Ñ física grabada",
+            "Punto y coma (; :) grabado",
+            "Ñ física grabada"
+          ],
+          [
+            "Atajo de arroba (@)",
+            "Alt Gr + 2 (Option + 2 en Mac/iPad)",
+            "Shift + 2",
+            "Alt Gr + Q o Alt Gr + 2"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "impacto-al-escribir-enie-tildes-y-simbolos-codigo",
+      "heading": "Escritura real: Ñ, tildes, arroba y Español Latinoamérica",
+      "level": 2,
+      "paragraphs": [
+        "Por software sí puedes escribir Ñ y tildes en un teclado ANSI inglés eligiendo Español en iPadOS, Android o Windows: la tecla del punto y coma (junto a la L) escribirá la Ñ, aunque perderás la tecla física < > al lado del Shift izquierdo.",
+        "No confundas tampoco ISO español de España con Español Latinoamérica: muchas marcas fabrican la variante Latinoamérica sobre base ANSI (Intro plano sin < >) y colocan la arroba en la letra Q en lugar del 2."
+      ],
+      "callout": {
+        "label": "Si notas invertidas < > y º/ª en iPad",
+        "text": "En iPadOS con teclado físico ISO español, ve a Ajustes > General > Teclado > Teclado físico y cambia de «Español» a «Español - ISO» para alinear ambos símbolos."
+      }
+    },
+    {
+      "id": "que-pasa-con-fundas-con-teclado-para-ipad-y-android",
+      "heading": "Cómo influye en fundas con teclado para iPad y tablets Android",
+      "level": 2,
+      "paragraphs": [
+        "En fundas integradas como Logitech Combo Touch o ESR Rebound Magnetic Keyboard, la edición ISO española estrecha ligeramente las teclas del extremo derecho (tilde y Ç) para respetar el ancho de 248 a 255 mm en tablets de 11 pulgadas. A cambio mantiene la Ñ, la apertura de interrogación (¿) y el Intro en L.",
+        "En modelos Android como Galaxy Tab S9 FE (SM-X510) o Lenovo Tab M11 (TB330FU) abundan las fundas económicas que solo se venden en ANSI inglés. Si priorizas escribir rápido en español sin mirar las teclas, asegúrate de que el anuncio confirme distribución ES antes de pagar."
+      ]
+    },
+    {
+      "id": "como-evitar-errores-al-comprar-amazon",
+      "heading": "Cómo evitar errores al comprar en Amazon en teclados y soportes",
+      "level": 2,
+      "paragraphs": [
+        "Para evitar errores teclados y soportes, no te fíes solo de la foto principal del anuncio: muchos vendedores reutilizan imágenes ANSI inglesas en fichas españolas o venden modelos US ANSI con pegatinas.",
+        "Verifica que el selector indique «Español QWERTY / ISO ES», revisa reseñas con foto para confirmar Ñ e Intro en L, y en iPad valida el código A2696, A3354, A2902 o A2836. Un teclado Bluetooth ISO aparte como el K380s evita problemas entre tablets."
+      ],
+      "bullets": [
+        "Confirma «ES QWERTY / Español» en el título y variante elegida, no solo en la foto.",
+        "Evita anuncios que incluyen láminas de pegatinas para tapar teclas inglesas.",
+        "Verifica si tu protector de silicona es para Intro en L (ISO) o plano (ANSI)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede escribir la Ñ en un teclado físico ANSI inglés?",
+      "answer": "Sí. Al seleccionar Español en los ajustes de teclado físico de iPadOS, Android o Windows, la tecla situada a la derecha de la L (donde figura el punto y coma) escribirá la Ñ, aunque faltará la tecla física < > junto al Shift izquierdo."
+    },
+    {
+      "question": "¿Es mejor ISO español o ANSI inglés para trabajar?",
+      "answer": "Para redactar en español resulta más cómodo el ISO español por su Ñ grabada, tildes directas y tecla < >. En programación mucha gente prefiere ANSI por su Intro horizontal y el acceso directo a corchetes y llaves usando el mapa inglés internacional."
+    },
+    {
+      "question": "¿Sirve una funda protectora de silicona ANSI en un teclado ISO?",
+      "answer": "No. El Intro vertical en L de dos filas y el Shift izquierdo corto (23.81 mm frente a 42.86 mm en ANSI) con tecla extra al lado impiden que los moldes de silicona ANSI encajen sobre un teclado ISO español."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-con-teclado-ipad-calidad-precio",
+    "mejores-fundas-acolchadas-sleeves-y-soportes-tablet",
+    "tomtoc-portfolio-a13-fancycase-a05-analisis",
+    "esr-rebound-magnetic-keyboard-360-analisis"
+  ]
+}

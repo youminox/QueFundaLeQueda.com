@@ -1,0 +1,222 @@
+{
+  "id": 201,
+  "slug": "funda-ipad-bloquea-touch-id-o-microfonos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fundas-ipad",
+  "title": "Qué Hacer si tu Funda de iPad Tapa Touch ID o Micro",
+  "metaDescription": "Guía práctica sobre funda ipad tapa microfono touch id. Respuesta directa con medidas exactas en milímetros, códigos de modelo y consejos para evitar.",
+  "primaryKeyword": "funda ipad tapa microfono touch id",
+  "secondaryKeywords": [
+    "funda ipad tapa microfono touch id guia",
+    "funda ipad tapa microfono touch id medidas",
+    "compatibilidad funda ipad tapa microfono touch id",
+    "evitar errores fundas ipad"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "iPad 10/11 (A16), Air 4/5/M2/M3, mini 6/7 e iPad Pro M4",
+    "modelCodes": "A2696, A3354, A2902, A3266, A2567, A2993, A2836, A2925",
+    "screenSize": "8.3\" / 10.9\" / 11\" / 13\"",
+    "dimensionsMm": "195.4 × 134.8 × 6.3 mm a 281.6 × 215.5 × 5.1 mm",
+    "keyAlert": "Si el estuche cubre el botón superior o desplaza el micrófono horizontal, verifica siempre el código Axxxx de cuatro cifras."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-24",
+  "publishedAt": "2027-03-24",
+  "updatedAt": "2027-03-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1267,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si tu funda de iPad tapa el micrófono o bloquea Touch ID, quita la carcasa y prueba una nota de voz y el desbloqueo sin accesorios. Si funciona bien, compraste un molde de otra generación (muy habitual entre iPad Air 4/5 y Air M2/M3, o iPad 10 y Air 10.9\"). Cambia las fundas desalineadas y elige diseños con rebaje biselado en el botón.",
+  "products": [
+    {
+      "name": "ESR Classic Hybrid para iPad",
+      "badge": "Recorte biselado Touch ID",
+      "bestFor": "Protección de esquinas con abertura amplia para apoyar la yema en el botón superior",
+      "compatibility": "iPad 10/11 A16 (A2696/A3354), Air 11\" M2/M3 (A2902/A3266) y mini 6/7",
+      "material": "Policarbonato trasero rígido y marco TPU Air-Guard",
+      "weight": "135–190 g",
+      "priceRange": "16–24 € / $17–$25",
+      "keySpecs": [
+        "Rebaje amplio en el botón Touch ID",
+        "Orificios independientes por código A",
+        "Esquinas reforzadas sin tapa frontal"
+      ],
+      "pros": [
+        "Desbloqueo fluido sin clavar el borde del TPU",
+        "No cubre el micrófono horizontal en Air M2/M3"
+      ],
+      "cons": [
+        "Sin tapa para la pantalla en mochila",
+        "Acumula algo de polvo en los bordes"
+      ],
+      "analysis": "La ESR Classic Hybrid rebaja la pared de TPU alrededor del botón superior para apoyar toda la yema en Touch ID en lugar de solo la punta. Al usar moldes separados para iPad 10/11 y Air M2/M3, deja despejados todos los micrófonos.",
+      "queryES": "ESR Classic Hybrid funda iPad",
+      "queryUS": "ESR Classic Hybrid iPad case"
+    },
+    {
+      "name": "JETech Trifold para iPad",
+      "badge": "Opción económica alineada",
+      "bestFor": "Protección diaria con tapa ligera y buena alineación de puertos",
+      "compatibility": "Versiones por código A (iPad 10/11, Air 4/5, Air 11\" M2/M3 y Pro)",
+      "material": "Policarbonato trasero y tapa de cuero PU con microfibra",
+      "weight": "210–280 g",
+      "priceRange": "12–18 € / $13–$19",
+      "keySpecs": [
+        "Recortes individuales para micros y altavoces",
+        "Tapa magnética con reposo automático",
+        "Abertura abierta para Touch ID"
+      ],
+      "pros": [
+        "Precio bajo con puertos bien alineados",
+        "Moldes diferenciados por generación"
+      ],
+      "cons": [
+        "En variantes de TPU grueso el hueco es más hondo",
+        "Soporte tríptico justo sobre superficies blandas"
+      ],
+      "analysis": "La JETech Trifold alinea bien los micrófonos cuando eliges el código A exacto en Amazon. Su abertura en el botón Touch ID resulta algo más profunda que en ESR, por lo que conviene inclinarse por la versión rígida fina o registrar la huella inclinada.",
+      "queryES": "JETech funda trifold iPad",
+      "queryUS": "JETech trifold iPad case"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-una-funda-tapa-touch-id-o-microfonos",
+      "heading": "Por qué una funda de iPad tapa Touch ID o los micrófonos",
+      "level": 2,
+      "paragraphs": [
+        "El problema de funda ipad tapa microfono touch id surge casi siempre por dos fallos de molde: paredes de TPU demasiado altas o carcasas recicladas de otra generación. En el iPad 10, iPad 11 (A16), iPad Air y iPad mini actuales, Touch ID va en el botón superior, que sobresale apenas 0,1 a 0,2 mm sobre el aluminio en una superficie de unos 2,6 mm.",
+        "Si un estuche genérico rodea ese botón con un marco recto de goma de 2 mm sin biselar, la yema topa contra el borde y falla la lectura. Además, Apple ha movido los micrófonos entre generaciones con idéntica diagonal, tapando el audio en videollamadas."
+      ],
+      "callout": {
+        "label": "Error típico en 10.9 y 11 pulgadas",
+        "text": "El iPad Air 4/5 y el iPad Air 11\" M2/M3 miden 247,6 × 178,5 × 6,1 mm, pero el modelo M2/M3 trasladó el micrófono frontal al marco largo horizontal."
+      }
+    },
+    {
+      "id": "comprobaciones-rapidas-si-falla-el-audio-o-la-huella",
+      "heading": "Comprobaciones rápidas para aislar el bloqueo en dos minutos",
+      "level": 2,
+      "paragraphs": [
+        "Antes de devolver el estuche o pensar en una avería interna, confirma qué pieza provoca la obstrucción. A menudo no es solo la funda: un cristal templado mal colocado o de otra generación puede tapar el micro frontal horizontal mientras culpamos a la carcasa.",
+        "Repasa estos cuatro puntos rápidos para detectar el fallo con certeza:"
+      ],
+      "bullets": [
+        "Graba una nota de voz con funda y otra sin ella: si desaparece el sonido apagado o el eco, hay un micrófono obstruido.",
+        "Inspecciona a contraluz los orificios del borde superior, la cámara trasera y el marco largo para ver si el TPU los cubre.",
+        "Revisa si el protector de cristal invade el bisel negro junto a la cámara frontal apaisada en Air M2/M3 o iPad 10/11.",
+        "Prueba Touch ID sin carcasa: si desbloquea al primer toque, el grosor del marco impide apoyar bien el dedo."
+      ]
+    },
+    {
+      "id": "mapa-de-microfonos-y-touch-id-por-generacion",
+      "heading": "Medidas exactas, Touch ID y micrófonos por generación de iPad",
+      "level": 2,
+      "paragraphs": [
+        "Consultar la guía de funda ipad tapa microfono touch id medidas evita devoluciones por confundir pulgadas comerciales. Apple vende tabletas de 10.9 y 11 pulgadas con distinto grosor, posición de botones o reparto acústico.",
+        "Comprueba tu código A (en Ajustes > General > Información o grabado detrás) en esta tabla:"
+      ],
+      "table": {
+        "caption": "Touch ID, micrófonos y fallos de funda según modelo de iPad",
+        "headers": [
+          "Modelo",
+          "Códigos A",
+          "Medidas (mm)",
+          "Touch ID y micros",
+          "Trampa de funda"
+        ],
+        "rows": [
+          [
+            "iPad 10 y 11 (A16)",
+            "A2696, A2757, A3354",
+            "248.6 × 179.5 × 7.0",
+            "Touch ID superior; 2 micros",
+            "Fundas de Air (6.1 mm) tapan botones"
+          ],
+          [
+            "iPad Air 4 y 5",
+            "A2316, A2324, A2588",
+            "247.6 × 178.5 × 6.1",
+            "Touch ID superior; 2 micros",
+            "Micro superior en el canto corto"
+          ],
+          [
+            "iPad Air 11\"/13\" M2/M3",
+            "A2902, A3266, A2898",
+            "247.6 × 178.5 × 6.1 (11\")",
+            "Touch ID superior; micro apaisado",
+            "Fundas/cristales Air 4/5 tapan micro frontal"
+          ],
+          [
+            "iPad mini 6 y A17 Pro",
+            "A2567, A2993, A2995",
+            "195.4 × 134.8 × 6.3",
+            "Touch ID superior; 2 micros",
+            "Bordes gruesos bloquean la yema"
+          ],
+          [
+            "iPad Pro 11\"/13\" M4",
+            "A2836, A2925, A3006",
+            "249.7 × 177.5 × 5.3 (11\")",
+            "Face ID; 4 micros de estudio",
+            "Chasis de 5.1–5.3 mm; moldes M1/M2 tapan micros"
+          ],
+          [
+            "iPad 9.ª gen (2021)",
+            "A2602, A2603, A2604",
+            "250.6 × 174.1 × 7.5",
+            "Botón Home frontal; 2 micros",
+            "Aro frontal rugerizado hunde el botón"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "soluciones-practicas-antes-de-devolver-la-funda",
+      "heading": "Qué hacer si la funda ya está puesta y falla el sensor o el audio",
+      "level": 2,
+      "paragraphs": [
+        "Si el único problema es Touch ID por un hueco algo hondo, abre Ajustes > Touch ID y código y añade el mismo dedo una segunda vez con la funda colocada. Registra la parte inclinada o el lateral de la yema tal como entra en el recorte para mejorar el reconocimiento al instante.",
+        "En cambio, si una carcasa rígida o multicapa tapa un micrófono y arruina las llamadas, lo más sensato es devolverla. Cortar policarbonato duro con cúter debilita la protección de esquinas y deja rebabas capaces de rayar el chasis de aluminio."
+      ],
+      "callout": {
+        "label": "No cortes carcasas rígidas",
+        "text": "Nunca rebajes con cuchilla una funda bicapa o de plástico duro: pierde rigidez ante caídas y puede arañar el aluminio del iPad."
+      }
+    },
+    {
+      "id": "como-elegir-una-funda-con-recortes-limpios",
+      "heading": "Cómo elegir tu próxima funda sin errores de compatibilidad",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar en Amazon, desconfía de fichas que mezclen modelos incompatibles como «iPad 10 / Air 5 / Pro 11». Verifica tu código A exacto en la descripción y amplía las fotos del canto superior para comprobar el recorte del botón de encendido.",
+        "Busca aberturas anchas con chaflán biselado en Touch ID u opta por fundas magnéticas sin marcos laterales si priorizas la comodidad en escritorio."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué me oyen bajo en videollamadas al poner la funda al iPad Air M2 o M3?",
+      "answer": "En los iPad Air 11\" y 13\" M2 y M3, Apple movió el micrófono frontal junto a la cámara en el borde largo horizontal. Si colocas una carcasa rígida o un cristal templado diseñado para el Air 4 o 5, ese orificio queda tapado parcial o totalmente y reduce la claridad de tu voz."
+    },
+    {
+      "question": "¿Se puede recortar con cúter el hueco del Touch ID en una funda de silicona?",
+      "answer": "Únicamente en silicona blanda fina, siempre retirando antes el iPad y haciendo un rebaje mínimo limpio. En carcasas de policarbonato rígido o rugerizadas de doble capa no conviene hacerlo porque el plástico se agrieta y deja bordes ásperos que acaban marcando el aluminio."
+    },
+    {
+      "question": "¿Las fundas magnéticas sin bordes evitan problemas con Touch ID y micrófonos?",
+      "answer": "Sí. Al fijarse por imanes a la parte trasera y dejar libres los cuatro cantos, ningún marco plástico estorba el apoyo plano del dedo en Touch ID ni cubre los micrófonos. A cambio, protegen menos las esquinas frente a caídas directas sobre suelo duro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-ipad-10-y-11-generacion-a16",
+    "mejores-fundas-ipad-air-11-m2-m3",
+    "mejores-fundas-ipad-pro-11-y-13-m4",
+    "logitech-combo-touch-ipad-analisis-opiniones"
+  ]
+}

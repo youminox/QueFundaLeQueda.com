@@ -1,0 +1,244 @@
+@import "tailwindcss";
+
+:root {
+  --obsidian: #090b10;
+  --obsidian-2: #111622;
+  --obsidian-3: #182032;
+  --ivory: #f8f7f4;
+  --surface: #ffffff;
+  --ink: #0f172a;
+  --ink-muted: #475569;
+  --line: #e2e8f0;
+  --gilt: #d4a359;
+  --gilt-deep: #a67832;
+  --gilt-soft: #f3dfb8;
+  --cyan: #38bdf8;
+  --display: var(--font-outfit), "Outfit", system-ui, sans-serif;
+  --body: var(--font-inter), "Inter", system-ui, -apple-system, sans-serif;
+  --mono: var(--font-mono), "JetBrains Mono", ui-monospace, monospace;
+  --serif: var(--font-serif), "Instrument Serif", Georgia, serif;
+  --wrap: 1240px;
+}
+
+@theme inline {
+  --color-obsidian: #090b10;
+  --color-obsidian2: #111622;
+  --color-ivory: #f8f7f4;
+  --color-ink: #0f172a;
+  --color-inkmuted: #475569;
+  --color-gilt: #d4a359;
+  --color-giltdeep: #a67832;
+  --color-cyanlens: #38bdf8;
+  --color-line: #e2e8f0;
+  --font-display: var(--font-outfit), "Outfit", system-ui, sans-serif;
+  --font-sans: var(--font-inter), "Inter", system-ui, sans-serif;
+  --font-mono: var(--font-mono), "JetBrains Mono", ui-monospace, monospace;
+  --font-serif: var(--font-serif), "Instrument Serif", Georgia, serif;
+}
+
+@layer base {
+  html {
+    scroll-padding-top: 84px;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    margin: 0;
+    font-family: var(--body);
+    color: var(--ink);
+    background: var(--ivory);
+    line-height: 1.68;
+    overflow-x: hidden;
+  }
+  h1, h2, h3, h4 {
+    font-family: var(--display);
+    line-height: 1.12;
+    letter-spacing: -0.02em;
+  }
+  .wrap {
+    width: 100%;
+    max-width: var(--wrap);
+    margin: 0 auto;
+    padding-left: clamp(16px, 4.5vw, 32px);
+    padding-right: clamp(16px, 4.5vw, 32px);
+  }
+  :focus-visible {
+    outline: 2.5px solid var(--gilt);
+    outline-offset: 3px;
+  }
+}
+
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-smooth [data-lenis-prevent] { overscroll-behavior: contain; }
+.lenis.lenis-stopped { overflow: hidden; }
+
+@layer components {
+  /* ===== Pantheon Liquid-Glass Hero (motionin.design/gallery/pantheon) ===== */
+  .pantheon-stage {
+    position: relative;
+    background-color: var(--obsidian);
+    background-image:
+      radial-gradient(ellipse 65% 55% at 50% 25%, rgba(212, 163, 89, 0.16) 0%, rgba(17, 22, 34, 0.9) 52%, #090b10 100%),
+      radial-gradient(circle 480px at var(--mx, 50%) var(--my, 40%), rgba(56, 189, 248, 0.13), transparent 68%);
+    color: #f8fafc;
+    overflow: hidden;
+  }
+
+  .pantheon-grid {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background-image:
+      linear-gradient(rgba(248, 250, 252, 0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(248, 250, 252, 0.03) 1px, transparent 1px);
+    background-size: 56px 56px;
+    mask-image: radial-gradient(ellipse 75% 70% at 50% 42%, black 25%, transparent 90%);
+  }
+
+  .liquid-lens {
+    position: relative;
+    border-radius: 28px;
+    background: linear-gradient(
+      145deg,
+      rgba(255, 255, 255, 0.11) 0%,
+      rgba(255, 255, 255, 0.04) 48%,
+      rgba(212, 163, 89, 0.08) 100%
+    );
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    box-shadow:
+      inset 0 1px 1px rgba(255, 255, 255, 0.45),
+      inset 0 -1px 12px rgba(56, 189, 248, 0.12),
+      0 24px 48px -20px rgba(0, 0, 0, 0.78);
+    backdrop-filter: blur(18px) saturate(145%);
+    -webkit-backdrop-filter: blur(18px) saturate(145%);
+    transition: border-color 0.25s ease, box-shadow 0.25s ease;
+    will-change: transform;
+  }
+
+  .liquid-lens::before {
+    content: "";
+    position: absolute;
+    inset: -1px;
+    border-radius: inherit;
+    padding: 1px;
+    background: conic-gradient(
+      from 140deg at 50% 50%,
+      rgba(243, 223, 184, 0.65),
+      rgba(56, 189, 248, 0.35),
+      rgba(255, 255, 255, 0.08),
+      rgba(212, 163, 89, 0.55)
+    );
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    opacity: 0.45;
+    pointer-events: none;
+    transition: opacity 0.25s ease;
+  }
+
+  .liquid-lens:hover::before,
+  .liquid-lens-active::before {
+    opacity: 1;
+  }
+
+  .liquid-lens:hover,
+  .liquid-lens-active {
+    box-shadow:
+      inset 0 1px 2px rgba(255, 255, 255, 0.68),
+      inset 0 -2px 18px rgba(212, 163, 89, 0.28),
+      0 30px 60px -18px rgba(0, 0, 0, 0.88),
+      0 0 36px -10px rgba(56, 189, 248, 0.35);
+  }
+
+  .gilt-laurel-ring {
+    width: 58px;
+    height: 58px;
+    border-radius: 999px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(circle at 30% 30%, rgba(243, 223, 184, 0.35), rgba(17, 22, 34, 0.9));
+    border: 1.5px solid rgba(212, 163, 89, 0.65);
+    box-shadow: inset 0 0 12px rgba(212, 163, 89, 0.28);
+  }
+
+  /* ===== Dual-Direction 60fps Marquee (prunex1.com engine) ===== */
+  .marquee {
+    display: flex;
+    overflow: hidden;
+    user-select: none;
+    gap: 2.25rem;
+    mask-image: linear-gradient(90deg, transparent, black 8%, black 92%, transparent);
+  }
+  .marquee-track {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 2.25rem;
+    min-width: 100%;
+    animation: marqueeScroll 36s linear infinite;
+    will-change: transform;
+  }
+  .marquee.reverse .marquee-track {
+    animation-direction: reverse;
+    animation-duration: 42s;
+  }
+  .marquee:hover .marquee-track {
+    animation-play-state: paused;
+  }
+  @keyframes marqueeScroll {
+    from { transform: translate3d(0, 0, 0); }
+    to { transform: translate3d(calc(-100% - 2.25rem), 0, 0); }
+  }
+
+  /* ===== Scroll Reveal Micro-Interactions ===== */
+  [data-reveal] {
+    opacity: 0;
+    transform: translate3d(0, 18px, 0);
+    transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  [data-reveal].is-visible {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+
+  /* ===== Editorial Cards & Tables ===== */
+  .tech-card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+  }
+  .tech-card:hover {
+    transform: translate3d(0, -3px, 0);
+    border-color: rgba(212, 163, 89, 0.55);
+    box-shadow: 0 20px 40px -24px rgba(15, 23, 42, 0.28);
+  }
+
+  .prose-qflq p {
+    margin-bottom: 1.05rem;
+    color: #334155;
+    font-size: 1.02rem;
+    line-height: 1.76;
+  }
+  .prose-qflq h2 {
+    margin-top: 2.3rem;
+    margin-bottom: 0.85rem;
+    font-size: clamp(1.38rem, 2.2vw, 1.75rem);
+    font-weight: 800;
+    color: #0f172a;
+  }
+  .prose-qflq h3 {
+    margin-top: 1.6rem;
+    margin-bottom: 0.6rem;
+    font-size: 1.18rem;
+    font-weight: 700;
+    color: #1e293b;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track { animation: none !important; }
+  [data-reveal] { opacity: 1 !important; transform: none !important; transition: none !important; }
+}

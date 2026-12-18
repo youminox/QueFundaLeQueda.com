@@ -1,0 +1,196 @@
+{
+  "id": 198,
+  "slug": "funda-kobo-libra-h2o-vs-libra-2-diferencias",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fundas-kobo-ereaders",
+  "title": "Kobo Libra H2O vs Libra 2: Por Qué No Encajan",
+  "metaDescription": "Guía práctica sobre funda kobo libra h2o sirve libra 2. Respuesta directa con medidas exactas en milímetros, códigos de modelo y consejos para evitar.",
+  "primaryKeyword": "funda kobo libra h2o sirve libra 2",
+  "secondaryKeywords": [
+    "funda kobo libra h2o sirve libra 2 guia",
+    "funda kobo libra h2o sirve libra 2 medidas",
+    "compatibilidad funda kobo libra h2o sirve libra 2",
+    "evitar errores fundas kobo ereaders"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "Kobo Libra H2O (2019) vs Kobo Libra 2 (2021) — y diferencia con Kobo Libra Colour (2024)",
+    "modelCodes": "N873 (Libra H2O) · N418 (Libra 2) · N428 (Libra Colour)",
+    "screenSize": "7.0\"",
+    "dimensionsMm": "144 × 159 × 5,0–7,8 mm (N873) · 144,6 × 161,6 × 9,0 mm (N418)",
+    "keyAlert": "No encajan entre sí: el Libra 2 (N418) es 2,6 mm más alto, 1,2 mm más grueso en el borde principal y cambia el puerto Micro-USB por USB-C."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-22",
+  "publishedAt": "2027-03-22",
+  "updatedAt": "2027-03-22",
+  "readTime": "8 min de lectura",
+  "wordCount": 1551,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "No, una funda rígida o SleepCover diseñada para el Kobo Libra H2O (código N873) no sirve para el Kobo Libra 2 (código N418), ni tampoco al revés. Aunque ambos comparten pantalla de 7 pulgadas y silueta asimétrica, el Libra 2 creció 2,6 mm de alto y 1,2 mm de grosor, cambió el puerto Micro-USB por USB-C y modificó la curvatura del agarre lateral y del botón trasero de encendido.",
+  "products": [
+    {
+      "name": "Kobo Libra 2 SleepCover",
+      "badge": "Ajuste Oficial N418",
+      "bestFor": "Propietarios de un Kobo Libra 2 (N418) que buscan encaje milimétrico, imán de reposo fiable y atril integrado",
+      "compatibility": "Exclusiva para Kobo Libra 2 (modelo N418); incompatible con Libra H2O (N873) y Libra Colour (N428)",
+      "material": "Cuero sintético vegano con forro de microfibra y cuna trasera rígida moldeada",
+      "weight": "135–150 g",
+      "priceRange": "32–40 € / $34–$40",
+      "keySpecs": [
+        "Soporte plegable bidireccional para lectura vertical u horizontal",
+        "Recorte exacto para puerto USB-C y botón trasero de encendido"
+      ],
+      "pros": [
+        "Encaje exacto en el chasis de 9,0 mm sin presionar la pantalla",
+        "Sensor magnético calibrado que despierta y suspende el lector al instante"
+      ],
+      "cons": [
+        "Precio elevado frente a alternativas de terceros y suma ~140 g al equipo"
+      ],
+      "analysis": "La Kobo Libra 2 SleepCover oficial resuelve cualquier duda de compatibilidad si tienes el modelo N418. Su carcasa trasera respeta el grosor de 9,0 mm, deja libre el puerto USB-C y alinea el botón trasero sin holguras, además de ofrecer un soporte plegable muy estable y encendido magnético instantáneo.",
+      "queryES": "Kobo Libra 2 SleepCover funda oficial N418",
+      "queryUS": "Kobo Libra 2 SleepCover official case"
+    },
+    {
+      "name": "kwmobile Libra 2",
+      "badge": "Alternativa Económica N418",
+      "bestFor": "Proteger el Kobo Libra 2 gastando la mitad con funda tipo libro ligera o de tela",
+      "compatibility": "Diseñada específicamente para Kobo Libra 2 (N418); no encaja en Libra H2O (N873)",
+      "material": "Cuero sintético PU o lona textil con bandeja trasera rígida de policarbonato",
+      "weight": "115–125 g",
+      "priceRange": "12–18 € / $13–$19",
+      "keySpecs": [
+        "Cierre magnético con función auto sleep/wake para N418",
+        "Bordes reforzados y acceso despejado al conector USB-C inferior"
+      ],
+      "pros": [
+        "Peso ligeramente inferior al de la cubierta oficial y gran variedad de diseños",
+        "Excelente relación calidad-precio en Amazon España y Estados Unidos"
+      ],
+      "cons": [
+        "El imán trasero puede ser menos firme al doblar la tapa hacia atrás"
+      ],
+      "analysis": "Si buscas gastar menos en un Kobo Libra 2 (N418), la funda tipo libro de kwmobile ofrece un ajuste correcto sobre los 161,6 × 144,6 mm del chasis sin tapar los botones de paso de página ni el puerto USB-C. Comprueba en la ficha de Amazon que indique expresamente N418 antes de pedir.",
+      "queryES": "kwmobile funda Kobo Libra 2 N418",
+      "queryUS": "kwmobile case Kobo Libra 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-encajan-medidas-exactas-milimetros",
+      "heading": "Por qué una funda de Kobo Libra H2O no sirve en el Libra 2: medidas exactas",
+      "level": 2,
+      "paragraphs": [
+        "La confusión alrededor de si funda kobo libra h2o sirve libra 2 nace porque ambos eReaders parecen idénticos en las fotos de las tiendas: pantalla Carta de 7 pulgadas, formato apaisado con agarre lateral ancho y dos botones físicos de paso de página. Sin embargo, cuando Kobo lanzó el Libra 2 en 2021 para sustituir al Libra H2O de 2019, rediseñó el chasis interno para alojar una batería mayor de 1.500 mAh frente a los 1.200 mAh originales y una nueva pantalla E Ink Carta 1200.",
+        "Ese cambio interno aumentó las cotas exteriores en cada eje: el Libra H2O (N873) mide 144 × 159 mm y tiene un perfil cónico de 5,0 a 7,8 mm con 192 gramos de peso, mientras el Libra 2 (N418) sube hasta 144,6 × 161,6 × 9,0 mm y 215 gramos. Esos 2,6 milímetros extra de altura y 1,2 milímetros más de grosor impiden por completo que la carcasa rígida de una generación abrace a la otra sin forzar las esquinas ni dejar el equipo suelto."
+      ],
+      "table": {
+        "caption": "Comparativa técnica de dimensiones, códigos y puertos entre Kobo Libra H2O, Libra 2 y Libra Colour",
+        "headers": [
+          "Modelo Kobo",
+          "Código interno",
+          "Año",
+          "Medidas (mm)",
+          "Peso y puerto",
+          "Compatibilidad de funda"
+        ],
+        "rows": [
+          [
+            "Kobo Libra H2O",
+            "N873",
+            "2019",
+            "144 × 159 × 5,0–7,8",
+            "192 g · Micro-USB",
+            "Solo fundas N873 (Libra H2O)"
+          ],
+          [
+            "Kobo Libra 2",
+            "N418",
+            "2021",
+            "144,6 × 161,6 × 9,0",
+            "215 g · USB-C",
+            "Solo fundas N418 (Libra 2)"
+          ],
+          [
+            "Kobo Libra Colour",
+            "N428",
+            "2024",
+            "144,6 × 161,0 × 8,3",
+            "199,5 g · USB-C",
+            "Solo fundas N428 (Libra Colour)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "puerto-usb-c-vs-micro-usb-y-recortes-inferiores",
+      "heading": "El salto de Micro-USB a USB-C y los recortes de la carcasa",
+      "level": 2,
+      "paragraphs": [
+        "Incluso si intentaras forzar una funda flexible de silicona o TPU blando del Libra H2O sobre un Libra 2, chocarías de inmediato con el puerto de carga. El Kobo Libra H2O conserva un conector Micro-USB estrecho en el borde inferior, por lo que las fundas moldeadas para el modelo N873 llevan una ventana pequeña y desplazada para ese cable antiguo.",
+        "El Kobo Libra 2 sustituyó ese conector por un puerto USB-C más ancho y simétrico. Al montar una carcasa del H2O en un Libra 2, el plástico tapa parcialmente la entrada USB-C e impide enchufar el cable hasta el fondo sin desmontar la funda. En sentido inverso ocurre algo parecido: una funda de Libra 2 deja demasiada holgura lateral en el Libra H2O, de modo que el lector baila dentro de la cuna rígida y puede salirse ante una caída."
+      ],
+      "callout": {
+        "label": "Cuidado también con el Kobo Libra Colour (N428)",
+        "text": "Muchos vendedores mezclan títulos de Libra 2 y Libra Colour. Aunque ambos llevan USB-C, el Libra Colour mide 8,3 mm de grosor frente a los 9,0 mm del Libra 2, por lo que las carcasas rígidas tampoco son intercambiables entre ellos."
+      }
+    },
+    {
+      "id": "curvatura-agarre-botones-y-encendido-trasero",
+      "heading": "Cambios en el agarre lateral, los botones y el encendido trasero",
+      "level": 2,
+      "paragraphs": [
+        "Otro detalle decisivo que no se aprecia a simple vista en las tiendas online es la ergonomía del lomo asimétrico. El Libra H2O presentaba un bisel con inclinación más suave y dos botones alargados casi al ras del marco. En el Libra 2, Kobo modificó el escalón del agarre, redondeó las teclas de paso de página y aumentó el grosor constante del cuerpo hasta los 9,0 milímetros.",
+        "A esto se suma el botón físico de encendido y reposo, situado en la parte trasera de ambos dispositivos dentro de una zona texturizada. Al variar la altura total en 2,6 milímetros y cambiar la curvatura posterior, el orificio trasero de una SleepCover o carcasa transparente de Libra H2O queda desalineado respecto al botón del Libra 2, pudiendo mantenerlo pulsado de forma continua o bloquear su acceso."
+      ]
+    },
+    {
+      "id": "imanes-sensor-hall-sleepcover-y-fundas-terceros",
+      "heading": "Sensor Hall e imanes: qué ocurre si compras una funda equivocada",
+      "level": 2,
+      "paragraphs": [
+        "Tanto el Libra H2O como el Libra 2 dependen de un sensor magnético Hall bajo el frontal para activar el modo de reposo automático al cerrar la cubierta. Cuando los milímetros del marco no coinciden, las pestañas de policarbonato no enganchan en las esquinas y la tapa frontal queda ligeramente desplazada respecto al sensor interno.",
+        "El resultado práctico en el uso diario son pantallas que no se apagan al cerrar la tapa —agotando la batería con la luz frontal encendida— o cortes repentinos al doblar la cubierta hacia atrás para leer a una mano. En Amazon también circulan fundas universales con cuatro gomas elásticas en las esquinas que anuncian compatibilidad para ambos modelos; aunque sujetan el lector físicamente, suelen carecer de imán calibrado y dejan las gomas tapando parte del bisel junto a los botones."
+      ]
+    },
+    {
+      "id": "como-identificar-tu-modelo-kobo-antes-de-comprar",
+      "heading": "Cómo identificar tu Kobo en 10 segundos y qué funda sí sirve para ambos",
+      "level": 2,
+      "paragraphs": [
+        "Antes de pedir cualquier accesorio en Amazon o en la tienda oficial, comprueba el código exacto de tu equipo de dos maneras rápidas: entra en el menú Más > Configuración > Información del dispositivo dentro del sistema del eReader, o mira la serigrafía en letra pequeña del borde inferior junto al puerto de carga. Si ves N873 tienes un Kobo Libra H2O; si aparece N418 es un Kobo Libra 2; y si marca N428 se trata del Kobo Libra Colour.",
+        "El único tipo de funda que sí puedes compartir entre el Libra H2O, el Libra 2 y el Libra Colour sin preocuparte por los milímetros es una bolsa acolchada o sleeve con cremallera pensada para eReaders anchos de 7 pulgadas. Al no llevar cuna rígida ni recortes para puertos, cualquier estuche acolchado con al menos 150 × 170 mm de espacio interior protegerá cualquiera de las tres generaciones dentro de la mochila."
+      ],
+      "bullets": [
+        "Código N873 + puerto Micro-USB = Kobo Libra H2O (2019).",
+        "Código N418 + puerto USB-C + 9,0 mm de grosor = Kobo Libra 2 (2021).",
+        "Código N428 + pantalla a color + 8,3 mm = Kobo Libra Colour (2024)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Una funda flexible de silicona del Kobo Libra H2O sirve para el Kobo Libra 2?",
+      "answer": "No es recomendable. Aunque el TPU blando pueda ceder esos 2,6 mm extra de altura, el grosor de 9,0 mm del Libra 2 deforma los bordes y, sobre todo, el recorte trasero para el botón de encendido y la abertura inferior del Micro-USB no coinciden con el puerto USB-C del Libra 2."
+    },
+    {
+      "question": "¿Las fundas del Kobo Libra 2 (N418) valen para el nuevo Kobo Libra Colour (N428)?",
+      "answer": "No en el caso de las fundas rígidas o SleepCover oficiales. Aunque ambos usan USB-C y miden 144,6 mm de ancho, el Libra Colour es más delgado (8,3 mm frente a 9,0 mm) y ligeramente más corto (161,0 mm frente a 161,6 mm), por lo que baila en una cuna de Libra 2."
+    },
+    {
+      "question": "¿Qué funda puedo comprar si quiero que sirva para Libra H2O y Libra 2?",
+      "answer": "Solo las bolsas acolchadas (sleeves) con cremallera o los estuches universales tipo sobre con al menos 150 mm de anchura interna. En ellas caben sin problemas los 144–144,6 mm de ancho asimétrico de ambos modelos sin depender de recortes para botones ni conectores."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-kobo-clara-colour-y-bw",
+    "mejores-fundas-kobo-libra-colour",
+    "kobo-sleepcover-oficial-vs-tudia-moko",
+    "mejores-fundas-onyx-boox-palma-y-go-color-7"
+  ]
+}

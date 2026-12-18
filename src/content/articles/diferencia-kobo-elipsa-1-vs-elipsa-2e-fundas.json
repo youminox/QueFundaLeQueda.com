@@ -1,0 +1,205 @@
+{
+  "id": 86,
+  "slug": "diferencia-kobo-elipsa-1-vs-elipsa-2e-fundas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fundas-kobo-ereaders",
+  "title": "Kobo Elipsa 1 vs Elipsa 2E: ¿Comparten Funda?",
+  "metaDescription": "Guía práctica sobre funda kobo elipsa 1 sirve elipsa 2e. Respuesta directa con medidas exactas en milímetros, códigos de modelo y consejos para evitar.",
+  "primaryKeyword": "funda kobo elipsa 1 sirve elipsa 2e",
+  "secondaryKeywords": [
+    "funda kobo elipsa 1 sirve elipsa 2e guia",
+    "funda kobo elipsa 1 sirve elipsa 2e medidas",
+    "compatibilidad funda kobo elipsa 1 sirve elipsa 2e",
+    "evitar errores fundas kobo ereaders"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "Kobo Elipsa (1ª Gen, 2021) y Kobo Elipsa 2E (2ª Gen, 2023)",
+    "modelCodes": "N604 (Kobo Elipsa 1) · N605 (Kobo Elipsa 2E)",
+    "screenSize": "10.3\"",
+    "dimensionsMm": "193 × 227,5 × 7,6 mm (Elipsa 1) · 193 × 227 × 7,5 mm (Elipsa 2E)",
+    "keyAlert": "Las SleepCover oficiales de Kobo NO son intercambiables entre N604 y N605 por el anclaje magnético, el sensor Hall y el alojamiento distinto del Stylus."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-11",
+  "publishedAt": "2027-01-11",
+  "updatedAt": "2027-01-11",
+  "readTime": "7 min de lectura",
+  "wordCount": 1426,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En fundas oficiales o carcasas rígidas a medida, la respuesta a si una funda kobo elipsa 1 sirve elipsa 2e es no. Aunque ambos comparten pantalla de 10.3 pulgadas y unas medidas casi idénticas (193 × 227,5 × 7,6 mm frente a 193 × 227 × 7,5 mm), Kobo modificó el anclaje magnético de la SleepCover, la disposición de imanes del sensor de reposo y el hueco moldeado para el Kobo Stylus 2. Solo las fundas universales tipo sobre sirven para los dos.",
+  "products": [
+    {
+      "name": "Kobo Elipsa 2E SleepCover",
+      "badge": "Oficial Exclusiva N605",
+      "bestFor": "Usuarios del Kobo Elipsa 2E que quieren acoplamiento magnético limpio y hueco exacto para el Kobo Stylus 2",
+      "compatibility": "Exclusiva Kobo Elipsa 2E (código N605, 193 × 227 × 7,5 mm)",
+      "material": "Plástico reciclado (más del 85 % reciclado, con plástico recuperado de océanos) y forro suave",
+      "weight": "~340 g",
+      "priceRange": "65–72 € / $69–$70",
+      "keySpecs": [
+        "Encendido y reposo automático mediante imán calibrado para el N605",
+        "Ranura integrada pensada para sujetar el Kobo Stylus 2 recargable"
+      ],
+      "pros": [
+        "Permite separar el lector fácilmente gracias a su lomo magnético sin carcasa gruesa",
+        "Fabricación ecológica muy resistente para uso diario en escritorio"
+      ],
+      "cons": [
+        "No incluye soporte plegable para apoyarlo inclinado ni vale para el Elipsa 1"
+      ],
+      "analysis": "La Kobo Elipsa 2E SleepCover está diseñada específicamente para el chasis N605 de 2023. Su lomo magnético sujeta el lector al instante sin añadir marcos voluminosos alrededor de la pantalla de 10.3 pulgadas y aloja el Kobo Stylus 2 en su hueco dedicado, aunque prescinde del atril plegable de la primera generación.",
+      "queryES": "Kobo Elipsa 2E SleepCover funda oficial",
+      "queryUS": "Kobo Elipsa 2E SleepCover official case"
+    },
+    {
+      "name": "MoKo Elipsa 2E",
+      "badge": "Transporte Universal 10–11\"",
+      "bestFor": "Proteger tanto el Kobo Elipsa 1 como el 2E en mochila sin depender de imanes ni moldes rígidos",
+      "compatibility": "Compatible por medidas con Kobo Elipsa 1 (N604) y Elipsa 2E (N605) en formato sobre acolchado 10–11\"",
+      "material": "Exterior textil repelente al agua con acolchado interior de espuma suave y cremallera",
+      "weight": "~130–160 g",
+      "priceRange": "15–22 € / $16–$22",
+      "keySpecs": [
+        "Bolsillo adicional para guardar el Kobo Stylus y el cable USB-C",
+        "Sin interferencias con los imanes de escritura del digitalizador"
+      ],
+      "pros": [
+        "Sirve si cambias de Elipsa 1 a Elipsa 2E y prefieres escribir con el lector desnudo",
+        "Precio mucho más económico que la cubierta oficial de Kobo"
+      ],
+      "cons": [
+        "No ofrece reposo magnético automático al guardar el lector"
+      ],
+      "analysis": "Como MoKo no fabrica una carcasa rígida dedicada exclusivamente al N605, su formato más fiable en Amazon para este tamaño es el estuche acolchado de 10–11 pulgadas. Resulta ideal para quienes leen y anotan con el Elipsa sin funda puesta y solo necesitan protección segura en desplazamientos.",
+      "queryES": "MoKo funda estuche 10 pulgadas Kobo Elipsa 2E",
+      "queryUS": "MoKo 10 inch sleeve case Kobo Elipsa 2E"
+    }
+  ],
+  "sections": [
+    {
+      "id": "respuesta-directa-funda-elipsa-1-en-elipsa-2e",
+      "heading": "Por qué casi comparten medidas pero no comparten SleepCover",
+      "level": 2,
+      "paragraphs": [
+        "Al buscar en tiendas online si una funda kobo elipsa 1 sirve elipsa 2e, es fácil confundirse porque la ficha técnica parece calcada. Ambos son lectores de tinta electrónica de 10.3 pulgadas orientados a tomar notas manuscritas, con puerto USB-C, el mismo botón de encendido y apenas medio milímetro de diferencia en altura y grosor.",
+        "Sin embargo, esa mínima variación exterior esconde cambios internos importantes. Kobo rediseñó por completo la filosofía de la SleepCover entre el Elipsa original de 2021 (N604) y el Elipsa 2E de 2023 (N605): cambió el sistema de sujeción trasera, recolocó los imanes de detección y adaptó el espacio lateral al nuevo Kobo Stylus 2. Intentar forzar la cubierta oficial antigua en el modelo nuevo deja el equipo mal sujeto o falla el encendido automático."
+      ]
+    },
+    {
+      "id": "tabla-medidas-exactas-kobo-elipsa-1-vs-2e",
+      "heading": "Medidas en milímetros, códigos N y diferencias clave entre N604 y N605",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar cualquier accesorio en Amazon o en tiendas de segunda mano, conviene comparar frente a frente los datos físicos reales de las dos generaciones. Fíjate sobre todo en el código de modelo y en la forma en que cada funda interactúa con el lápiz óptico y la tapa frontal."
+      ],
+      "table": {
+        "caption": "Comparativa técnica de chasis y fundas entre Kobo Elipsa 1 y Kobo Elipsa 2E",
+        "headers": [
+          "Característica",
+          "Kobo Elipsa 1 (2021)",
+          "Kobo Elipsa 2E (2023)",
+          "Impacto en la funda"
+        ],
+        "rows": [
+          [
+            "Código de modelo",
+            "N604",
+            "N605",
+            "Identificador obligatorio en la ficha de compra"
+          ],
+          [
+            "Medidas exactas (mm)",
+            "193 × 227,5 × 7,6 mm",
+            "193 × 227 × 7,5 mm",
+            "Carcasas rígidas pueden apretar o quedar holgadas"
+          ],
+          [
+            "Peso del lector",
+            "383 g",
+            "390 g",
+            "Imanes traseros pensados para cada reparto"
+          ],
+          [
+            "Anclaje SleepCover oficial",
+            "Bandeja envolvente + imanes de borde",
+            "Acoplamiento magnético directo al lomo",
+            "Incompatibles entre sí de forma oficial"
+          ],
+          [
+            "Soporte de mesa integrado",
+            "Sí (tapa plegable tipo origami)",
+            "No (tapa plana protectora)",
+            "Cambia por completo el grosor de la cubierta"
+          ],
+          [
+            "Lápiz compatible",
+            "Kobo Stylus (pila AAAA)",
+            "Kobo Stylus 2 (USB-C, más ligero)",
+            "Hueco y sujeción lateral distintos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "anclaje-magnetico-y-soporte-entre-generaciones",
+      "heading": "Del soporte plegable del Elipsa 1 al diseño magnético plano del Elipsa 2E",
+      "level": 2,
+      "paragraphs": [
+        "La primera gran diferencia física al sostener ambas fundas está en su estructura. La SleepCover original del Kobo Elipsa 1 utilizaba un marco semirrígido donde encajaba el lector y una tapa frontal articulada que se doblaba en triángulo para hacer de atril sobre el escritorio. Era muy práctica para leer documentos largos, pero pesada y algo aparatosa en mano.",
+        "Con la Kobo Elipsa 2E SleepCover, la marca apostó por plástico reciclado y un formato magnético mucho más limpio: el N605 se acopla por magnetismo directamente a la cubierta trasera sin rodear todo el marco de pantalla, facilitando quitarla en un segundo cuando quieres escribir cómodo. A cambio, la tapa del 2E es totalmente plana y no se pliega como soporte."
+      ],
+      "callout": {
+        "label": "Cuidado con los listados dobles en Amazon",
+        "text": "Algunos vendedores genéricos anuncian sus carcasas como válidas para ambos modelos porque la silueta exterior coincide en 193 × 227 mm. Comprueba en las reseñas si el imán de reposo automático responde bien en el N605 antes de pedir."
+      }
+    },
+    {
+      "id": "diferencia-kobo-stylus-1-vs-stylus-2-en-funda",
+      "heading": "El detalle del lápiz: Kobo Stylus 1 frente al Kobo Stylus 2",
+      "level": 2,
+      "paragraphs": [
+        "Incluso cuando una funda de terceros consigue sujetar físicamente el cuerpo del Elipsa 2E dentro del molde del Elipsa 1, suele fallar en el alojamiento del lápiz. El primer Kobo Stylus funciona con una pila AAAA, es más grueso en el cuerpo cilíndrico y carece de goma magnética en la parte trasera.",
+        "En cambio, el Kobo Stylus 2 que acompaña al Elipsa 2E es alrededor de un 25 % más ligero, incorpora batería recargable por USB-C, goma de borrar en el extremo superior y un lateral plano magnetizado. Por eso, la cuna moldeada dentro de una funda antigua puede dejar demasiado holgado el Stylus 2 o impedir que se acople magnéticamente al borde del dispositivo."
+      ],
+      "bullets": [
+        "El Kobo Stylus original requiere un canal interior más ancho por el compartimento de pila AAAA.",
+        "El Kobo Stylus 2 necesita acceso libre al borde lateral o una presilla ajustada a su perfil más delgado.",
+        "Nunca uses fundas con imanes muy potentes mal colocados sobre la zona de escritura, ya que pueden desviar la puntería del trazo."
+      ]
+    },
+    {
+      "id": "como-comprobar-modelo-y-elegir-funda-correcta",
+      "heading": "Cómo verificar si tienes el N604 o N605 y evitar devoluciones",
+      "level": 2,
+      "paragraphs": [
+        "Como ambos modelos son idénticos de frente a simple vista, la forma más rápida de salir de dudas antes de pedir funda es mirar la parte trasera inferior del lector o revisar el menú del sistema en Configuración > Información del dispositivo. El modelo original de 2021 muestra el código N604 y suele tener carcasa trasera en tono negro mate liso, mientras que el Elipsa 2E de 2023 indica N605 y luce una trasera texturizada con plásticos reciclados.",
+        "Si ya posees una funda del Elipsa 1 y acabas de actualizar al 2E, aprovecha únicamente las fundas tipo sobre acolchado o estuches de cremallera de 10.3 pulgadas como el de MoKo. Para uso diario con encendido automático y sujeción fiable del Kobo Stylus 2, merece la pena ir a por la Kobo Elipsa 2E SleepCover oficial o una funda folio específica para el código N605."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar una funda rígida genérica del Kobo Elipsa 1 en el Elipsa 2E?",
+      "answer": "En fundas blandas o tipo libro con bandas elásticas suele entrar por medidas (193 × 227 mm), pero en carcasas rígidas a medida puede quedar tirante o fallar el sensor magnético de reposo. Revisa siempre que la ficha especifique compatibilidad con el código N605."
+    },
+    {
+      "question": "¿La SleepCover oficial del Kobo Elipsa 2E sirve como soporte de mesa?",
+      "answer": "No. A diferencia de la funda de primera generación que incluía pliegues tipo origami para inclinar la pantalla, la Kobo Elipsa 2E SleepCover tiene una tapa frontal completamente plana enfocada en proteger la pantalla y aligerar el conjunto."
+    },
+    {
+      "question": "¿El Kobo Stylus 2 cabe en el hueco de la funda del primer Elipsa?",
+      "answer": "Entrar puede entrar porque es algo más ligero y fino que el Stylus original de pila AAAA, pero al tener otro diámetro y un perfil lateral plano queda suelto en moldes rígidos antiguos y corres el riesgo de perderlo dentro de la mochila."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-kobo-clara-colour-y-bw",
+    "mejores-fundas-kobo-libra-colour",
+    "kobo-clara-colour-bw-sleepcover-oficial",
+    "mejores-fundas-kobo-libra-2-y-elipsa-2e"
+  ]
+}

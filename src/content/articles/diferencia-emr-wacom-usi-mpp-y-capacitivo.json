@@ -1,0 +1,225 @@
+{
+  "id": 95,
+  "slug": "diferencia-emr-wacom-usi-mpp-y-capacitivo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "protectores-y-lapices",
+  "title": "Wacom EMR vs USI 2.0 vs MPP: Guía de Protocolos",
+  "metaDescription": "Guía práctica sobre diferencia lapiz emr usi mpp. Respuesta directa con medidas exactas en milímetros, códigos de modelo y consejos para evitar errores.",
+  "primaryKeyword": "diferencia lapiz emr usi mpp",
+  "secondaryKeywords": [
+    "diferencia lapiz emr usi mpp guia",
+    "diferencia lapiz emr usi mpp medidas",
+    "compatibilidad diferencia lapiz emr usi mpp",
+    "evitar errores protectores y lapices"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "Samsung Galaxy Tab S9/S10, Microsoft Surface, Kobo Libra Colour, Pixel Tablet y Fire Max 11",
+    "modelCodes": "SM-X510, SM-X710, SM-X910 / N428 / Surface Pro 9-11",
+    "screenSize": "7\" / 10.9\" / 11\" / 12.4\" / 14.6\"",
+    "dimensionsMm": "Puntas: 0.7 mm (EMR) / 1.0–1.5 mm (USI y MPP) / 6–8 mm (capacitivo pasivo)",
+    "keyAlert": "EMR, USI 2.0 y MPP son incompatibles entre sí. Un lápiz capacitivo universal sirve en cualquier panel, pero sin presión ni rechazo de palma."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-16",
+  "publishedAt": "2027-01-16",
+  "updatedAt": "2027-01-16",
+  "readTime": "6 min de lectura",
+  "wordCount": 1231,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia lapiz emr usi mpp reside en cómo la pantalla detecta la punta y alimenta el lápiz. Wacom EMR es pasivo (sin batería) por inducción electromagnética, usado en Galaxy Tab S y reMarkable. USI 2.0 es un estándar activo abierto para Chromebooks, Pixel Tablet y Fire Max 11. MPP 2.0 es el protocolo activo de Microsoft Surface y Kobo Libra Colour (N428). Ninguno funciona en pantallas de otro estándar.",
+  "products": [
+    {
+      "name": "Staedtler Noris Digital",
+      "badge": "Estándar Wacom EMR",
+      "bestFor": "Escribir en Samsung Galaxy Tab S, reMarkable o BOOX sin cargar baterías",
+      "compatibility": "Galaxy Tab S9 FE (SM-X510), S9 (SM-X710), S9 Ultra (SM-X910), reMarkable 2 y Wacom One",
+      "material": "Cuerpo Wopex hexagonal (Clásico) o triangular con borrador (Jumbo)",
+      "weight": "8.7 g (Clásico) / 10 g (Jumbo)",
+      "priceRange": "29–42 € / $32–$45",
+      "keySpecs": [
+        "Wacom EMR pasivo sin pilas",
+        "4.096 niveles y punta de 0.7 mm",
+        "175 × 7.5 mm (Clásico) o 140 × 9.1 mm (Jumbo)"
+      ],
+      "pros": [
+        "Cero cables ni Bluetooth",
+        "Activación con presión mínima",
+        "Incluye 5 puntas de repuesto"
+      ],
+      "cons": [
+        "Incompatible con iPad, Surface o USI",
+        "Sin botón lateral ni imán en el Clásico"
+      ],
+      "analysis": "Con solo 8.7 g y 175 × 7.5 mm en versión clásica, este lápiz Wacom EMR ofrece 4.096 niveles de presión sin batería interna. Si montas un protector textura papel, vigila el desgaste de sus puntas blandas de 0.7 mm.",
+      "queryES": "Staedtler Noris Digital EMR",
+      "queryUS": "Staedtler Noris Digital EMR stylus"
+    },
+    {
+      "name": "Metapen M2",
+      "badge": "Protocolo MPP 2.0",
+      "bestFor": "Usuarios de Microsoft Surface y Kobo compatibles con MPP",
+      "compatibility": "Microsoft Surface Pro/Go, Kobo Libra Colour (N428), Kobo Sage y portátiles Windows MPP 2.0",
+      "material": "Aleación de aluminio con punta POM de 1.0 mm",
+      "weight": "14 g",
+      "priceRange": "28–39 € / $29–$39",
+      "keySpecs": [
+        "Microsoft Pen Protocol (MPP 2.0)",
+        "4.096 niveles e inclinación 50°",
+        "154 × 9 mm con carga USB-C"
+      ],
+      "pros": [
+        "Borrador trasero y botón lateral",
+        "Hasta 100 horas por carga",
+        "Fijación magnética en Surface"
+      ],
+      "cons": [
+        "No sirve en Galaxy Tab ni USI",
+        "En Kobo N428 invierte los botones"
+      ],
+      "analysis": "El Metapen M2 mide 154 × 9 mm y pesa 14 g bajo protocolo MPP 2.0. Escribe al instante en Surface y Kobo Libra Colour (N428), aunque en Kobo conviene recordar que el borrador y el subrayador invierten su función respecto al lápiz oficial.",
+      "queryES": "Metapen M2 lapiz MPP Surface Kobo",
+      "queryUS": "Metapen M2 MPP 2.0 stylus"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-cada-protocolo-emr-usi-mpp",
+      "heading": "Cómo se comunican Wacom EMR, USI 2.0, MPP y un lápiz capacitivo",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más habitual al comprar un stylus es dar por hecho que cualquier punta fina vale para cualquier tablet. Pantalla y lápiz deben compartir protocolo eléctrico. Wacom EMR (Resonancia Electromagnética) coloca una lámina bajo el panel que genera un campo magnético: al acercar la punta a menos de 10 mm, la bobina del lápiz recoge energía por inducción y devuelve presión e inclinación sin batería.",
+        "Por su parte, USI 2.0 y MPP 2.0 son estándares activos electrostáticos: usan la matriz táctil del panel y envían pulsos desde la punta, por lo que requieren pila AAAA o batería interna. Un lápiz capacitivo universal solo imita la conductividad del dedo."
+      ],
+      "bullets": [
+        "Wacom EMR: energía inductiva desde la pantalla, sin carga ni Bluetooth.",
+        "USI 2.0: estándar abierto para Chromebooks y tablets Android compatibles.",
+        "MPP 2.0: protocolo de Microsoft en Surface y lectores Kobo modernos.",
+        "Capacitivo universal: funciona en cualquier panel, sin presión."
+      ]
+    },
+    {
+      "id": "tabla-comparativa-medidas-presion-latencia",
+      "heading": "Diferencia lápiz EMR, USI 2.0, MPP y capacitivo en datos y milímetros",
+      "level": 2,
+      "paragraphs": [
+        "Además de la compatibilidad eléctrica, cada protocolo define el grosor de la punta y la latencia del trazo. Las puntas EMR miden en torno a 0.7 mm (S Pen o Staedtler Noris), mientras USI y MPP montan puntas rígidas de polímero POM de 1.0 a 1.5 mm para alojar el electrodo metálico.",
+        "Para valorar la diferencia lapiz emr usi mpp medidas y respuesta al escribir o ilustrar, revisa los valores reales de cada tecnología antes de elegir lápiz o lámina protectora."
+      ],
+      "table": {
+        "caption": "Comparativa técnica de protocolos de lápices digitales",
+        "headers": [
+          "Parámetro",
+          "Wacom EMR",
+          "USI 2.0",
+          "MPP 2.0",
+          "Capacitivo"
+        ],
+        "rows": [
+          [
+            "Energía",
+            "Pasivo (sin pila)",
+            "Activo (USB-C / NFC WLC)",
+            "Activo (USB-C / AAAA)",
+            "Pasivo o USB-C básico"
+          ],
+          [
+            "Presión",
+            "4.096 niveles",
+            "4.096 niveles",
+            "4.096 niveles",
+            "0 niveles"
+          ],
+          [
+            "Inclinación",
+            "Hasta ±60°",
+            "Nativa en 2.0 (~60°)",
+            "Hasta 50°",
+            "No"
+          ],
+          [
+            "Latencia",
+            "<10–15 ms",
+            "12–20 ms",
+            "~20 ms (10 ms en 2.6)",
+            "25–45 ms"
+          ],
+          [
+            "Punta (mm)",
+            "0.7 mm",
+            "1.0–1.5 mm",
+            "1.0–1.2 mm",
+            "6–8 mm / 1.5 mm"
+          ],
+          [
+            "Rechazo palma",
+            "Nativo hardware",
+            "Nativo hardware",
+            "Nativo hardware",
+            "Nulo o por app"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "wacom-emr-ventajas-en-samsung-remarkable-y-boox",
+      "heading": "Wacom EMR: Samsung Galaxy Tab S, reMarkable y BOOX",
+      "level": 2,
+      "paragraphs": [
+        "Las Samsung Galaxy Tab S9 FE (SM-X510), S9 (SM-X710) y S9 Ultra (SM-X910) llevan digitalizador Wacom EMR. Puedes usar indistintamente el S Pen, un Staedtler Noris Digital o el lápiz de un reMarkable 2 y Kindle Scribe. Al no llevar batería, pesan entre 8 y 12 g y activan el trazo con mínima fuerza.",
+        "Vigila dos detalles: las Galaxy Tab A9 y A9+ carecen de capa EMR y solo aceptan lápices capacitivos universales. Además, en fundas con imanes traseros mal apantallados, el campo magnético puede desviar ligeramente el trazo sobre esa zona."
+      ],
+      "callout": {
+        "label": "Ojo con protectores mate y puntas EMR",
+        "text": "Las láminas con textura de papel lijan rápido las puntas blandas EMR de 0.7 mm; si notas el trazo plano, cambia a recambios duros de POM o titanio."
+      }
+    },
+    {
+      "id": "usi-2-y-mpp-2-en-chromebooks-surface-kobo-y-fire-max",
+      "heading": "USI 2.0 vs MPP 2.0: Pixel Tablet, Fire Max 11, Surface y Kobo",
+      "level": 2,
+      "paragraphs": [
+        "USI 2.0 nació como estándar abierto sin emparejamiento Bluetooth: Google Pixel Tablet, Amazon Fire Max 11 y Lenovo Chromebook Duet 3/5 ofrecen 4.096 niveles e inclinación al instante, además de carga inalámbrica NFC WLC opcional.",
+        "MPP 2.0 domina en Microsoft Surface (Pro 9-11 y Go), convertibles Windows y Kobo Libra Colour (N428), Sage y Elipsa 2E. Sus señales son incompatibles: un lápiz USI no funciona en Surface o Kobo N428, ni un Metapen M2 en Fire Max 11."
+      ],
+      "bullets": [
+        "USI 2.0: Google Pixel Tablet, Amazon Fire Max 11 y Lenovo Chromebook Duet 3/5.",
+        "MPP 2.0: Microsoft Surface, Kobo Libra Colour (N428), Kobo Sage y Kobo Elipsa 2E.",
+        "iPadOS y tablets Lenovo Android con AES quedan fuera de EMR, USI y MPP."
+      ]
+    },
+    {
+      "id": "lapiz-capacitivo-universal-y-evitar-errores-compra",
+      "heading": "Capacitivo universal y cómo evitar errores al comprar en Amazon",
+      "level": 2,
+      "paragraphs": [
+        "Los lápices capacitivos universales se dividen en pasivos (punta de goma de 6 a 8 mm o disco transparente, sin batería) y activos genéricos por USB-C (punta POM de 1.5 mm que emite un pulso eléctrico para simular un dedo fino). Sirven para firmar o navegar en cualquier móvil o tablet básica sin emparejamiento, pero carecen de niveles reales de presión.",
+        "Para evitar errores protectores y lapices al comprar, identifica primero el código de tu dispositivo (por ejemplo SM-X510, N428 o A2696) antes de fijarte en el precio del stylus. Si tu pantalla no declara soporte EMR, USI 2.0, MPP o Apple Pencil, cualquier lápiz activo de esos protocolos será dinero perdido."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Funciona un lápiz Wacom EMR como el S Pen en un iPad o una Surface?",
+      "answer": "No. Ni los iPad ni las Microsoft Surface llevan lámina inductiva Wacom EMR bajo el cristal. Un S Pen o un Staedtler Noris Digital no generará ningún trazo en un iPad ni en pantallas MPP o USI."
+    },
+    {
+      "question": "¿Qué diferencia hay entre USI 1.0 y USI 2.0?",
+      "answer": "USI 2.0 añade compatibilidad con paneles in-cell más finos, mejora la inclinación, reduce latencia e introduce carga inalámbrica opcional por NFC (WLC). Los lápices USI 2.0 suelen funcionar en pantallas USI 1.0, pero no al revés en modelos recientes."
+    },
+    {
+      "question": "¿Afectan los protectores textura papel a los lápices EMR, USI o MPP?",
+      "answer": "Los tres protocolos atraviesan láminas mate o cristales finos sin perder precisión. Sin embargo, el acabado rugoso acelera el desgaste de las puntas blandas EMR de 0.7 mm frente a las puntas duras POM de MPP y USI."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-protectores-pantalla-textura-papel-ipad-tablets",
+    "mejores-lapices-digitales-ipad-y-tablets-amazon",
+    "esr-paper-feel-magnetico-desmontable-analisis",
+    "bellemond-kent-paper-protector-ipad-analisis"
+  ]
+}

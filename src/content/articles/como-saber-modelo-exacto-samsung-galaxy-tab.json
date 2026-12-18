@@ -1,0 +1,234 @@
+{
+  "id": 35,
+  "slug": "como-saber-modelo-exacto-samsung-galaxy-tab",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fundas-samsung-tab",
+  "title": "Cómo Saber tu Modelo Exacto de Samsung Tab (SM-X)",
+  "metaDescription": "Guía práctica sobre como saber modelo samsung galaxy tab. Respuesta directa con medidas exactas en milímetros, códigos de modelo y consejos para evitar.",
+  "primaryKeyword": "como saber modelo samsung galaxy tab",
+  "secondaryKeywords": [
+    "como saber modelo samsung galaxy tab guia",
+    "como saber modelo samsung galaxy tab medidas",
+    "compatibilidad como saber modelo samsung galaxy tab",
+    "evitar errores fundas samsung tab"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "Galaxy Tab A9 / A9+, S6 Lite, S8, S9 / S9 FE / S9+, S10+ / S10 FE y S9/S10 Ultra",
+    "modelCodes": "SM-X110, SM-X210, SM-X510, SM-X520, SM-X610, SM-X710, SM-X810, SM-X820, SM-X910, SM-X920, SM-P610/P620",
+    "screenSize": "8,7\" / 10,4\" / 10,9\" / 11\" / 12,4\" / 14,6\"",
+    "dimensionsMm": "211,0 × 124,7 mm (A9) hasta 326,4 × 208,6 mm (Ultra)",
+    "keyAlert": "Varias Galaxy Tab comparten diagonal de 11\" o 12,4\", pero varían en milímetros, posición de cámara y pines POGO."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-18",
+  "publishedAt": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para saber qué modelo exacto de Samsung Galaxy Tab tienes, abre Ajustes > Acerca de la tableta y revisa el campo «Nombre del modelo» (por ejemplo, SM-X210, SM-X510 o SM-X820). Si la pantalla no enciende, busca el código grabado en letra pequeña en la parte trasera inferior junto al logo de Samsung o en la etiqueta de la caja original.",
+  "products": [
+    {
+      "name": "Spigen Rugged Armor Pro",
+      "badge": "Ajuste Antigolpes por Código",
+      "bestFor": "Usuarios que quieren protección robusta en esquinas con compartimento seguro para S Pen",
+      "compatibility": "Moldes dedicados según código exacto (Tab A9+, S9, S9 FE, S10 FE, S9+ y S10+)",
+      "material": "TPU flexible con refuerzo Air Cushion y tapa frontal de poliuretano",
+      "weight": "260–360 g",
+      "priceRange": "32–44 € / $34–$45",
+      "keySpecs": [
+        "Recortes precisos para micrófonos y altavoces por modelo",
+        "Ranura lateral integrada para guardar el S Pen",
+        "Tapa plegable con cierre magnético y reposo automático"
+      ],
+      "pros": [
+        "Absorción de impactos superior en esquinas",
+        "Tapa firme con imán lateral seguro"
+      ],
+      "cons": [
+        "Añade grosor respecto a fundas magnéticas",
+        "No sirve entre Tab A9+ y Tab S9 pese a medir 11 pulgadas"
+      ],
+      "analysis": "Spigen fabrica cada Rugged Armor Pro con tolerancias muy cerradas para cada chasis SM-X. Confirmar tu código antes de pedir evita forzar los botones de volumen o tapar la cámara, especialmente entre la Tab A9+ de 11 pulgadas y la gama Tab S9 o S9 FE.",
+      "queryES": "Spigen Rugged Armor Pro Samsung Galaxy Tab",
+      "queryUS": "Spigen Rugged Armor Pro Samsung Galaxy Tab"
+    },
+    {
+      "name": "JETech Folio",
+      "badge": "Económica y Fina por Modelo",
+      "bestFor": "Protección ligera diaria a bajo precio con tapa triple de soporte",
+      "compatibility": "Versiones específicas para Tab A9, A9+, S6 Lite, S9, S9 FE y S10+",
+      "material": "Poliuretano exterior, microfibra interior y carcasa trasera rígida o TPU",
+      "weight": "185–265 g",
+      "priceRange": "13–21 € / $14–$22",
+      "keySpecs": [
+        "Activación y bloqueo automático mediante imán",
+        "Dos ángulos de apoyo para vídeo y escritura",
+        "Perfil delgado fácil de llevar en mochila"
+      ],
+      "pros": [
+        "Relación calidad-precio excelente",
+        "Muy ligera para lectura o transporte diario"
+      ],
+      "cons": [
+        "Protección moderada ante caídas fuertes",
+        "Variantes antiguas de S6 Lite cambian ligeramente el imán"
+      ],
+      "analysis": "La JETech Folio ofrece un ajuste limpio siempre que selecciones el código exacto en la ficha de Amazon. Como utiliza cuna ceñida en las cuatro esquinas, esos dos o tres milímetros de diferencia entre una Tab A9+ (257,1 mm) y una Tab S9 (254,3 mm) impiden intercambiarlas.",
+      "queryES": "JETech funda Samsung Galaxy Tab",
+      "queryUS": "JETech case Samsung Galaxy Tab"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ver-codigo-sm-x-en-ajustes",
+      "heading": "Cómo ver el código SM-X dentro de Ajustes en 15 segundos",
+      "level": 2,
+      "paragraphs": [
+        "El método más rápido y fiable sobre como saber modelo samsung galaxy tab no requiere medir nada ni desmontar la funda actual. Abre la aplicación Ajustes de tu tablet, baja hasta el final del menú izquierdo y entra en «Acerca de la tableta» (en algunas versiones de One UI aparece como «Información de la tableta»).",
+        "Justo debajo del nombre comercial verás una referencia alfanumérica que empieza por SM-X, SM-P o SM-T seguida de tres dígitos y, a veces, una letra final como B o N. Los tres números identifican la generación y el tamaño exactos, mientras que el último dígito suele indicar si es solo Wi-Fi (acabado en 0 o 3) o LTE/5G (acabado en 5, 6 o 9)."
+      ],
+      "bullets": [
+        "Ejemplo práctico: SM-X210 (Wi-Fi) y SM-X216B (5G) corresponden ambos a la Galaxy Tab A9+ de 11 pulgadas.",
+        "En gama Fan Edition: SM-X510/X516 identifica la Tab S9 FE y SM-X520/X526 la nueva Tab S10 FE."
+      ]
+    },
+    {
+      "id": "buscar-codigo-fisico-en-carcasa-y-caja",
+      "heading": "Dónde mirar si la tablet no enciende o no tiene batería",
+      "level": 2,
+      "paragraphs": [
+        "Si necesitas comprar una funda o un cristal templado pero la tablet está descargada o tiene la pantalla dañada, dale la vuelta y examina el borde inferior de la carcasa trasera bajo buena luz. Samsung graba allí en tipografía muy fina el código «Model: SM-X...», el número de serie y las certificaciones regulatorias.",
+        "Como alternativa, revisa la pegatina lateral blanca de la caja original, la factura electrónica de compra o el dispositivo vinculado dentro de tu cuenta de Samsung desde el móvil o el navegador. Si usas la aplicación Samsung Members instalada en la propia tablet, el apartado de diagnóstico también muestra el identificador exacto del hardware."
+      ],
+      "callout": {
+        "label": "Wi-Fi vs 5G en fundas",
+        "text": "Una versión Wi-Fi (SM-X510) y su equivalente 5G (SM-X516B) comparten exactamente las mismas dimensiones externas y fundas, salvo que una funda muy cerrada tape la bandeja de tarjeta SIM/microSD."
+      }
+    },
+    {
+      "id": "tabla-codigos-sm-x-y-medidas-exactas",
+      "heading": "Tabla maestra de códigos SM-X y medidas en milímetros",
+      "level": 2,
+      "paragraphs": [
+        "Para comprobar de un vistazo qué funda encaja en tu equipo sin fiarte solo de las pulgadas anunciadas en el título del vendedor, consulta esta tabla con las dimensiones oficiales de Samsung en milímetros (alto × ancho × grosor).",
+        "Presta atención especial a los modelos de 10,9 y 11 pulgadas, porque es donde más errores de compra ocurren en Amazon: la Galaxy Tab A9+ es casi tres milímetros más larga y ancha que la Tab S9, lo que hace imposible compartir carcasas rígidas o protectores de pantalla."
+      ],
+      "table": {
+        "caption": "Códigos de modelo Samsung Galaxy Tab, dimensiones en mm y compatibilidad de fundas",
+        "headers": [
+          "Modelo comercial",
+          "Códigos SM-X / P / T",
+          "Pantalla",
+          "Dimensiones (mm)",
+          "Clave de compatibilidad"
+        ],
+        "rows": [
+          [
+            "Galaxy Tab A9",
+            "SM-X110 / SM-X115",
+            "8,7\"",
+            "211,0 × 124,7 × 8,0",
+            "Chasis compacto único; no vale la funda de Tab A7 Lite"
+          ],
+          [
+            "Galaxy Tab A9+",
+            "SM-X210 / SM-X216",
+            "11,0\"",
+            "257,1 × 168,7 × 6,9",
+            "Sin pines POGO ni S Pen; no compatible con Tab S9"
+          ],
+          [
+            "Galaxy Tab S6 Lite (2020/22/24)",
+            "SM-P610, P613, P615, P619, P620, P625",
+            "10,4\"",
+            "244,5 × 154,3 × 7,0",
+            "Las tres ediciones comparten medidas exteriores exactas"
+          ],
+          [
+            "Galaxy Tab S8",
+            "SM-X700 / SM-X706",
+            "11,0\"",
+            "253,8 × 165,3 × 6,3",
+            "0,5 mm más estrecha que S9; cambian imanes traseros"
+          ],
+          [
+            "Galaxy Tab S9",
+            "SM-X710 / SM-X716",
+            "11,0\"",
+            "254,3 × 165,8 × 5,9",
+            "Comparte alto y ancho con S9 FE y S10 FE (varía grosor)"
+          ],
+          [
+            "Galaxy Tab S9 FE / S10 FE",
+            "SM-X510/516 · SM-X520/526",
+            "10,9\"",
+            "254,3 × 165,8 × 6,5 / 6,0",
+            "Misma huella que Tab S9; solo cambia grosor y una cámara"
+          ],
+          [
+            "Galaxy Tab S9+ / S9 FE+ / S10+",
+            "SM-X810 · SM-X610 · SM-X820",
+            "12,4\"",
+            "285,4 × 185,4 × 5,6–6,5",
+            "Comparte fundas magnéticas y teclado; ojo al grosor en FE+"
+          ],
+          [
+            "Galaxy Tab S9 Ultra / S10 Ultra",
+            "SM-X910/916 · SM-X920/926",
+            "14,6\"",
+            "326,4 × 208,6 × 5,4–5,5",
+            "Doble cámara frontal en ceja y hueco exacto en cámara trasera"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "errores-frecuentes-de-compatibilidad",
+      "heading": "Los cuatro errores típicos al comprar funda por pulgadas",
+      "level": 2,
+      "paragraphs": [
+        "El error más repetido es asumir que cualquier funda de 11 pulgadas sirve para toda tablet de ese tamaño. La Galaxy Tab A9+ (257,1 × 168,7 mm) mide casi tres milímetros más en ambos lados que la Galaxy Tab S9 (254,3 × 165,8 mm), además de tener los botones, la cámara y el grosor en distinta posición. Si compras una funda de Tab S9 para una A9+, simplemente no entrará.",
+        "El segundo fallo ocurre entre la familia S8 y la S9, o entre las versiones estándar y Fan Edition. Aunque la Tab S9 y la Tab S9 FE miden igual de alto y ancho (254,3 × 165,8 mm), la S9 FE es 0,6 mm más gruesa y cambia la ubicación del flash o del módulo de cámara en los modelos Plus. Por eso muchas fundas rígidas cerradas aprietan de más si no indican compatibilidad explícita."
+      ],
+      "bullets": [
+        "No confundas Tab S9 FE (SM-X510) con Tab S9 FE+ (SM-X610): una es de 10,9\" y la otra de 12,4\".",
+        "No confundas Tab S7 FE (SM-T730, 284,8 mm) con Tab S9+ o S10+ (285,4 mm): cambia la posición del micrófono y los imanes."
+      ]
+    },
+    {
+      "id": "como-leer-anuncios-amazon-sin-fallar",
+      "heading": "Cómo verificar la ficha de Amazon antes de confirmar el pedido",
+      "level": 2,
+      "paragraphs": [
+        "Cuando encuentres una funda como la Spigen Rugged Armor Pro o una JETech Folio en Amazon, no te quedes solo con la foto principal del anuncio. Muchas fichas agrupan bajo un mismo enlace cinco o seis variantes de tamaño, así que comprueba siempre el selector de modelo y confirma que tu código SM-X aparece escrito literalmente en las viñetas técnicas.",
+        "Si vas a comprar un teclado con conexión física, verifica también que tu código pertenece a la serie S compatible con pines POGO. Las Galaxy Tab A9, A9+ y S6 Lite no tienen pines magnéticos en el borde inferior, por lo que únicamente aceptan fundas teclado conectadas por Bluetooth."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirven las mismas fundas para una Galaxy Tab Wi-Fi (SM-X210) y su versión 5G (SM-X216)?",
+      "answer": "Sí, en todas las gamas de Samsung Galaxy Tab la versión Wi-Fi y la versión LTE o 5G tienen exactamente las mismas medidas en milímetros, ubicación de botones y cámara. Puedes comprar cualquier funda compatible con la versión Wi-Fi para tu modelo 5G sin problema."
+    },
+    {
+      "question": "¿Le vale una funda de Galaxy Tab S9 a la Galaxy Tab S9 FE o S10 FE?",
+      "answer": "Depende del tipo de funda. Todas miden 254,3 × 165,8 mm de alto y ancho, por lo que las fundas magnéticas tipo Book Cover encajan bien, aunque la S9 FE es 0,6 mm más gruesa (6,5 mm frente a 5,9 mm) y las carcasas rígidas muy ceñidas pueden ajustar algo justas."
+    },
+    {
+      "question": "¿Cómo sé si mi Samsung Galaxy Tab es una Tab A9+ o una Tab S9 si ambas ponen 11 pulgadas?",
+      "answer": "Compruébalo en Ajustes > Acerca de la tableta: la Tab A9+ muestra el código SM-X210 o SM-X216 y no trae S Pen incluido ni conector POGO en el borde largo inferior. La Tab S9 muestra SM-X710 o SM-X716, incluye S Pen magnético trasero y tiene tres pines dorados POGO."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-samsung-galaxy-tab-a9-plus",
+    "mejores-fundas-samsung-galaxy-tab-s9-fe",
+    "mejores-fundas-samsung-galaxy-tab-s10-plus-y-ultra",
+    "samsung-book-cover-keyboard-slim-analisis"
+  ],
+  "wordCount": 1504,
+  "readTime": "8 min de lectura"
+}

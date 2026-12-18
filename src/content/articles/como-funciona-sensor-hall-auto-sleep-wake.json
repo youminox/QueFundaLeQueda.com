@@ -1,0 +1,213 @@
+{
+  "id": 157,
+  "slug": "como-funciona-sensor-hall-auto-sleep-wake",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fundas-kindle",
+  "title": "Cómo Funciona el Auto-Reposo (Sensor Hall) en Kindle",
+  "metaDescription": "Guía práctica sobre como funciona auto sleep wake kindle. Respuesta directa con medidas exactas en milímetros, códigos de modelo y consejos para evitar.",
+  "primaryKeyword": "como funciona auto sleep wake kindle",
+  "secondaryKeywords": [
+    "como funciona auto sleep wake kindle guia",
+    "como funciona auto sleep wake kindle medidas",
+    "compatibilidad como funciona auto sleep wake kindle",
+    "evitar errores fundas kindle"
+  ],
+  "compatibilityBadge": {
+    "deviceModels": "Kindle Básico 11ª Gen (6\"), Paperwhite 11ª Gen (6,8\"), Paperwhite 12ª Gen (7\"), Colorsoft (7\") y Scribe (10,2\")",
+    "modelCodes": "C2V2L3, RS23CV (Básico 11) · M2L3EK, M2L4EK (PW 11) · SA568B, SA569P (PW 12) · SA59CP (Colorsoft) · C4A6T4 (Scribe)",
+    "screenSize": "6.0\" / 6.8\" / 7.0\" / 10.2\"",
+    "dimensionsMm": "108,6 × 157,8 × 8,0 mm (Básico 11) · 127,6 × 176,7 × 7,8 mm (PW 12 / Colorsoft)",
+    "keyAlert": "Un cambio de apenas 2 o 3 mm entre generaciones desplaza el imán respecto al sensor Hall interno y provoca despertares falsos."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-24",
+  "publishedAt": "2027-02-24",
+  "updatedAt": "2027-02-24",
+  "readTime": "8 min de lectura",
+  "wordCount": 1544,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El sistema auto sleep/wake de un Kindle funciona mediante un pequeño sensor magnético de efecto Hall integrado bajo el bisel frontal. Cuando cierras una funda compatible, el imán oculto en la solapa se alinea sobre ese punto, apaga la luz frontal LED al instante y suspende el procesador en menos de un segundo. Al abrir la cubierta, el campo magnético desaparece y el lector despierta sin pulsar el botón físico.",
+  "products": [
+    {
+      "name": "CoBak Smart Cover",
+      "badge": "Alternativa Fiable en Amazon",
+      "bestFor": "Activar el reposo magnético automático en Kindle Básico, Paperwhite y Colorsoft gastando menos",
+      "compatibility": "Versiones específicas para Kindle 11/Matcha (C2V2L3/RS23CV), Paperwhite 11 (M2L3EK) y Paperwhite 12/Colorsoft (SA568B/SA59CP)",
+      "material": "Cuero sintético PU impermeable con interior de microfibra y carcasa de policarbonato",
+      "weight": "95–125 g según talla",
+      "priceRange": "13–19 € / $14–$20",
+      "keySpecs": [
+        "Imán calibrado por generación para activar el sensor Hall sin holguras",
+        "Cierre frontal magnético que mantiene la tapa pegada dentro de la mochila"
+      ],
+      "pros": [
+        "Respuesta rápida al abrir y cerrar sin interferencias al plegar atrás",
+        "Excelente relación calidad-precio frente a las cubiertas oficiales"
+      ],
+      "cons": [
+        "Exige elegir exactamente el código de generación de tu Kindle antes de pedir"
+      ],
+      "analysis": "La CoBak Smart Cover replica con notable precisión la posición y fuerza del imán de los modelos recientes de Kindle. Siempre que selecciones la referencia exacta de tu chasis (6\", 6,8\" o 7\"), el encendido automático responde al instante y la lámina interna evita que la tapa provoque apagados fantasma al doblarla hacia atrás.",
+      "queryES": "CoBak Smart Cover funda magnetica Kindle",
+      "queryUS": "CoBak Kindle Smart Cover auto sleep wake"
+    },
+    {
+      "name": "Amazon Oficial Funda de Tela",
+      "badge": "Calibración de Fábrica",
+      "bestFor": "Quienes buscan perfil ultrafino y blindaje magnético exacto diseñado para su sensor Hall",
+      "compatibility": "Modelos dedicados para Kindle 11ª Gen (C2V2L3/RS23CV), Paperwhite 12ª Gen (SA568B) y Colorsoft (SA59CP)",
+      "material": "Tejido textil resistente al agua con forro de microfibra y marco rígido",
+      "weight": "85–115 g según modelo",
+      "priceRange": "34–40 € / $34–$37",
+      "keySpecs": [
+        "Imán calibrado de baja dispersión para evitar activaciones desde la trasera",
+        "Enganche magnético trasero que sujeta la tapa abierta al leer con una mano"
+      ],
+      "pros": [
+        "Ajuste milimétrico y peso muy contenido en el borde lateral",
+        "Cero falsos reposos al plegar la cubierta completamente hacia atrás"
+      ],
+      "cons": [
+        "Precio sensiblemente superior al de marcas de terceros en Amazon"
+      ],
+      "analysis": "La funda oficial de Amazon destaca por el control estricto de la intensidad magnética y el apantallamiento trasero. En lectores delgados como el Paperwhite 12ª generación (7,8 mm de grosor) o el Kindle Scribe, ese calibrado marca la diferencia para que la tapa quede sujeta atrás sin disparar el sensor Hall desde el reverso.",
+      "queryES": "funda oficial Amazon Kindle tela auto reposo",
+      "queryUS": "Amazon Official Kindle fabric cover auto wake sleep"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-sensor-hall-como-funciona-auto-sleep-wake",
+      "heading": "Qué es el sensor Hall y cómo activa el auto-reposo del Kindle",
+      "level": 2,
+      "paragraphs": [
+        "Para entender exactamente como funciona auto sleep wake kindle hay que olvidar los interruptores mecánicos tradicionales. Todos los eReaders de Amazon actuales esconden bajo el marco de la pantalla un circuito integrado llamado sensor de efecto Hall, un componente electrónico pasivo capaz de medir la presencia y polaridad de un campo magnético cercano sin sufrir desgaste físico ni piezas móviles.",
+        "Cuando bajas la tapa de una funda tipo libro compatible, una pequeña pastilla de neodimio cosida en el interior de la cubierta queda enfrentada al sensor a apenas uno o dos milímetros de distancia. En ese instante, el circuito envía una señal de interrupción al sistema operativo para apagar los diodos LED de iluminación frontal, pausar los procesos en segundo plano y mostrar el salvapantallas estático."
+      ],
+      "callout": {
+        "label": "Por qué la pantalla E Ink no gasta fija",
+        "text": "La tinta electrónica es biestable: una vez dibujada la portada o el salvapantallas, no consume energía para mantenerse visible; el gasto real en reposo viene de la RAM en espera y, sobre todo, de la luz frontal si la tapa no cierra bien."
+      }
+    },
+    {
+      "id": "ubicacion-del-sensor-y-medidas-exactas-kindle",
+      "heading": "Ubicación del sensor y medidas en milímetros según tu modelo",
+      "level": 2,
+      "paragraphs": [
+        "El motivo por el que tantas personas sufren fallos al reutilizar una funda vieja tiene que ver con la geometría exacta del chasis. En los Kindle táctiles modernos (Básico, Paperwhite y Colorsoft), el sensor Hall suele ubicarse en la mitad inferior del lateral izquierdo viendo el lector de frente, aproximadamente entre 75 y 90 mm por encima del borde inferior. En cambio, el Kindle Scribe emplea un sistema magnético trasero multipunto adaptado a su cubierta tipo folio.",
+        "Aunque un Kindle Paperwhite 11ª generación (124,6 × 174,2 mm) y un Paperwhite 12ª generación o Colorsoft (127,6 × 176,7 mm) parezcan casi idénticos a simple vista, esos 3 milímetros extra de anchura y 2,5 milímetros de altura desplazan el punto de alineación del imán. Comprobar el código impreso en la parte trasera del equipo es la forma más segura de acertar."
+      ],
+      "table": {
+        "caption": "Códigos de modelo, dimensiones exactas en milímetros y compatibilidad de sensor Hall en Kindle",
+        "headers": [
+          "Modelo de Kindle",
+          "Código trasero",
+          "Pantalla",
+          "Medidas (mm)",
+          "Compatibilidad de funda magnética"
+        ],
+        "rows": [
+          [
+            "Kindle Básico 11ª Gen (2022 / 2024)",
+            "C2V2L3 / RS23CV",
+            "6,0\"",
+            "108,6 × 157,8 × 8,0",
+            "Exclusiva Kindle 11ª Gen / Matcha 6\" (no sirve de generaciones 8ª o 10ª)"
+          ],
+          [
+            "Kindle Paperwhite 10ª Gen (2018)",
+            "PQ94WIF",
+            "6,0\"",
+            "116,0 × 167,0 × 8,18",
+            "Solo fundas de Paperwhite 10ª Gen (chasis más ancho que el Básico)"
+          ],
+          [
+            "Kindle Paperwhite 11ª Gen (2021)",
+            "M2L3EK / M2L4EK",
+            "6,8\"",
+            "124,6 × 174,2 × 8,1",
+            "Solo fundas de 6,8\"; incompatible con Paperwhite 12 de 7\""
+          ],
+          [
+            "Kindle Paperwhite 12ª Gen (2024)",
+            "SA568B / SA569P",
+            "7,0\"",
+            "127,6 × 176,7 × 7,8",
+            "Comparte medidas y posición de imán con Kindle Colorsoft"
+          ],
+          [
+            "Kindle Colorsoft Signature (2024)",
+            "SA59CP",
+            "7,0\"",
+            "127,6 × 176,7 × 7,8",
+            "Mismo chasis y alineación Hall que Paperwhite 12ª Gen"
+          ],
+          [
+            "Kindle Scribe (2022 / 2024)",
+            "C4A6T4",
+            "10,2\"",
+            "196,0 × 230,0 × 5,8",
+            "Funda folio magnética exclusiva de Scribe 10,2\""
+          ]
+        ]
+      }
+    },
+    {
+      "id": "fallos-comunes-tapa-doblada-hacia-atras-y-mochila",
+      "heading": "Por qué falla a veces: tapa doblada hacia atrás y campos externos",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más molestos en fundas económicas aparece cuando abres la tapa y la doblas por completo hacia la espalda del lector para sujetarlo con una mano. Si el fabricante usó un imán de neodimio demasiado potente o prescindió de una fina lámina de apantallamiento metálico en la cubierta, el campo magnético atraviesa los 7,8 o 8,1 mm de grosor del Kindle y engaña al sensor Hall desde atrás, apagando la pantalla en mitad de la lectura.",
+        "El segundo fallo habitual ocurre dentro de bolsos o mochilas. Si guardas tu Kindle apoyado sobre la tapa magnética de un iPad, un bolso con broche imantado o una cartera con cierre magnético, ese imán externo puede activar y desactivar el sensor en bucle mientras caminas, drenando la batería durante la noche sin que la pantalla muestre ningún daño aparente."
+      ],
+      "bullets": [
+        "Evita colocar un soporte PopSocket magnético o anilla MagSafe justo sobre la zona izquierda trasera del chasis.",
+        "No apoyes el Kindle directamente contra la cubierta magnética de una tablet o portátil al guardarlo.",
+        "Si una funda provoca apagados al doblarla atrás, intercala una tarjeta o revisa modelos con blindaje trasero como CoBak o Amazon Oficial."
+      ]
+    },
+    {
+      "id": "consumo-real-de-bateria-y-como-cuidarla",
+      "heading": "Consumo real en reposo y cómo evitar errores fundas kindle",
+      "level": 2,
+      "paragraphs": [
+        "El encendido y apagado automático ahorra batería frente a dejar el lector suelto esperando a que venza el temporizador de inactividad de cinco o diez minutos, porque corta al instante el consumo de los LED frontales. En suspensión normal, un Kindle suele perder apenas entre un 1 % y un 3 % diario si mantiene el Wi-Fi desconectado.",
+        "Para evitar errores fundas kindle que arruinan esa autonomía, recuerda que el sensor Hall no desactiva por completo la memoria RAM. Si vas a guardar el eReader durante varias semanas, conviene mantener pulsado el botón inferior de encendido hasta elegir Apagar pantalla por completo, o bien revisar que la tapa cierre plana sin quedar abombada por pegatinas gruesas o una funda trasera incompatible."
+      ]
+    },
+    {
+      "id": "como-comprobar-iman-antes-de-comprar-funda",
+      "heading": "Cómo comprobar si falla la funda o el sensor de tu lector",
+      "level": 2,
+      "paragraphs": [
+        "Si acabas de estrenar estuche y la pantalla no reacciona al cerrar la tapa, antes de tramitar una devolución puedes hacer una prueba sencilla en casa. Toma un imán plano y suave de nevera —evita imanes industriales de alta potencia— y deslízalo despacio por el borde izquierdo del marco frontal mientras el Kindle está encendido.",
+        "Si la pantalla pasa a reposo al pasar por un punto concreto y vuelve a iluminarse al apartarlo, el sensor Hall interno funciona perfectamente y el problema está en la funda: o bien corresponde a otra generación de Kindle, o su imán quedó desplazado en fábrica. Si no reacciona en absoluto tras reiniciar el equipo, conviene revisar los ajustes de cubierta o contactar con soporte técnico."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Todas las fundas con imán activan el auto-reposo en cualquier Kindle?",
+      "answer": "No. Cada generación cambia ligeramente las dimensiones en milímetros y la posición exacta del sensor Hall. Una funda pensada para el Paperwhite 11ª Gen (6,8\" y 124,6 × 174,2 mm) no alinea bien su imán en un Paperwhite 12ª Gen o Colorsoft (7\" y 127,6 × 176,7 mm)."
+    },
+    {
+      "question": "¿Por qué mi Kindle se apaga solo cuando doblo la tapa hacia atrás para leer?",
+      "answer": "Ocurre por sangrado magnético: el imán de la solapa frontal queda cerca de la trasera del lector y, si es demasiado fuerte o la funda carece de aislamiento, atraviesa los ~8 mm del chasis y engaña al sensor Hall haciendo creer que cerraste la tapa."
+    },
+    {
+      "question": "¿Cómo sé qué código de modelo tiene mi Kindle antes de pedir funda?",
+      "answer": "Mira la letra pequeña grabada en la parte inferior de la carcasa trasera o entra en Configuración > Opciones del dispositivo > Información del dispositivo en el menú. Verás códigos exactos como C2V2L3 o RS23CV (Básico 11), M2L3EK (Paperwhite 11), SA568B (Paperwhite 12), SA59CP (Colorsoft) o C4A6T4 (Scribe)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-kindle-paperwhite-12-generacion-y-colorsoft",
+    "mejores-fundas-kindle-basico-11-generacion",
+    "mejores-fundas-kindle-scribe",
+    "fundas-transparentes-clear-case-kindle-kobo-stickers"
+  ]
+}
