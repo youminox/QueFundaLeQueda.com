@@ -49,14 +49,21 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="mt-10 flex flex-wrap items-center justify-between gap-3 border-t border-white/10 pt-6 text-xs text-slate-500">
+        <div className="mt-10 flex flex-wrap items-center justify-between gap-3 border-t border-white/10 pt-6 text-xs text-slate-400">
           <p>
-            © 2026 {SITE_DOMAIN} · Titular: {LEGAL_OWNER.name} ({LEGAL_OWNER.address}) ·{" "}
-            <a href={`mailto:${LEGAL_OWNER.email}`} className="underline hover:text-slate-300">
+            © 2026 {SITE_DOMAIN} · Esta web es Propiedad de{" "}
+            <Link
+              href="/carlos-eden-lingan-borja/"
+              className="font-semibold text-[#f3dfb8] underline decoration-[#d4a359]/60 underline-offset-2 transition-colors hover:text-white"
+            >
+              CARLOS EDEN LINGAN BORJA
+            </Link>
+            . Contacto:{" "}
+            <a href={`mailto:${LEGAL_OWNER.email}`} className="underline hover:text-slate-200">
               {LEGAL_OWNER.email}
             </a>
           </p>
-          <p className="font-mono text-[11px]">
+          <p className="font-mono text-[11px] text-slate-500">
             Apple, Samsung, Xiaomi, Lenovo, Huawei, Kindle y Kobo son marcas registradas de sus respectivos titulares.
           </p>
         </div>
